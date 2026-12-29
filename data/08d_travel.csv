@@ -1,0 +1,32 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+pt023,2,hotel,فندق,fundu2,فندق,findig,فندق,funduq,w,
+pt024,2,airport,مطار,mataar,مطار,mataar,مطار,mataar,w,
+pt032,2,embassy,سفارة,safaara,سفارة,safaara,سفارة,safaara,w,
+pt038,2,ticket,تذكرة,tazkara,تكت,tikit,تذكرة,tadhkira,w,
+pt039,2,passport,باسبور,basboor,جواز,jawaaz,جواز سفر,jawaaz safar,w,
+pt069,2,trip,رحلة,ri7la,رحلة / كشتة,ri7la / kashta,رحلة,ri7la,w,KW kashta = outing / picnic
+pt070,2,travel (noun),سفر,safar,سفر,safar,سفر,safar,w,
+pt071,2,abroad,برا,barra,برا,barra,في الخارج,fi l-khaarij,w,
+pt072,2,the trip was great,الرحلة كانت حلوة,irri7la kaanit 7ilwa,الرحلة كانت حلوة,irri7la kaanat 7ilwa,كانت الرحلة جميلة,kaanat ar-ri7la jamiila,p,
+tv001,1,suitcase,شنطة سفر,shantit safar,جنطة سفر,jantat safar,حقيبة سفر,7aqiibat safar,w,KW janta = bag
+tv002,1,flight,رحلة طيران,ri7lit tayaraan,رحلة,ri7la,رحلة جوية,ri7la jawwiyya,w,
+tv003,1,visa,فيزا,viiza,فيزا,fiiza,تأشيرة,ta2shiira,w,
+tv004,2,boarding pass,بوردنج,boording,بوردنق,boording,بطاقة صعود,bitaaqat su3uud,w,
+tv005,1,reservation / booking,حجز,7agz,حجز,7ajiz,حجز,7ajz,w,
+tv006,1,I have a reservation,عندي حجز,3andi 7agz,عندي حجز,3indi 7ajiz,لدي حجز,ladayya 7ajz,p,
+tv007,2,arrivals,الوصول,ilwusuul,الوصول,ilwusuul,الوصول,al-wusuul,w,
+tv008,2,departures,المغادرة,ilmughadra,المغادرة,ilmughaadra,المغادرة,al-mughaadara,w,
+tv009,2,the flight is delayed,الطيارة اتأخرت,ittayyaara it2akhkharit,الطيارة تأخرت,ittayyaara t2akhkharat,تأخرت الرحلة,ta2akhkharat ar-ri7la,p,
+tv010,2,luggage,الشنط,ishshunat,الجنط,iljinat,الأمتعة,al-amti3a,w,
+tv011,2,customs,الجمارك,ilgamaarik,الجمارك,iljamaarik,الجمارك,al-jamaarik,w,
+tv012,2,gate (at the airport),البوابة,ilbawwaaba,البوابة / القيت,ilbawwaaba / ilgait,البوابة,al-bawwaaba,w,KW gait from 'gate'
+tv013,2,round trip,رايح جاي,raayi7 gaay,ذهاب وعودة,dhahaab w 3ooda,ذهاب وعودة,dhahaab wa 3awda,p,
+tv014,2,one way,رايح بس,raayi7 bass,ذهاب بس,dhahaab bass,ذهاب فقط,dhahaab faqat,p,
+tv015,2,window seat,كرسي جنب الشباك,kursi ganb ishshibbaak,كرسي يم الدريشة,kirsi yamm iddaraisha,مقعد بجانب النافذة,maq3ad bijaanib an-naafidha,p,
+tv016,2,tourist,سايح,saayi7,سايح,saayi7,سائح,saa2i7,w,
+tv017,2,tourism,سياحة,siyaa7a,سياحة,siyaa7a,سياحة,siyaa7a,w,
+tv018,2,room with a sea view,أوضة على البحر,ooda 3al ba7r,غرفة على البحر,ghurfa 3al ba7ar,غرفة مطلة على البحر,ghurfa mutilla 3alaa l-ba7r,p,
+tv019,2,where are you travelling to?,مسافر فين؟,misaafir feen?,وين مسافر؟,wain msaafir?,إلى أين تسافر؟,ilaa ayna tusaafir?,p,To a woman: EG misafra feen? KW wain msaafra?
+tv020,2,I'm travelling next week,أنا مسافر الأسبوع الجاي,ana misaafir il2usbuu3 ilgaay,آنا مسافر الأسبوع الياي,aana msaafir il2isbuu3 ilyaay,سأسافر الأسبوع القادم,sa2usaafir al-usbuu3 al-qaadim,p,Said by a woman: misafra / msaafra
+tv021,2,have a safe trip,توصل بالسلامة,tiwsal bissalaama,توصل بالسلامة,toosal bissalaama,تصل بالسلامة,tasil bis-salaama,p,
+tv022,3,currency exchange,صرافة,sarraafa,صرافة,sarraafa,صرافة,siraafa,w,

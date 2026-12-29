@@ -1,0 +1,23 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+bh001,1,head,راس,raas,راس,raas,رأس,ra2s,w,
+bh002,1,face,وش,wishsh,ويه,wiyh,وجه,wajh,w,KW ج→y
+bh003,1,eye,عين,3een,عين,3ain,عين,3ayn,w,
+bh004,1,eyes,عينين,3eneen,عيون,3yuun,عيون,3uyuun,w,
+bh005,1,ear,ودن,widn,إذن,idhin,أذن,udhun,w,
+bh006,1,nose,مناخير,manakhiir,خشم,khashim,أنف,anf,w,KW khashim = nose
+bh007,1,mouth,بق,bu22,حلج,7alij,فم,fam,w,KW 7alij = mouth
+bh008,1,tooth / teeth,سنة / سنان,sinna / sinaan,سن / أسنان,sin / asnaan,سن / أسنان,sinn / asnaan,w,
+bh009,2,tongue,لسان,lisaan,لسان,lisaan,لسان,lisaan,w,
+bh010,1,hair,شعر,sha3r,شعر,sha3ar,شعر,sha3r,w,
+bh011,1,hand,إيد,iid,إيد,iid,يد,yad,w,
+bh012,2,finger,صباع,subaa3,صبع,sbi3,إصبع,isba3,w,
+bh013,1,leg / foot,رجل,rigl,ريل,riil,رجل / قدم,rijl / qadam,w,KW ج→y
+bh014,2,arm,دراع,diraa3,ذراع,dhraa3,ذراع,dhiraa3,w,
+bh015,2,shoulder,كتف,kitf,چتف,chitf,كتف,katif,w,
+bh016,2,back,ضهر,dahr,ظهر,dhahar,ظهر,zahr,w,
+bh017,2,stomach / belly,بطن,batn,بطن,batin,بطن,batn,w,
+bh018,2,heart,قلب,2alb,قلب,galb,قلب,qalb,w,
+bh019,2,neck,رقبة,ra2aba,رقبة,rgaba,رقبة,raqaba,w,
+bh020,2,knee,ركبة,rukba,ركبة,rikba,ركبة,rukba,w,
+bh021,2,skin,جلد,gild,يلد,yild,جلد,jild,w,
+bh022,2,body,جسم,gism,جسم,jism,جسم,jism,w,

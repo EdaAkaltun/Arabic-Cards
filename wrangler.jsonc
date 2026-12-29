@@ -1,0 +1,21 @@
+// Cloudflare Worker: serves the app (dist/) and the sync API (worker/index.ts) with a D1 database.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "arabic-cards",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  // Created automatically on the first deploy
+  "d1_databases": [{ "binding": "DB", "database_name": "arabic-cards-sync" }],
+  // Cloudflare Access (Zero Trust): sync only accepts requests that carry a valid Access login.
+  // Leave empty and sync stays off; the app then keeps progress on each device only.
+  "vars": {
+    "ACCESS_TEAM_DOMAIN": "",
+    "ACCESS_AUD": ""
+  }
+}

@@ -1,0 +1,125 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+vb001,1,I'll go,هروح,haruu7,بروح,baruu7,سأذهب,sa-adh-hab,v,EG raa7 - yiruu7 / KW raa7 - yruu7
+vb001b,2,you'll go (to a man),هتروح,hatruu7,بتروح,bitruu7,ستذهب,sa-tadh-hab,v,
+vb001c,1,he went,راح,raa7,راح,raa7,ذهب,dhahaba,v,
+vb001d,2,she goes,بتروح,bitruu7,تروح,truu7,تذهب,tadh-hab,v,
+vb002,1,I'll come,هاجي,haagi,بايي,baayi,سآتي,sa-aatii,v,EG ga - yiigi / KW ya - yiyi · KW ج→y
+vb002b,2,you'll come (to a man),هتيجي,hatiigi,بتيي,bityi,ستأتي,sa-ta2tii,v,
+vb002c,1,he came,جه,ga,يا,ya,جاء,jaa2a,v,
+vb002d,2,she comes,بتيجي,bitiigi,تيي,tiyi,تأتي,ta2tii,v,
+vb003,1,I'll eat,هاكل,haakul,باكل,baakil,سآكل,sa-aakul,v,EG kal - yaakul / KW kal - yaakil
+vb003b,2,you'll eat (to a man),هتاكل,hataakul,بتاكل,bitaakil,ستأكل,sa-ta2kul,v,
+vb003c,1,he ate,كل,kal,أكل,kal,أكل,akala,v,
+vb003d,2,she eats,بتاكل,bitaakul,تاكل,taakil,تأكل,ta2kul,v,
+vb004,1,I'll drink,هشرب,hashrab,بشرب,bashrab,سأشرب,sa-ashrab,v,EG shirib - yishrab / KW shirab - yishrab
+vb004b,2,you'll drink (to a man),هتشرب,hatishrab,بتشرب,bitishrab,ستشرب,sa-tashrab,v,
+vb004c,1,he drank,شرب,shirib,شرب,shirab,شرب,shariba,v,
+vb004d,2,she drinks,بتشرب,bitishrab,تشرب,tishrab,تشرب,tashrab,v,
+vb005,1,I'll see,هشوف,hashuuf,بشوف,bashuuf,سأرى,sa-araa,v,EG shaaf - yishuuf / KW shaaf - yshuuf
+vb005b,2,you'll see (to a man),هتشوف,hatshuuf,بتشوف,bitshuuf,سترى,sa-taraa,v,
+vb005c,1,he saw,شاف,shaaf,شاف,shaaf,رأى,ra2aa,v,
+vb005d,2,she sees,بتشوف,bitshuuf,تشوف,tshuuf,ترى,taraa,v,
+vb006,1,I'll know,هعرف,ha3raf,بعرف,ba3rif,سأعرف,sa-a3rif,v,EG 3irif - yi3raf / KW 3iraf - yi3rif
+vb006b,2,you'll know (to a man),هتعرف,hati3raf,بتعرف,biti3rif,ستعرف,sa-ta3rif,v,
+vb006c,1,he knew,عرف,3irif,عرف,3iraf,عرف,3arafa,v,
+vb006d,2,she knows,بتعرف,biti3raf,تعرف,ti3rif,تعرف,ta3rif,v,
+vb007,1,I want,أنا عايز,ana 3aayiz,أبي,abi,أريد,uriid,v,EG I want = ana 3aayiz (f. 3ayza) / KW I want = abi
+vb007b,2,do you want? (to a man),انت عايز؟,inta 3aayiz?,تبي؟,tabi?,هل تريد؟,hal turiid?,v,
+vb007c,1,he wanted,كان عايز,kaan 3aayiz,بغى,bagha,أراد,araada,v,
+vb007d,2,she wants,هي عايزة,hiyya 3ayza,تبي,tabi,تريد,turiid,v,
+vb008,1,I'll say,هقول,ha2uul,بقول,baguul,سأقول,sa-aquul,v,EG 2aal - yi2uul / KW gaal - yguul
+vb008b,2,you'll say (to a man),هتقول,hat2uul,بتقول,bitguul,ستقول,sa-taquul,v,
+vb008c,1,he said,قال,2aal,قال,gaal,قال,qaala,v,
+vb008d,2,she says,بتقول,bit2uul,تقول,tguul,تقول,taquul,v,
+vb009,1,I'll do,هعمل,ha3mil,بسوي,basawwi,سأفعل,sa-af3al,v,EG 3amal - yi3mil / KW sawwa - ysawwi
+vb009b,2,you'll do (to a man),هتعمل,hati3mil,بتسوي,bitsawwi,ستفعل,sa-taf3al,v,
+vb009c,1,he did,عمل,3amal,سوى,sawwa,فعل,fa3ala,v,
+vb009d,2,she does,بتعمل,biti3mil,تسوي,tsawwi,تفعل,taf3al,v,
+vb010,1,I'll take,هاخد,haakhud,باخذ,baakhidh,سآخذ,sa-aakhudh,v,EG khad - yaakhud / KW khadh - yaakhidh
+vb010b,2,you'll take (to a man),هتاخد,hataakhud,بتاخذ,bitaakhidh,ستأخذ,sa-ta2khudh,v,
+vb010c,1,he took,خد,khad,خذ,khadh,أخذ,akhadha,v,
+vb010d,2,she takes,بتاخد,bitaakhud,تاخذ,taakhidh,تأخذ,ta2khudh,v,
+vb011,1,I'll give,هدي,haddi,بعطي,ba3ati,سأعطي,sa-u3tii,v,EG idda - yiddi / KW 3ata - y3ati
+vb011b,2,you'll give (to a man),هتدي,hatiddi,بتعطي,bit3ati,ستعطي,sa-tu3tii,v,
+vb011c,1,he gave,إدى,idda,عطى,3ata,أعطى,a3taa,v,
+vb011d,2,she gives,بتدي,bitiddi,تعطي,t3ati,تعطي,tu3tii,v,
+vb012,1,I have,عندي,3andi,عندي,3indi,عندي,3indii,v,not a verb: 'at me'
+vb012b,2,do you have? (to a man),عندك؟,3andak?,عندك؟,3indak?,هل عندك؟,hal 3indak?,v,
+vb012c,1,he had,كان عنده,kaan 3andu,كان عنده,kaan 3inda,كان عنده,kaana 3indahu,v,
+vb012d,2,she has,عندها,3andaha,عندها,3indaha,عندها,3indahaa,v,
+vb013,1,I'll be able to,هقدر,ha2dar,بقدر,bagdar,سأستطيع,sa-astatii3,v,EG 2idir - yi2dar / KW gidar - yigdar
+vb013b,2,you'll be able to (to a man),هتقدر,hati2dar,بتقدر,bitigdar,ستستطيع,sa-tastatii3,v,
+vb013c,1,he could,قدر,2idir,قدر,gidar,استطاع,istataa3a,v,
+vb013d,2,she can,بتقدر,biti2dar,تقدر,tigdar,تستطيع,tastatii3,v,
+vb014,1,I'll understand,هفهم,hafham,بفهم,bafham,سأفهم,sa-afham,v,EG fihim - yifham / KW fiham - yifham
+vb014b,2,you'll understand (to a man),هتفهم,hatifham,بتفهم,bitifham,ستفهم,sa-tafham,v,
+vb014c,1,he understood,فهم,fihim,فهم,fiham,فهم,fahima,v,
+vb014d,2,she understands,بتفهم,bitifham,تفهم,tifham,تفهم,tafham,v,
+vb015,1,I'll speak,هتكلم,hatkallim,بتكلم,batkallam,سأتكلم,sa-atakallam,v,EG itkallim - yitkallim / KW tkallam - yitkallam
+vb015b,2,you'll speak (to a man),هتتكلم,hatitkallim,بتتكلم,bititkallam,ستتكلم,sa-tatakallam,v,
+vb015c,1,he spoke,اتكلم,itkallim,تكلم,tkallam,تكلم,takallama,v,
+vb015d,2,she speaks,بتتكلم,bititkallim,تتكلم,titkallam,تتكلم,tatakallam,v,
+vb016,1,I'll talk,هحكي,ha7ki,بحچي,ba7chi,سأحكي,sa-a7kii,v,EG 7aka - yi7ki / KW 7icha - yi7chi · KW 7icha = to talk (very common)
+vb016b,2,you'll talk (to a man),هتحكي,hati7ki,بتحچي,biti7chi,ستحكي,sa-ta7kii,v,
+vb016c,1,he talked,حكى,7aka,حچى,7icha,حكى,7akaa,v,
+vb016d,2,she talks,بتحكي,biti7ki,تحچي,ti7chi,تحكي,ta7kii,v,
+vb036,1,I'll love,هحب,ha7ibb,بحب,ba7ibb,سأحب,sa-u7ibb,v,EG 7abb - yi7ibb / KW 7abb - y7ibb
+vb036b,2,you'll love (to a man),هتحب,hat7ibb,بتحب,bit7ibb,ستحب,sa-tu7ibb,v,
+vb036c,1,he loved,حب,7abb,حب,7abb,أحب,a7abba,v,
+vb036d,2,she loves,بتحب,bit7ibb,تحب,t7ibb,تحب,tu7ibb,v,
+vb043,1,I'll wait,هستنى,hastanna,بنتظر,bantadhir,سأنتظر,sa-antazir,v,EG istanna - yistanna / KW intadhar - yintadhir
+vb043b,2,you'll wait (to a man),هتستنى,hatistanna,بتنتظر,bitintadhir,ستنتظر,sa-tantazir,v,
+vb043c,1,he waited,استنى,istanna,انتظر,intadhar,انتظر,intazara,v,
+vb043d,2,she waits,بتستنى,bitistanna,تنتظر,tintadhir,تنتظر,tantazir,v,
+vb044,1,I'll help,هساعد,hasaa3id,بساعد,basaa3id,سأساعد,sa-usaa3id,v,EG saa3id - yisaa3id / KW saa3ad - ysaa3id
+vb044b,2,you'll help (to a man),هتساعد,hatsaa3id,بتساعد,bitsaa3id,ستساعد,sa-tusaa3id,v,
+vb044c,1,he helped,ساعد,saa3id,ساعد,saa3ad,ساعد,saa3ada,v,
+vb044d,2,she helps,بتساعد,bitsaa3id,تساعد,tsaa3id,تساعد,tusaa3id,v,
+vb045,1,I'll need,هحتاج,ha7taag,بحتاج,ba7taaj,سأحتاج,sa-a7taaj,v,EG i7taag - yi7taag / KW i7taaj - yi7taaj · I need: EG ana mi7taag / KW aana mi7taaj
+vb045b,2,you'll need (to a man),هتحتاج,hati7taag,بتحتاج,biti7taaj,ستحتاج,sa-ta7taaj,v,
+vb045c,1,he needed,احتاج,i7taag,احتاج,i7taaj,احتاج,i7taaja,v,
+vb045d,2,she needs,بتحتاج,biti7taag,تحتاج,ti7taaj,تحتاج,ta7taaj,v,
+vb046,1,I'll find,هلاقي,halaa2i,بلقى,balga,سأجد,sa-ajid,v,EG li2i - yilaa2i / KW liga - yilga
+vb046b,2,you'll find (to a man),هتلاقي,hatlaa2i,بتلقى,bitilga,ستجد,sa-tajid,v,
+vb046c,1,he found,لقى,li2i,لقى,liga,وجد,wajada,v,
+vb046d,2,she finds,بتلاقي,bitlaa2i,تلقى,tilga,تجد,tajid,v,
+vb047,1,I'll look for,هدور,hadawwar,بدور,badawwir,سأبحث,sa-ab7ath,v,EG dawwar - yidawwar / KW dawwar - ydawwir
+vb047b,2,you'll look for (to a man),هتدور,hatdawwar,بتدور,bitdawwir,ستبحث,sa-tab7ath,v,
+vb047c,1,he looked for,دور,dawwar,دور,dawwar,بحث,ba7atha,v,
+vb047d,2,she looks for,بتدور,bitdawwar,تدور,tdawwir,تبحث,tab7ath,v,
+vb072,1,I'll start,هبتدي,habtidi,ببدا,babda,سأبدأ,sa-abda2,v,EG ibtada - yibtidi / KW bida - yibda
+vb072b,2,you'll start (to a man),هتبتدي,hatibtidi,بتبدا,bitibda,ستبدأ,sa-tabda2,v,
+vb072c,1,he started,ابتدى,ibtada,بدا,bida,بدأ,bada2a,v,
+vb072d,2,she starts,بتبتدي,bitibtidi,تبدا,tibda,تبدأ,tabda2,v,
+vb073,1,I'll finish,هخلص,hakhallas,بخلص,bakhallis,سأنهي,sa-unhii,v,EG khallas - yikhallas / KW khallas - ykhallis
+vb073b,2,you'll finish (to a man),هتخلص,hatkhallas,بتخلص,bitkhallis,ستنهي,sa-tunhii,v,
+vb073c,1,he finished,خلص,khallas,خلص,khallas,أنهى,anhaa,v,
+vb073d,2,she finishes,بتخلص,bitkhallas,تخلص,tkhallis,تنهي,tunhii,v,
+vb074,2,I'll try,هحاول,ha7aawil,بحاول,ba7aawil,سأحاول,sa-u7aawil,v,EG 7aawil - yi7aawil / KW 7aawal - y7aawil
+vb074b,3,you'll try (to a man),هتحاول,hat7aawil,بتحاول,bit7aawil,ستحاول,sa-tu7aawil,v,
+vb074c,2,he tried,حاول,7aawil,حاول,7aawal,حاول,7aawala,v,
+vb074d,3,she tries,بتحاول,bit7aawil,تحاول,t7aawil,تحاول,tu7aawil,v,
+vb075,2,I'll use,هستعمل,hasta3mil,بستعمل,basta3mil,سأستخدم,sa-astakhdim,v,EG ista3mil - yista3mil / KW ista3mal - yista3mil
+vb075b,3,you'll use (to a man),هتستعمل,hatista3mil,بتستعمل,bitista3mil,ستستخدم,sa-tastakhdim,v,
+vb075c,2,he used,استعمل,ista3mil,استعمل,ista3mal,استخدم,istakhdama,v,
+vb075d,3,she uses,بتستعمل,bitista3mil,تستعمل,tista3mil,تستخدم,tastakhdim,v,
+vb097,1,it'll happen,هيحصل,hayi7sal,بيصير,biysiir,سيحدث,sa-ya7duth,v,EG 7asal - yi7sal / KW saar - ysiir
+vb097b,2,what will happen?,هيحصل إيه؟,hayi7sal eeh?,شنو بيصير؟,shnu biysiir?,ماذا سيحدث؟,maadhaa sa-ya7duth?,v,
+vb097c,1,what happened?,حصل إيه؟,7asal eeh?,شصار؟,shsaar?,ماذا حدث؟,maadhaa 7adath?,v,
+vb097d,2,it happens,بيحصل,biyi7sal,يصير,ysiir,يحدث,ya7duth,v,
+vb098,1,I'll become,هبقى,hab2a,بصير,basiir,سأصبح,sa-usbi7,v,EG bi2i - yib2a / KW saar - ysiir
+vb098b,2,you'll become (to a man),هتبقى,hatib2a,بتصير,bitsiir,ستصبح,sa-tusbi7,v,
+vb098c,1,he became,بقى,bi2i,صار,saar,أصبح,asba7a,v,
+vb098d,2,she becomes,بتبقى,bitib2a,تصير,tsiir,تصبح,tusbi7,v,
+vb099,1,I'll be,هكون,hakuun,بكون,bakuun,سأكون,sa-akuun,v,EG kaan - yikuun / KW kaan - ykuun
+vb099b,2,you'll be (to a man),هتكون,hatkuun,بتكون,bitkuun,ستكون,sa-takuun,v,
+vb099c,1,he was,كان,kaan,كان,kaan,كان,kaana,v,
+vb099d,2,she usually is,بتكون,bitkuun,تكون,tkuun,تكون,takuun,v,
+vb100,2,I'll stop (it),هوقف,hawa22af,بوقف,bawaggif,سأوقف,sa-uuqif,v,EG wa22af - yiwa22af / KW waggaf - ywaggif
+vb100b,3,you'll stop (it) (to a man),هتوقف,hatwa22af,بتوقف,bitwaggif,ستوقف,sa-tuuqif,v,
+vb100c,2,he stopped (it),وقف,wa22af,وقف,waggaf,أوقف,awqafa,v,
+vb100d,3,she stops (it),بتوقف,bitwa22af,توقف,twaggif,توقف,tuuqif,v,
+vb144,1,I'll leave (it),هخلي,hakhalli,بخلي,bakhalli,سأترك,sa-atruk,v,EG khalla - yikhalli / KW khalla - ykhalli · let me = EG khalliini / KW khallni
+vb144b,2,you'll leave (it) (to a man),هتخلي,hatkhalli,بتخلي,bitkhalli,ستترك,sa-tatruk,v,
+vb144c,1,he left (it),خلى,khalla,خلى,khalla,ترك,taraka,v,
+vb144d,2,she leaves (it),بتخلي,bitkhalli,تخلي,tkhalli,تترك,tatruk,v,

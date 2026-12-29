@@ -1,0 +1,16 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+fd001,1,food,أكل,akl,أكل,akil,طعام,ta3aam,w,
+fd003,1,bread,عيش,3eesh,خبز,khubiz,خبز,khubz,w,EG 3eesh lit. 'life'
+fd004,1,rice,رز,rozz,عيش,3eesh,أرز,aruzz,w,KW 3eesh = rice! (EG 3eesh = bread)
+fd005,1,meat,لحمة,la7ma,لحم,la7am,لحم,la7m,w,
+fd006,1,chicken,فراخ,firaakh,دياي,diyaay,دجاج,dajaaj,w,KW ج→y
+fd007,1,fish,سمك,samak,سمچ,simach,سمك,samak,w,KW ك→ch
+fd008,1,egg / eggs,بيض,beed,بيض,baid,بيض,bayd,w,
+fd009,1,cheese,جبنة,gibna,يبن / جبن,yiban / jiban,جبن,jubn,w,
+fd014,1,sugar,سكر,sukkar,شكر,shakar,سكر,sukkar,w,KW shakar = sugar
+fd015,1,salt,ملح,mal7,ملح,mili7,ملح,mil7,w,
+fd016,2,pepper,فلفل,filfil,فلفل,filfil,فلفل,filfil,w,
+fd040,2,yogurt,زبادي,zabaadi,روب,ruub,زبادي,zabaadii,w,
+fd041,2,butter,زبدة,zibda,زبدة,zibda,زبدة,zubda,w,
+fd042,2,oil,زيت,zeet,دهن / زيت,dihin / zait,زيت,zayt,w,
+fd043,2,honey,عسل,3asal,عسل,3asal,عسل,3asal,w,

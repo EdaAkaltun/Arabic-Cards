@@ -1,0 +1,18 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+ex001,1,let's go! / come on!,يلا!,yalla!,يلا!,yalla!,هيا!,hayyaa!,w,
+ex002,1,come here,تعالى هنا,ta3aala hina,تعال هني,ta3aal hni,تعال هنا,ta3aal hunaa,p,
+ex003,1,go! / get going,روح!,ruu7!,روح!,ruu7!,اذهب!,idh-hab!,w,
+ex004,1,give me ...,اديني ...,iddiini ...,عطني ...,3atni ...,أعطني ...,a3tinii ...,p,
+ex005,1,look!,بص!,buss!,شوف!,shuuf!,انظر!,unzur!,w,EG buss = look
+ex006,1,listen!,اسمع!,isma3!,اسمع!,isma3!,اسمع!,isma3!,w,
+ex007,1,wait!,استنى!,istanna!,اصبر! / لحظة!,isbir! / la7dha!,انتظر!,intazir!,w,
+ex008,1,sit down,اقعد,u23ud,يلس,iylis,اجلس,ijlis,w,
+ex009,1,stop! / enough!,بس! / كفاية!,bass! / kifaaya!,بس! / خلاص!,bas! / khalaas!,كفى!,kafaa!,w,
+ex010,1,hurry up!,بسرعة!,bsur3a!,بسرعة! / عجل!,bsir3a! / 3ajjil!,أسرع!,asri3!,w,
+ex011,1,slowly / gently,بالراحة,bir-raa7a,شوي شوي,shwayy shwayy,ببطء,bibut2,w,
+ex057,1,be careful!,خلي بالك!,khalli baalak!,دير بالك!,diir baalak!,انتبه!,intabih!,p,
+ex058,1,watch out!,حاسب!,7aasib!,انتبه!,intabih!,احذر!,i7dhar!,w,
+ex059,1,help!,الحقوني!,il7a2uuni!,ساعدوني!,saa3duuni!,النجدة!,an-najda!,w,
+ex060,1,just a moment,ثانية واحدة,sanya wa7da,لحظة,la7dha,لحظة,la7za,p,
+ex061,1,I'll be right back,راجع حالا,raagi3 7aalan,ياي الحين,yaay il7ain,سأعود حالا,sa-a3uudu 7aalan,p,
+ex111,2,listen to me,اسمعني,isma3ni,اسمعني,isma3ni,اسمعني,isma3nii,p,

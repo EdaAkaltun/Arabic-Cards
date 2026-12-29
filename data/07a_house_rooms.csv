@@ -1,0 +1,24 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+hd001,1,house / home,بيت,beet,بيت,bait,بيت / منزل,bayt / manzil,w,
+hd002,1,apartment,شقة,sha22a,شقة,shigga,شقة,shaqqa,w,
+hd003,1,room,أوضة,ooda,غرفة,ghurfa,غرفة,ghurfa,w,
+hd004,1,bedroom,أوضة النوم,oodit innoom,غرفة النوم,ghurfat innoom,غرفة النوم,ghurfat an-nawm,w,
+hd005,1,living room,الصالة,issaala,الصالة,issaala,غرفة المعيشة,ghurfat al-ma3iisha,w,
+hd006,1,bathroom / toilet,الحمام,il7ammaam,الحمام,il7ammaam,الحمام,al-7ammaam,w,
+hd007,1,door,باب,baab,باب,baab,باب,baab,w,
+hd008,1,window,شباك,shibbaak,دريشة,daraisha,نافذة,naafidha,w,KW daraisha = window
+hd009,2,wall,حيطة,7eeta,طوفة / جدار,toofa / jidaar,جدار,jidaar,w,
+hd010,2,floor (ground),أرض,ard,قاع,gaa3,أرض,ard,w,KW gaa3 = ground / floor
+hd011,2,floor (storey),دور,door,دور,door,طابق,taabiq,w,
+hd012,2,roof,سطح,sat7,سطح,sat7,سطح,sat7,w,
+hd013,2,stairs,سلم,sillim,درج,daraj,درج,daraj,w,
+hd014,2,elevator,أسانسير,asansiir,مصعد / ليفت,mis3ad / lift,مصعد,mis3ad,w,
+hd015,1,key,مفتاح,muftaa7,مفتاح,miftaa7,مفتاح,miftaa7,w,
+hd052,2,garden / yard,جنينة,gineena,حديقة / حوش,7adiiga / 7oosh,حديقة,7adiiqa,w,KW 7oosh = courtyard
+hd053,2,neighbourhood,حتة / منطقة,7itta / mantia,فريج,fireej,حي,7ayy,w,KW fireej = neighbourhood
+hd054,1,diwaniya (Kuwaiti men's gathering room),ديوانية,diwaniyya,ديوانية,diiwaaniyya,ديوانية,diiwaaniyya,w,core of Kuwaiti social life
+hd078,2,guest room,أوضة الضيوف,oodit idduyuuf,غرفة الضيوف,ghurfat idhdhyuuf,غرفة الضيوف,ghurfat ad-duyuuf,w,
+hd079,3,rent (money),إيجار,igaar,إيجار,iijaar,إيجار,iijaar,w,
+hd080,3,building,عمارة,3imaara,عمارة / بناية,3imaara / binaaya,مبنى,mabnaa,w,
+hd081,3,villa / house with garden,فيلا,villa,فيلا / بيت,villa / bait,فيلا,fiilaa,w,
+hd082,3,neighbours,جيران,giraan,يران,yiiraan,جيران,jiiraan,w,

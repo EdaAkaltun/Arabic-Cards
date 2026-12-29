@@ -1,0 +1,1921 @@
+id,arasaac_id,keyword
+gr001,6009,hello
+gr002,9030,reply to salaam
+gr003,6009,hi
+gr004,6936,welcome
+gr005,6944,good morning
+gr006,9030,reply to good morning
+gr007,38567,good evening
+gr008,38567,reply to good evening
+gr009,11597,how are you
+gr010,10273,how are you
+gr011,5397,i'm fine
+gr012,24013,praise god
+gr013,6522,what's new
+gr014,8129,thank you
+gr015,39109,thank you very much
+gr016,39109,you're welcome
+gr017,8194,please
+gr018,5583,yes
+gr019,5525,no
+gr020,5397,okay
+gr021,11625,sorry
+gr022,12349,never mind
+gr023,39109,no problem
+gr024,5896,goodbye
+gr025,9030,reply to goodbye
+gr026,5896,see you later
+gr027,38569,good night
+gr028,9030,reply to good night
+gr029,39109,what's your name
+gr030,39109,my name is
+gr031,24711,nice to meet you
+gr032,39109,where are you from
+gr033,39109,i'm from
+gr034,24013,god willing
+gr035,24013,god has willed it (praise
+gr036,13018,congratulations
+gr037,38566,reply to congratulations
+gr038,39109,get well soon
+gr039,28225,happy holiday
+gr040,9030,reply to welcome
+gr041,2742,come in
+gr042,36539,god give you strength
+gr043,9030,reply: and to you
+gr044,39987,how's the family
+gr045,5397,they're all fine
+gr046,0,i missed you
+gr047,5527,it's been a long time
+gr048,35917,enjoy your meal
+gr049,24013,may god have mercy on him
+gr050,36960,thank god for your safety (after travel
+gr051,24013,may god reward you
+gr052,13378,good luck
+gr053,37372,have a good day
+gr054,5997,happy birthday
+gr055,39109,welcome back
+gr056,9030,reply to nawwart
+gr057,0,excuse me
+gr058,30468,take care of yourself
+gr059,39109,give my regards to
+gr060,28913,with pleasure
+gr061,10372,may your hands be blessed
+gr062,9030,reply to tislam iidak
+pf001,2617,i
+pf002,2608,you
+pf003,2608,you
+pf004,6480,he
+pf005,7028,she
+pf006,7185,we
+pf007,2608,you
+pf008,7032,they
+pf053,37827,polite 'you'
+pf054,37779,someone
+pf055,39109,no one
+pf056,36081,everyone
+pf057,30642,myself
+pf058,5367,together
+pf059,39801,with me
+pf060,39181,with you
+pf061,8630,mine
+pf062,12281,yours
+pf063,7095,this
+pf064,7095,this
+pf065,7096,these
+pf066,6906,that
+pf009,2392,family
+pf010,2497,father
+pf011,2458,mother
+pf012,2423,brother
+pf013,2422,sister
+pf014,9887,son
+pf015,9885,daughter
+pf016,2485,children
+pf017,2485,child
+pf018,2485,boy
+pf019,2484,girl
+pf026,8111,husband
+pf027,8110,wife
+pf028,2244,grandfather
+pf029,2243,grandmother
+pf030,30255,uncle
+pf031,30271,aunt
+pf032,30255,uncle
+pf033,30271,aunt
+pf034,30340,cousin
+pf035,30340,cousin
+pf036,10343,grandson
+pf037,0,relatives
+pf040,2275,baby
+pf044,8640,bride
+pf045,8641,groom
+pf046,3091,mother-in-law
+pf047,2957,father-in-law
+pf020,4665,man
+pf021,4703,woman
+pf022,7116,people
+pf023,8486,friend
+pf024,8486,friend
+pf025,2255,friends
+pf038,37228,neighbor
+pf039,34329,guest
+pf041,4673,teenager
+pf042,39109,old man
+pf043,36939,old woman
+pf048,39109,my dear
+pf049,39109,my dear
+pf050,11178,sweetheart
+pf051,0,mister
+pf052,0,madam
+pf067,0,the boss
+pf068,0,colleague
+pf069,0,egyptian
+pf070,0,kuwaiti
+pf071,27730,arab
+pf072,0,foreigner
+pf073,2467,doctor
+pf074,2457,teacher
+pf075,3019,driver
+pf076,2968,engineer
+pf077,5899,student
+pf078,2824,policeman
+pf079,39622,young people
+pf080,0,guys
+qc001,22620,what
+qc002,9080,who
+qc003,7764,where
+qc004,22621,when
+qc005,24763,why
+qc006,12313,how
+qc007,7073,how much
+qc008,7073,how many
+qc009,10368,which
+qc010,39109,from where
+qc011,39109,to where
+qc012,39109,what's this
+qc013,36995,what's wrong
+qc014,39109,is there
+qc015,39109,there isn't
+qc081,32743,whose
+qc082,39109,how long
+qc083,5527,what time
+qc084,39109,isn't it
+qc024,7064,with
+qc025,7813,without
+qc026,7034,in
+qc027,7034,on
+qc028,7041,to
+qc029,7074,from
+qc030,7081,for
+qc031,7074,about
+qc032,5438,before
+qc033,7818,after
+qc034,5449,between
+qc035,5437,under
+qc036,5451,above
+qc037,5439,inside
+qc038,5475,outside
+qc039,7044,in front of
+qc040,5443,behind
+qc041,5367,next to
+qc042,5382,here
+qc043,5375,there
+qc016,11399,and
+qc017,11317,or
+qc018,11377,but
+qc019,11348,because
+qc020,13080,so
+qc021,28359,if
+qc022,0,also
+qc023,0,only
+qc044,2418,like
+qc045,25708,very
+qc046,5521,a lot
+qc047,39109,a little
+qc048,5508,more
+qc049,5512,less
+qc050,5596,all
+qc051,38768,something
+qc052,29839,nothing
+qc053,5596,everything
+qc054,0,somewhere
+qc055,17322,always
+qc056,5527,never
+qc057,27385,sometimes
+qc058,0,usually
+qc059,37688,still
+qc060,0,already
+qc061,0,maybe
+qc062,39109,of course
+qc063,2913,sure
+qc064,39951,really
+qc065,37605,it's true
+qc066,22198,wrong
+qc067,39109,i mean
+qc068,13080,so
+qc069,0,anyway
+qc070,39109,the important thing is
+qc071,39109,for example
+qc072,0,especially
+qc073,39930,instead of
+qc074,0,except
+qc075,7771,until
+qc076,7081,while
+qc077,7077,since
+qc078,4685,even
+qc079,11185,although
+qc080,6906,that
+qc085,39109,like this
+qc086,4959,not (with adjectives
+qc087,26779,whatever
+qc088,7810,according to
+vb001,2432,go
+vb002,11708,come
+vb003,2349,eat
+vb004,2276,drink
+vb005,2474,see
+vb006,6993,know
+vb007,5441,want
+vb008,9692,say
+vb009,11749,do
+vb010,2349,take
+vb011,17038,give
+vb012,39109,to have
+vb013,39109,be able
+vb014,11697,understand
+vb015,3345,speak
+vb016,3345,talk
+vb036,6600,love
+vb043,8109,wait
+vb044,4570,help
+vb045,37160,need
+vb046,5990,find
+vb047,6947,look for
+vb072,5431,start
+vb073,5358,finish
+vb074,8148,try
+vb075,15485,use
+vb097,0,happen
+vb098,12351,become
+vb099,0,be (was
+vb100,2499,stop
+vb144,2675,let
+vb021,2369,sleep
+vb022,8988,wake up
+vb023,6611,sit
+vb024,13368,stand
+vb025,3251,walk
+vb026,2719,run
+vb027,4549,open
+vb028,2697,close
+vb057,2342,cook
+vb058,3323,wash
+vb059,3351,clean
+vb060,6627,wear
+vb061,2712,drive
+vb062,4671,travel
+vb063,11708,arrive
+vb064,2806,go out
+vb065,2742,enter
+vb066,6617,go up
+vb067,6053,go down
+vb068,6248,return
+vb069,7302,live
+vb084,3299,rest
+vb085,34337,stay up late
+vb086,6548,get up
+vb087,2370,shower
+vb115,6568,swim
+vb116,2478,fly
+vb117,4582,fall
+vb131,0,hurry
+vb132,37926,be late
+vb133,38100,pass by
+vb134,6006,turn
+vb152,7167,move
+vb155,34337,stay
+vb158,32218,sleep over
+vb159,8726,clean up
+vb017,3345,chat
+vb018,2381,hear
+vb019,5973,read
+vb020,2380,write
+vb033,2387,study
+vb034,8029,learn
+vb035,26809,teach
+vb039,8662,think
+vb040,39109,i think
+vb041,11357,remember
+vb042,26258,forget
+vb052,4686,call
+vb053,9840,ask
+vb054,9030,answer
+vb090,0,believe
+vb091,37861,agree
+vb092,5525,refuse
+vb093,21010,allow
+vb094,11694,prefer
+vb095,6483,choose
+vb096,11694,decide
+vb101,5590,dream
+vb105,11308,show
+vb106,8579,explain
+vb107,11752,repeat
+vb108,37085,translate
+vb109,2714,count
+vb124,8242,lie
+vb141,37046,promise
+vb142,0,apologize
+vb143,38783,thank
+vb145,16605,check
+vb149,39109,get to know
+vb150,5441,wish
+vb168,39109,to know how to
+vb169,12349,to mind
+vb037,8194,please
+vb038,38936,hate
+vb055,2439,play
+vb056,2474,watch
+vb070,7302,live
+vb071,2731,die
+vb078,39520,meet
+vb079,4772,visit
+vb080,13354,laugh
+vb081,3239,cry
+vb082,3293,feel
+vb083,5484,hurt
+vb088,24368,pray
+vb089,5306,fast
+vb120,4576,kiss
+vb121,4550,hug
+vb122,6965,get married
+vb123,21537,joke
+vb126,0,get upset
+vb127,38258,be afraid
+vb128,6873,get tired
+vb129,2376,get sick
+vb130,6873,get bored
+vb135,7108,take a photo
+vb136,2652,dance
+vb137,2315,sing
+vb138,5506,draw
+vb139,11287,invite
+vb140,6969,celebrate
+vb147,2486,smell
+vb148,37834,taste
+vb151,39562,grow up
+vb153,7218,win
+vb154,6175,lose
+vb170,32780,calm down
+vb029,6457,buy
+vb030,6652,sell
+vb031,6457,pay
+vb032,2599,work
+vb048,6175,lose
+vb049,5447,put
+vb050,7280,bring
+vb051,21828,send
+vb076,8053,change
+vb077,6139,carry
+vb102,3369,break
+vb103,6910,fix
+vb104,2713,build
+vb110,40008,spend
+vb111,4556,save
+vb112,0,borrow
+vb113,8012,rent
+vb114,11251,order
+vb118,6543,throw
+vb119,7271,hold
+vb125,8209,steal
+vb146,15986,charge
+vb156,39109,to keep
+vb157,17044,get
+vb160,21818,turn on
+vb161,11739,turn off
+vb162,7146,fill
+vb163,4767,empty
+vb164,5484,cut
+vb165,6513,hit
+vb166,4638,push
+vb167,36601,pull
+nt001,2626,zero
+nt002,2627,one
+nt003,2628,two
+nt004,2629,three
+nt005,2630,four
+nt006,39311,five
+nt007,2632,six
+nt008,2633,seven
+nt009,2634,eight
+nt010,2635,nine
+nt011,7025,ten
+nt012,29260,eleven
+nt013,29262,twelve
+nt014,29264,thirteen
+nt015,29266,fourteen
+nt016,29268,fifteen
+nt017,29270,sixteen
+nt018,29272,seventeen
+nt019,29274,eighteen
+nt020,29276,nineteen
+nt021,29550,twenty
+nt022,29298,thirty
+nt023,29320,forty
+nt024,29342,fifty
+nt025,29364,sixty
+nt026,29388,seventy
+nt027,29410,eighty
+nt028,29430,ninety
+nt029,29256,one hundred
+nt030,29278,two hundred
+nt031,29300,three hundred
+nt032,29258,one thousand
+nt033,39109,two thousand
+nt034,0,million
+nt035,19570,half
+nt036,5436,quarter
+nt037,15543,third
+nt038,4726,first
+nt039,15539,second
+nt040,15543,third
+nt041,4765,last
+nt042,2879,number
+nt043,6478,sunday
+nt044,6554,monday
+nt045,6557,tuesday
+nt046,6563,wednesday
+nt047,6536,thursday
+nt048,6629,friday
+nt049,6605,saturday
+nt087,27329,weekend
+nt088,28225,holiday
+nt089,36438,ramadan
+nt090,10305,eid
+nt091,0,iftar
+nt092,0,suhoor
+nt093,6488,january
+nt094,6498,february
+nt095,6558,march
+nt096,6024,april
+nt097,6559,may
+nt098,6539,june
+nt099,6538,july
+nt100,6034,august
+nt101,6613,september
+nt102,6571,october
+nt103,6570,november
+nt104,6476,december
+nt105,16165,date
+nt050,7131,today
+nt051,7152,tomorrow
+nt052,6926,yesterday
+nt053,13026,now
+nt054,13080,later
+nt055,7152,day after tomorrow
+nt056,6926,day before yesterday
+nt057,25704,morning
+nt058,4695,noon
+nt059,7268,afternoon
+nt060,38567,evening
+nt061,7181,night
+nt062,0,tonight
+nt063,7022,day
+nt064,7244,week
+nt065,7161,month
+nt066,6903,year
+nt067,7129,hour
+nt068,37374,minute
+nt069,15539,second
+nt070,22631,time
+nt071,22631,time
+nt072,27387,twice
+nt073,38680,early
+nt074,37780,late
+nt075,5527,on time
+nt076,33044,soon
+nt077,40034,every day
+nt078,5592,this week
+nt079,39736,next week
+nt080,39735,last week
+nt081,39732,next year
+nt082,39731,last year
+nt083,36749,it's three o'clock
+nt084,39109,half past
+nt085,29540,quarter past
+nt086,29540,quarter to
+nt106,16165,appointment
+nt107,39109,how old are you
+nt108,39109,i'm  years old
+nt109,39109,in a little while
+nt110,37372,all day
+nt111,5527,at the same time
+nt112,5527,from time to time
+fd017,28339,fruit
+fd019,2462,apple
+fd020,2530,banana
+fd021,2483,orange
+fd022,11227,dates
+fd023,3247,grapes
+fd024,2557,watermelon
+fd025,3022,lemon
+fd026,16813,mango
+fd027,2400,strawberry
+fd018,6244,vegetables
+fd028,2594,tomato
+fd029,2503,potato
+fd030,2323,onion
+fd031,2641,garlic
+fd032,2847,cucumber
+fd033,2446,lettuce
+fd034,2619,carrot
+fd035,3294,beans
+fd036,2448,lentils
+fd002,2248,water
+fd010,2445,milk
+fd011,29802,tea
+fd012,2296,coffee
+fd013,11461,juice
+fd052,4963,i'm thirsty
+fd070,2265,without sugar
+fd071,2265,a little sugar
+fd077,2356,glass
+fd081,2288,bottle
+fd097,4587,water bottle
+fd001,4610,food
+fd003,10230,bread
+fd004,39387,rice
+fd005,2316,meat
+fd006,2404,chicken
+fd007,2520,fish
+fd008,2427,egg
+fd009,2541,cheese
+fd014,25560,sugar
+fd015,5579,salt
+fd016,2838,pepper
+fd040,2618,yogurt
+fd041,2461,butter
+fd042,2246,oil
+fd043,2911,honey
+fd037,2573,soup
+fd038,2377,salad
+fd039,2281,sandwich
+fd044,2686,sweets
+fd045,2502,cake
+fd046,2334,chocolate
+fd047,3348,ice cream
+fd048,4625,breakfast
+fd049,4609,lunch
+fd050,4592,dinner
+fd051,7272,i'm hungry
+fd053,39109,i'm full
+fd054,32340,delicious
+fd055,32340,it's really tasty
+fd056,4719,spicy
+fd057,2686,sweet
+fd058,4739,salty
+fd059,39904,sour
+fd060,23414,cold (drink
+fd061,2300,hot
+fd062,37842,fresh
+fd063,15365,raw
+fd064,15359,cooked
+fd065,15451,fried
+fd066,36428,grilled
+fd085,0,koshari
+fd086,0,machboos
+fd087,0,molokhia
+fd088,36097,falafel
+fd089,0,shawarma
+fd090,4694,snack
+fd091,11627,meal
+fd092,28885,i don't eat
+fd093,15824,i'm vegetarian
+fd095,2349,eat
+fd096,39109,enough thank you
+fd098,5965,kitchen
+fd099,2426,oven
+fd100,3272,fridge
+fd103,32820,the food is ready
+fd104,28885,come and eat
+fd067,39109,the bill
+fd068,39109,i'd like
+fd069,39109,one more please
+fd072,10283,restaurant
+fd073,28889,café
+fd074,5513,menu
+fd075,2532,plate
+fd076,2582,cup
+fd078,2362,spoon
+fd079,2588,fork
+fd080,3237,knife
+fd082,2569,napkin
+fd083,35519,takeaway
+fd084,16351,delivery
+fd094,5508,more
+fd101,2959,grocery shop
+fd102,2864,bakery
+hd001,2317,house
+hd002,8491,apartment
+hd003,32234,room
+hd004,5988,bedroom
+hd005,6211,living room
+hd006,5921,bathroom
+hd007,3244,door
+hd008,2611,window
+hd009,2860,wall
+hd010,2575,floor
+hd011,2575,floor
+hd012,2584,roof
+hd013,2379,stairs
+hd014,2260,elevator
+hd015,8153,key
+hd052,2434,garden
+hd053,6241,neighbourhood
+hd054,0,diwaniya
+hd078,34329,guest room
+hd079,8012,rent
+hd080,5989,building
+hd081,2823,villa
+hd082,6241,neighbours
+hd016,2304,bed
+hd017,3155,chair
+hd018,3129,table
+hd019,2571,sofa
+hd020,23753,cupboard
+hd021,2249,carpet
+hd022,2250,pillow
+hd023,2459,blanket
+hd024,4604,light
+hd034,2385,mirror
+fu001,32594,furniture
+fu002,5972,desk
+fu003,39973,shelf
+fu004,0,bookcase
+fu005,8344,curtain
+fu006,8078,mattress
+fu007,34649,dining table
+fu008,0,chandelier
+fu009,3271,vase
+fu010,2360,painting
+fu011,30863,prayer mat
+fu012,37935,shoe rack
+fu013,11248,the sofa is comfortable
+hd025,2640,air conditioner
+hd026,2612,fan
+hd027,25498,tv
+hd028,2791,phone
+hd029,2487,computer
+hd030,16597,charger
+hd031,5492,internet
+hd032,24798,electricity
+hd033,2442,washing machine
+hd035,2593,towel
+hd036,2964,soap
+hd037,2699,shampoo
+hd038,2694,toothbrush
+hd039,8499,trash
+hd040,37016,trash can
+hd071,3351,clean
+hd072,4750,dirty
+hd073,4627,messy
+hd074,31386,cleaning the house
+hd075,15736,laundry
+hd076,2370,shower
+hd077,0,housemaid
+hd041,23849,bag
+hd042,5935,box
+hd043,35993,thing
+hd044,2360,picture
+hd045,2450,book
+hd046,10313,pen
+hd047,2398,paper
+hd048,5561,clock
+hd049,2356,glasses
+hd050,2500,umbrella
+hd051,2339,car
+hd055,39109,i'm going home
+hd056,39109,i'm at home
+hd057,37926,i woke up late
+hd058,32218,i'm going to sleep
+hd059,6873,i'm tired
+hd060,0,i'm busy
+hd061,39109,i'm free
+hd062,39109,i'm on my way
+hd063,0,i'm coming
+hd064,39109,i'm here
+hd065,35187,wait a minute
+hd066,16143,where's the bathroom
+hd067,8103,turn on the light
+hd068,6630,turn
+hd069,6875,open the door
+hd070,24022,close the door
+hd083,2326,daily routine
+hd084,39965,i brush my teeth
+hd085,3335,i take a shower
+hd086,2781,i get dressed
+hd087,4625,i have breakfast
+hd088,39109,i go to work
+hd089,39109,i come back home
+hd090,29198,i watch tv
+ku001,5965,kitchen
+ku002,2532,plate
+ku003,2582,cup
+ku004,2362,spoon
+ku005,2588,fork
+ku006,3237,knife
+ku007,30624,cutlery
+ku008,39904,the dishes
+ku009,30967,wash the dishes
+ku010,3126,pot
+ku011,2558,frying pan
+ku012,3257,bowl
+ku013,2656,tray
+ku014,7276,teapot
+ku015,2817,coffee pot
+ku016,27395,lid
+ku017,2320,ladle
+ku018,9090,cutting board
+ku019,0,strainer
+ku020,3226,bottle opener
+ku021,2288,bottle
+ku022,8647,tissue
+ku023,2749,sponge
+ku024,38604,thermos flask
+ka001,3272,fridge
+ka002,2341,stove
+ka003,2426,oven
+ka004,2473,microwave
+ka005,39938,freezer
+ka006,2444,dishwasher
+ka007,39004,kettle
+ka008,17175,blender
+ka009,2598,toaster
+ka010,38032,coffee machine
+ka011,2344,air fryer
+ka012,3172,water cooler
+ka013,3227,vacuum cleaner
+ka014,2528,iron
+ka015,21339,the fridge is empty
+ka016,28685,turn on the oven
+ka017,34908,it's broken
+pt001,6989,place
+pt002,2299,street
+pt003,2302,road
+pt004,2704,city
+pt005,35431,country
+pt006,8099,egypt
+pt007,27860,kuwait
+pt008,0,cairo
+pt009,0,alexandria
+pt010,15551,mall
+pt011,32942,market
+pt012,8986,shop
+pt013,3389,supermarket
+pt014,24177,mosque
+pt015,3118,church
+pt016,3116,hospital
+pt017,3116,clinic
+pt018,3313,pharmacy
+pt019,3082,school
+pt020,15537,university
+pt021,3062,bank
+pt022,5983,office
+pt025,2826,beach
+pt026,2925,sea
+pt027,5379,park
+pt028,6002,gas station
+pt029,4602,cinema
+pt030,24785,gym
+pt031,3083,police station
+pt065,2299,area
+pt066,0,downtown
+pt067,2734,desert
+pt068,2823,village
+pt083,0,ministry
+pt084,9918,government office
+pt085,3065,library
+pt086,4773,zoo
+pt087,35451,salon
+pt088,2299,avenues
+pt089,39109,let's go out
+pt090,15551,let's go to the mall
+pt033,2262,bus
+pt034,2580,taxi
+pt035,2472,metro
+pt036,5609,plane
+pt037,2603,train
+pt040,2263,traffic
+pt041,2909,traffic light
+pt042,6283,parking
+pt077,36958,in the car
+pt078,37974,on foot
+pt079,5945,driver's license
+pt080,0,seatbelt
+pt081,4551,accident
+pt082,37072,flat tyre
+pt043,4624,right
+pt044,4672,left
+pt045,32270,straight ahead
+pt046,5367,near
+pt047,30385,far
+pt048,39109,where is
+pt049,39109,how do i get to
+pt050,39109,take me to
+pt051,39109,stop here
+pt052,38456,turn right
+pt053,38458,turn left
+pt054,2355,the next street
+pt055,7234,roundabout
+pt056,5557,bridge
+pt057,3382,corner
+pt058,30231,address
+pt059,38202,send me the location
+pt060,5505,map
+pt061,8178,north
+pt062,8228,south
+pt063,8114,east
+pt064,8179,west
+pt073,36295,i got lost
+pt074,39109,i'm outside
+pt075,39109,i'm near
+pt076,0,i arrived
+di001,0,excuse me
+di002,0,where's the nearest
+di003,39109,is it far
+di004,39109,is it near here
+di005,39109,i'm looking for
+di006,7129,how many minutes on foot
+di007,39109,which way
+di008,32270,keep going straight
+di009,39494,go back
+di010,39109,on your right
+di011,27542,on your left
+di012,2909,at the traffic light
+di013,37242,after the bridge
+di014,2355,the first street
+di015,2355,the second street
+di016,24753,opposite
+di017,6645,on the corner
+di018,38143,can you show me on the map
+di019,24177,next to the mosque
+di020,7037,follow me
+pt023,9895,hotel
+pt024,3053,airport
+pt032,30023,embassy
+pt038,9184,ticket
+pt039,6171,passport
+pt069,4670,trip
+pt070,4671,travel
+pt071,0,abroad
+pt072,11396,the trip was great
+tv001,2931,suitcase
+tv002,10188,flight
+tv003,0,visa
+tv004,38100,boarding pass
+tv005,0,reservation
+tv006,0,i have a reservation
+tv007,39598,arrivals
+tv008,39597,departures
+tv009,2990,the flight is delayed
+tv010,8562,luggage
+tv011,8483,customs
+tv012,37619,gate
+tv013,11396,round trip
+tv014,39109,one way
+tv015,34677,window seat
+tv016,6236,tourist
+tv017,9002,tourism
+tv018,2312,room with a sea view
+tv019,0,where are you travelling to
+tv020,5592,i'm travelling next week
+tv021,11396,have a safe trip
+tv022,36829,currency exchange
+ad001,5397,good
+ad002,4690,bad
+ad003,4658,big
+ad004,4716,small
+ad005,4705,new
+ad006,4770,old
+ad007,4660,beautiful
+ad008,4647,ugly
+ad009,4645,easy
+ad010,4629,difficult
+ad011,4589,expensive
+ad012,4574,cheap
+ad013,2300,hot
+ad014,4652,cold
+ad015,4675,long
+ad016,4571,short
+ad017,5306,fast
+ad018,4676,slow
+ad019,5521,many
+ad020,5546,few
+ad029,11474,free
+ad030,11470,important
+ad031,8715,true
+ad032,0,possible
+ad033,0,impossible
+ad034,4688,full
+ad035,4767,empty
+ad036,4549,open
+ad037,4596,closed
+ad038,4655,strong
+ad039,4620,weak
+ad040,27025,heavy
+ad041,4604,light
+ad046,3351,clean
+ad047,4750,dirty
+ad048,4667,same
+ad049,4628,different
+ad050,17056,other
+ad066,38050,quiet
+ad067,2647,loud
+ad068,28074,high
+ad069,7169,low
+ad070,4559,wide
+ad071,4643,narrow
+ad072,34017,thick
+ad073,4623,thin
+ad076,4697,wet
+ad077,2566,dry
+ad078,4578,soft
+ad079,4629,hard
+ad080,38680,early
+ad081,37780,late
+ad082,0,dangerous
+ad083,6068,safe
+ad085,11248,comfortable
+ad086,9853,strange
+ad087,0,normal
+ad088,0,amazing
+ad089,0,excellent
+ad090,38006,perfect
+ad091,0,interesting
+ad092,10202,famous
+ad093,29893,real
+ad094,0,fake
+ad108,0,necessary
+ad109,39988,must
+ad110,28429,enough
+ad111,27093,a bit expensive
+ad112,8484,very nice
+ad021,3245,happy
+ad022,2606,sad
+ad023,2314,tired
+ad024,3308,sick
+ad025,4962,hungry
+ad026,17000,ready
+ad027,0,busy
+ad028,11474,free
+ad042,4673,young
+ad043,4770,old
+ad044,4733,rich
+ad045,4723,poor
+ad051,33994,kind
+ad052,8593,funny
+ad053,2245,boring
+ad054,25269,smart
+ad055,0,stupid
+ad056,8618,crazy
+ad057,8245,lazy
+ad058,7132,hard-working
+ad059,8707,shy
+ad060,36163,brave
+ad061,0,generous
+ad062,0,stingy
+ad063,4740,polite
+ad064,8186,rude
+ad065,10202,famous
+ad074,4656,fat
+ad075,4623,slim
+ad084,12293,healthy
+ad095,7253,alone
+ad096,6965,married
+ad097,11633,single
+ad098,6484,pregnant
+ad099,2374,angry
+ad100,26985,worried
+ad101,2261,scared
+ad102,2574,surprised
+ad103,35531,bored
+ad104,39090,excited
+ad105,31408,proud
+ad106,30630,jealous
+ad107,2913,sure
+bh001,2673,head
+bh002,2684,face
+bh003,6573,eye
+bh004,2876,eyes
+bh005,2871,ear
+bh006,2887,nose
+bh007,2663,mouth
+bh008,10267,tooth
+bh009,2944,tongue
+bh010,2851,hair
+bh011,2928,hand
+bh012,3298,finger
+bh013,8666,leg
+bh014,2669,arm
+bh015,2977,shoulder
+bh016,2748,back
+bh017,2786,stomach
+bh018,2715,heart
+bh019,2727,neck
+bh020,2810,knee
+bh021,2840,skin
+bh022,2728,body
+bh023,27545,i'm sick
+bh024,28651,i have a headache
+bh025,3309,my stomach hurts
+bh026,5484,hurts
+bh027,5470,fever
+bh028,4652,cold
+bh029,3406,cough
+bh030,5479,flu
+bh031,5372,allergy
+bh032,8359,medicine
+bh033,15000,pill
+bh034,25544,doctor's appointment
+bh035,34653,i need a doctor
+bh036,8687,emergency
+bh037,2251,ambulance
+bh038,14264,health
+bh039,2367,pain
+bh040,2803,blood
+bh041,28614,i feel better
+bh042,36736,i feel dizzy
+bh043,3280,i'm cold
+bh044,2407,i'm hot
+bh045,0,sleepy
+bh071,0,i'm sleepy
+bh072,32218,i can't sleep
+bh073,10156,exercise
+bh074,11239,diet
+bh075,2733,dentist
+bh076,5601,injection
+bh077,6198,x-ray
+bh078,38606,prescription
+bh079,16021,insurance
+bh080,3302,may god heal you
+bh046,28614,how do you feel
+bh047,10744,i'm happy
+bh048,10750,i'm sad
+bh049,6873,i'm bored
+bh050,31101,i'm angry
+bh051,26985,i'm worried
+bh052,10746,i'm scared
+bh053,0,i'm stressed
+bh054,39090,i'm excited
+bh055,6922,i'm embarrassed
+bh056,0,i'm relaxed
+bh057,7232,i'm in love
+bh058,7232,i love you
+bh059,39109,i miss you
+bh060,39109,i'm proud of you
+bh061,26985,don't worry
+bh062,32780,calm down
+bh063,11697,take it easy
+bh064,5903,cheer up
+bh065,8717,life
+bh066,6600,love
+bh067,39091,feeling
+bh068,5556,problem
+bh069,0,mood
+bh070,0,i'm not in the mood
+bh081,13354,laugh
+bh082,13354,smile
+bh083,14252,tears
+bh084,26986,i'm fine don't worry about me
+ws002,4630,money
+ws003,33996,salary
+ws004,33032,pound
+ws005,0,dinar
+ws006,0,fils
+ws007,9874,price
+ws008,39109,how much is this
+ws009,4775,cash
+ws010,17208,card
+ws011,8053,change
+ws012,0,discount
+ws013,9184,receipt
+ws014,38971,account
+ws015,39072,transfer
+ws016,0,debt
+ws071,9058,shopping
+ws073,35449,taxes
+ws074,36089,business
+ws001,2599,work
+ws017,6880,company
+ws018,5983,office
+ws019,8207,meeting
+ws020,0,boss
+ws021,37554,employee
+ws022,38532,client
+ws023,8201,project
+ws024,5432,email
+ws025,37867,message
+ws026,0,deadline
+ws027,37372,day off
+ws028,29468,working hours
+ws029,39109,i'm at work
+ws030,28429,i finished work
+ws031,39109,what do you do
+ws032,39109,i work in
+ws033,0,experience
+ws034,6492,interview
+ws035,21557,contract
+ws036,5556,problem
+ws037,32802,solution
+ws038,7217,question
+ws039,9030,answer
+ws040,9899,information
+ws041,6019,idea
+ws072,5527,to save time
+ws075,0,retired
+ws042,3082,school
+ws043,35401,class
+ws044,11228,homework
+ws045,38462,exam
+ws046,31999,grade
+ws047,2457,teacher
+ws048,5899,student
+ws049,15537,university
+ws050,32546,language
+ws051,38650,arabic
+ws052,32705,english
+ws053,33080,i'm learning arabic
+ws054,4662,i speak a little arabic
+ws055,27363,i don't understand
+ws056,11315,i understand
+ws057,39109,say it again please
+ws058,4662,speak slowly please
+ws059,39109,what does  mean
+ws060,38650,how do you say  in arabic
+ws061,0,how do you say it in kuwaiti
+ws062,0,how do you say it in egyptian
+ws063,37406,write it for me
+ws064,34639,correct me if i'm wrong
+ws065,9837,word
+ws066,15026,sentence
+ws067,0,meaning
+ws068,0,dialect
+ws069,14991,practice
+ws070,0,mistake
+ex001,39109,let's go
+ex002,39109,come here
+ex003,2432,go
+ex004,39109,give me
+ex005,2474,look
+ex006,2381,listen
+ex007,8109,wait
+ex008,6611,sit down
+ex009,2499,stop
+ex010,0,hurry up
+ex011,4676,slowly
+ex057,25618,be careful
+ex058,29198,watch out
+ex059,4570,help
+ex060,22633,just a moment
+ex061,39109,i'll be right back
+ex111,2746,listen to me
+ex012,7180,i don't know
+ex013,39109,i know
+ex014,6156,i don't want
+ex015,5441,i want
+ex016,39109,i can't
+ex017,39109,i can
+ex018,39109,i have
+ex019,39109,i don't have
+ex020,39109,i like it
+ex021,39109,i don't like it
+ex022,36327,it doesn't matter
+ex023,36995,what's wrong with you
+ex024,29839,nothing
+ex025,39109,what do you want
+ex026,39109,what are you doing
+ex027,39109,what did you say
+ex028,39109,where are you
+ex029,39109,who is it
+ex077,0,i forgot
+ex078,27367,i remember
+ex079,39109,me too
+ex080,39109,me neither
+ex089,39109,no thanks
+ex090,39109,yes please
+ex032,28354,i swear
+ex033,24013,by god
+ex034,24013,oh my god
+ex035,24013,thank god
+ex036,24013,god willing
+ex037,0,hopefully
+ex038,24013,god help us
+ex039,24013,god forbid
+ex040,24013,may god keep you
+ex041,28163,may god give you long life
+ex055,13018,congratulations
+ex098,24013,god bless you
+ex099,30894,bless
+ex100,25544,in god's name
+ex101,11697,may it be easy
+ex102,32992,peace be upon him
+ex103,6936,welcome
+ex121,0,cheers
+ex122,10744,happy for you
+ex044,39109,no problem
+ex045,39109,of course
+ex046,39109,is that so
+ex047,39109,that's it
+ex066,11315,i agree
+ex067,16000,i disagree
+ex068,39109,you're right
+ex069,39109,i think so
+ex070,39109,i don't think so
+ex071,0,it depends
+ex072,39109,whatever you like
+ex073,39109,as you wish
+ex074,39109,it's up to you
+ex075,6019,good idea
+ex076,39109,let me think
+ex081,39109,why not
+ex082,39109,are you sure
+ex083,39109,it's okay with me
+ex105,39109,is it okay
+ex106,39109,it's not possible
+ex107,39109,it's possible
+ex113,0,in my opinion
+ex114,39109,the problem is
+ex115,39109,believe me
+ex116,0,honestly
+ex117,37639,it's a deal
+ex030,39109,no way
+ex031,39951,really
+ex042,0,excellent
+ex043,11599,great
+ex048,39109,that's enough
+ex049,12349,never mind
+ex050,5397,it's fine
+ex051,37891,pity
+ex052,4723,poor thing
+ex053,0,unfortunately
+ex054,0,luckily
+ex056,11599,well done
+ex062,39109,i'm sorry
+ex063,11625,forgive me
+ex064,39984,fault
+ex065,39984,fault
+ex084,36327,what's the matter
+ex085,25544,everything's okay
+ex086,4659,how beautiful
+ex087,0,wow
+ex088,39109,on me
+ex091,39109,what's up
+ex092,39109,nothing new
+ex093,27735,cool
+ex094,26705,how fun
+ex095,0,you're kidding
+ex096,0,i'm joking
+ex097,6922,shame
+ex104,3140,at your service
+ex108,39109,what's the problem
+ex109,0,i'm kidding
+ex110,39512,seriously
+ex112,26985,don't worry about it
+ex118,38277,see you tomorrow
+ex119,30468,take care
+ex120,8992,have fun
+nw001,7223,weather
+nw002,32600,the weather is hot
+nw003,8233,the weather is nice
+nw004,8233,the weather is cold
+nw005,2798,sun
+nw006,2933,moon
+nw007,2752,star
+nw008,6978,sky
+nw009,3123,rain
+nw010,10732,it's raining
+nw011,7259,wind
+nw012,34892,dust storm
+nw013,0,humidity
+nw014,2883,cloud
+nw015,5604,summer
+nw016,5493,winter
+nw017,5553,spring
+nw018,5531,autumn
+nw019,8230,temperature
+nw054,2407,it's very hot today
+nw020,2256,tree
+nw021,3102,flower
+nw022,2828,plant
+nw023,4565,sand
+nw024,2811,river
+nw025,34433,the nile
+nw026,24079,the gulf
+nw027,2909,mountain
+nw028,2966,island
+nw029,6901,animal
+nw030,2406,cat
+nw031,2517,dog
+nw032,2490,bird
+nw033,2294,horse
+nw034,8522,camel
+nw035,2609,cow
+nw036,2489,sheep
+nw037,2519,fish
+nw055,20389,nature
+nw038,5968,color
+nw039,2662,white
+nw040,2886,black
+nw041,2808,red
+nw042,3355,blue
+nw043,4886,green
+nw044,2648,yellow
+nw045,2483,orange
+nw046,2923,brown
+nw047,3340,grey
+nw048,2807,pink
+nw049,2907,purple
+nw050,6161,gold
+nw051,4710,dark
+nw052,4604,light
+nw053,34483,what colour is it
+cl001,2827,silver
+cl002,8519,copper
+cl003,5933,bronze
+cl004,2827,silver
+cl005,8519,copper
+cl006,9093,beige
+cl007,5507,navy blue
+cl008,4936,light blue
+cl009,0,turquoise
+cl010,3211,olive green
+cl011,9095,maroon
+cl012,3376,cream
+cl013,13074,khaki
+cl014,0,colourful
+cl015,0,shiny
+cl016,24440,see-through
+cl017,37592,dark blue
+cl018,4886,light green
+cl019,9162,black and white
+cl020,30012,my favourite colour is
+sc001,3402,clothes
+sc002,2308,shirt
+sc003,2309,t-shirt
+sc004,2565,trousers
+sc005,2613,dress
+sc006,2622,shoes
+sc007,2556,sandals
+sc008,2298,socks
+sc009,2319,jacket
+sc010,0,dishdasha
+sc011,0,abaya
+sc012,0,headscarf
+sc013,25544,gulf men's headdress
+sc014,2572,hat
+sc015,23849,bag
+sc016,2689,wallet
+sc017,2252,ring
+sc018,6161,gold
+sc019,2710,perfume
+sc043,36820,wear it in good health
+sc044,29931,suits
+sc045,37997,fashion
+sc046,2985,cotton
+sc047,5979,leather
+sc048,29088,jewellery
+sc049,2474,watch
+sc050,3330,sunglasses
+sc020,8704,size
+sc021,39109,can i try it on
+sc022,39109,it's too big
+sc023,39109,it's too small
+sc024,34483,do you have another colour
+sc025,39109,i'll take it
+sc026,39109,i'm just looking
+sc027,4589,it's too expensive
+sc028,28885,can you lower the price
+sc029,28885,last price
+sc030,39109,do you have
+sc031,24711,can i pay by card
+sc032,39109,where can i find
+sc033,39979,sale
+sc034,35323,new collection
+sc035,3149,gift
+sc036,6248,return
+sc037,3001,cashier
+sc038,23849,bag
+sc039,27093,piece
+sc040,39479,kilo
+sc041,39479,half a kilo
+sc042,39109,one more
+vb001b,2432,go
+vb001c,2432,go
+vb001d,2432,go
+vb002b,11708,come
+vb002c,11708,come
+vb002d,11708,come
+vb003b,2349,eat
+vb003c,2349,eat
+vb003d,2349,eat
+vb004b,2276,drink
+vb004c,2276,drink
+vb004d,2276,drink
+vb005b,2474,see
+vb005c,2474,see
+vb005d,2474,see
+vb006b,6993,know
+vb006c,6993,know
+vb006d,6993,know
+vb007b,5441,want
+vb007c,5441,want
+vb007d,5441,want
+vb008b,9692,say
+vb008c,9692,say
+vb008d,9692,say
+vb009b,11749,do
+vb009c,11749,do
+vb009d,11749,do
+vb010b,2349,take
+vb010c,2349,take
+vb010d,2349,take
+vb011b,17038,give
+vb011c,17038,give
+vb011d,17038,give
+vb012b,39109,to have
+vb012c,39109,to have
+vb012d,39109,to have
+vb013b,39109,be able
+vb013c,39109,be able
+vb013d,39109,be able
+vb014b,11697,understand
+vb014c,11697,understand
+vb014d,11697,understand
+vb015b,3345,speak
+vb015c,3345,speak
+vb015d,3345,speak
+vb016b,3345,talk
+vb016c,3345,talk
+vb016d,3345,talk
+vb036b,6600,love
+vb036c,6600,love
+vb036d,6600,love
+vb043b,8109,wait
+vb043c,8109,wait
+vb043d,8109,wait
+vb044b,4570,help
+vb044c,4570,help
+vb044d,4570,help
+vb045b,37160,need
+vb045c,37160,need
+vb045d,37160,need
+vb046b,5990,find
+vb046c,5990,find
+vb046d,5990,find
+vb047b,6947,look for
+vb047c,6947,look for
+vb047d,6947,look for
+vb072b,5431,start
+vb072c,5431,start
+vb072d,5431,start
+vb073b,5358,finish
+vb073c,5358,finish
+vb073d,5358,finish
+vb074b,8148,try
+vb074c,8148,try
+vb074d,8148,try
+vb075b,15485,use
+vb075c,15485,use
+vb075d,15485,use
+vb097b,0,happen
+vb097c,0,happen
+vb097d,0,happen
+vb098b,12351,become
+vb098c,12351,become
+vb098d,12351,become
+vb099b,0,be (was
+vb099c,0,be (was
+vb099d,0,be (was
+vb100b,2499,stop
+vb100c,2499,stop
+vb100d,2499,stop
+vb144b,2675,let
+vb144c,2675,let
+vb144d,2675,let
+vb021b,2369,sleep
+vb021c,2369,sleep
+vb021d,2369,sleep
+vb022b,8988,wake up
+vb022c,8988,wake up
+vb022d,8988,wake up
+vb023b,6611,sit
+vb023c,6611,sit
+vb023d,6611,sit
+vb024b,13368,stand
+vb024c,13368,stand
+vb024d,13368,stand
+vb025b,3251,walk
+vb025c,3251,walk
+vb025d,3251,walk
+vb026b,2719,run
+vb026c,2719,run
+vb026d,2719,run
+vb027b,4549,open
+vb027c,4549,open
+vb027d,4549,open
+vb028b,2697,close
+vb028c,2697,close
+vb028d,2697,close
+vb057b,2342,cook
+vb057c,2342,cook
+vb057d,2342,cook
+vb058b,3323,wash
+vb058c,3323,wash
+vb058d,3323,wash
+vb059b,3351,clean
+vb059c,3351,clean
+vb059d,3351,clean
+vb060b,6627,wear
+vb060c,6627,wear
+vb060d,6627,wear
+vb061b,2712,drive
+vb061c,2712,drive
+vb061d,2712,drive
+vb062b,4671,travel
+vb062c,4671,travel
+vb062d,4671,travel
+vb063b,11708,arrive
+vb063c,11708,arrive
+vb063d,11708,arrive
+vb064b,2806,go out
+vb064c,2806,go out
+vb064d,2806,go out
+vb065b,2742,enter
+vb065c,2742,enter
+vb065d,2742,enter
+vb066b,6617,go up
+vb066c,6617,go up
+vb066d,6617,go up
+vb067b,6053,go down
+vb067c,6053,go down
+vb067d,6053,go down
+vb068b,6248,return
+vb068c,6248,return
+vb068d,6248,return
+vb069b,7302,live
+vb069c,7302,live
+vb069d,7302,live
+vb084b,3299,rest
+vb084c,3299,rest
+vb084d,3299,rest
+vb085b,34337,stay up late
+vb085c,34337,stay up late
+vb085d,34337,stay up late
+vb086b,6548,get up
+vb086c,6548,get up
+vb086d,6548,get up
+vb087b,2370,shower
+vb087c,2370,shower
+vb087d,2370,shower
+vb115b,6568,swim
+vb115c,6568,swim
+vb115d,6568,swim
+vb116b,2478,fly
+vb116c,2478,fly
+vb116d,2478,fly
+vb117b,4582,fall
+vb117c,4582,fall
+vb117d,4582,fall
+vb131b,0,hurry
+vb131c,0,hurry
+vb131d,0,hurry
+vb132b,37926,be late
+vb132c,37926,be late
+vb132d,37926,be late
+vb133b,38100,pass by
+vb133c,38100,pass by
+vb133d,38100,pass by
+vb134b,6006,turn
+vb134c,6006,turn
+vb134d,6006,turn
+vb152b,7167,move
+vb152c,7167,move
+vb152d,7167,move
+vb155b,34337,stay
+vb155c,34337,stay
+vb155d,34337,stay
+vb158b,32218,sleep over
+vb158c,32218,sleep over
+vb158d,32218,sleep over
+vb159b,8726,clean up
+vb159c,8726,clean up
+vb159d,8726,clean up
+vb017b,3345,chat
+vb017c,3345,chat
+vb017d,3345,chat
+vb018b,2381,hear
+vb018c,2381,hear
+vb018d,2381,hear
+vb019b,5973,read
+vb019c,5973,read
+vb019d,5973,read
+vb020b,2380,write
+vb020c,2380,write
+vb020d,2380,write
+vb033b,2387,study
+vb033c,2387,study
+vb033d,2387,study
+vb034b,8029,learn
+vb034c,8029,learn
+vb034d,8029,learn
+vb035b,26809,teach
+vb035c,26809,teach
+vb035d,26809,teach
+vb039b,8662,think
+vb039c,8662,think
+vb039d,8662,think
+vb040b,39109,i think
+vb040c,39109,i think
+vb040d,39109,i think
+vb041b,11357,remember
+vb041c,11357,remember
+vb041d,11357,remember
+vb042b,26258,forget
+vb042c,26258,forget
+vb042d,26258,forget
+vb052b,4686,call
+vb052c,4686,call
+vb052d,4686,call
+vb053b,9840,ask
+vb053c,9840,ask
+vb053d,9840,ask
+vb054b,9030,answer
+vb054c,9030,answer
+vb054d,9030,answer
+vb090b,0,believe
+vb090c,0,believe
+vb090d,0,believe
+vb091b,37861,agree
+vb091c,37861,agree
+vb091d,37861,agree
+vb092b,5525,refuse
+vb092c,5525,refuse
+vb092d,5525,refuse
+vb093b,21010,allow
+vb093c,21010,allow
+vb093d,21010,allow
+vb094b,11694,prefer
+vb094c,11694,prefer
+vb094d,11694,prefer
+vb095b,6483,choose
+vb095c,6483,choose
+vb095d,6483,choose
+vb096b,11694,decide
+vb096c,11694,decide
+vb096d,11694,decide
+vb101b,5590,dream
+vb101c,5590,dream
+vb101d,5590,dream
+vb105b,11308,show
+vb105c,11308,show
+vb105d,11308,show
+vb106b,8579,explain
+vb106c,8579,explain
+vb106d,8579,explain
+vb107b,11752,repeat
+vb107c,11752,repeat
+vb107d,11752,repeat
+vb108b,37085,translate
+vb108c,37085,translate
+vb108d,37085,translate
+vb109b,2714,count
+vb109c,2714,count
+vb109d,2714,count
+vb124b,8242,lie
+vb124c,8242,lie
+vb124d,8242,lie
+vb141b,37046,promise
+vb141c,37046,promise
+vb141d,37046,promise
+vb142b,0,apologize
+vb142c,0,apologize
+vb142d,0,apologize
+vb143b,38783,thank
+vb143c,38783,thank
+vb143d,38783,thank
+vb145b,16605,check
+vb145c,16605,check
+vb145d,16605,check
+vb149b,39109,get to know
+vb149c,39109,get to know
+vb149d,39109,get to know
+vb150b,5441,wish
+vb150c,5441,wish
+vb150d,5441,wish
+vb168b,39109,to know how to
+vb168c,39109,to know how to
+vb168d,39109,to know how to
+vb169b,12349,to mind
+vb169c,12349,to mind
+vb169d,12349,to mind
+vb037b,8194,please
+vb037c,8194,please
+vb037d,8194,please
+vb038b,38936,hate
+vb038c,38936,hate
+vb038d,38936,hate
+vb055b,2439,play
+vb055c,2439,play
+vb055d,2439,play
+vb056b,2474,watch
+vb056c,2474,watch
+vb056d,2474,watch
+vb070b,7302,live
+vb070c,7302,live
+vb070d,7302,live
+vb071b,2731,die
+vb071c,2731,die
+vb071d,2731,die
+vb078b,39520,meet
+vb078c,39520,meet
+vb078d,39520,meet
+vb079b,4772,visit
+vb079c,4772,visit
+vb079d,4772,visit
+vb080b,13354,laugh
+vb080c,13354,laugh
+vb080d,13354,laugh
+vb081b,3239,cry
+vb081c,3239,cry
+vb081d,3239,cry
+vb082b,3293,feel
+vb082c,3293,feel
+vb082d,3293,feel
+vb083b,5484,hurt
+vb083c,5484,hurt
+vb083d,5484,hurt
+vb088b,24368,pray
+vb088c,24368,pray
+vb088d,24368,pray
+vb089b,5306,fast
+vb089c,5306,fast
+vb089d,5306,fast
+vb120b,4576,kiss
+vb120c,4576,kiss
+vb120d,4576,kiss
+vb121b,4550,hug
+vb121c,4550,hug
+vb121d,4550,hug
+vb122b,6965,get married
+vb122c,6965,get married
+vb122d,6965,get married
+vb123b,21537,joke
+vb123c,21537,joke
+vb123d,21537,joke
+vb126b,0,get upset
+vb126c,0,get upset
+vb126d,0,get upset
+vb127b,38258,be afraid
+vb127c,38258,be afraid
+vb127d,38258,be afraid
+vb128b,6873,get tired
+vb128c,6873,get tired
+vb128d,6873,get tired
+vb129b,2376,get sick
+vb129c,2376,get sick
+vb129d,2376,get sick
+vb130b,6873,get bored
+vb130c,6873,get bored
+vb130d,6873,get bored
+vb135b,7108,take a photo
+vb135c,7108,take a photo
+vb135d,7108,take a photo
+vb136b,2652,dance
+vb136c,2652,dance
+vb136d,2652,dance
+vb137b,2315,sing
+vb137c,2315,sing
+vb137d,2315,sing
+vb138b,5506,draw
+vb138c,5506,draw
+vb138d,5506,draw
+vb139b,11287,invite
+vb139c,11287,invite
+vb139d,11287,invite
+vb140b,6969,celebrate
+vb140c,6969,celebrate
+vb140d,6969,celebrate
+vb147b,2486,smell
+vb147c,2486,smell
+vb147d,2486,smell
+vb148b,37834,taste
+vb148c,37834,taste
+vb148d,37834,taste
+vb151b,39562,grow up
+vb151c,39562,grow up
+vb151d,39562,grow up
+vb153b,7218,win
+vb153c,7218,win
+vb153d,7218,win
+vb154b,6175,lose
+vb154c,6175,lose
+vb154d,6175,lose
+vb170b,32780,calm down
+vb170c,32780,calm down
+vb170d,32780,calm down
+vb029b,6457,buy
+vb029c,6457,buy
+vb029d,6457,buy
+vb030b,6652,sell
+vb030c,6652,sell
+vb030d,6652,sell
+vb031b,6457,pay
+vb031c,6457,pay
+vb031d,6457,pay
+vb032b,2599,work
+vb032c,2599,work
+vb032d,2599,work
+vb048b,6175,lose
+vb048c,6175,lose
+vb048d,6175,lose
+vb049b,5447,put
+vb049c,5447,put
+vb049d,5447,put
+vb050b,7280,bring
+vb050c,7280,bring
+vb050d,7280,bring
+vb051b,21828,send
+vb051c,21828,send
+vb051d,21828,send
+vb076b,8053,change
+vb076c,8053,change
+vb076d,8053,change
+vb077b,6139,carry
+vb077c,6139,carry
+vb077d,6139,carry
+vb102b,3369,break
+vb102c,3369,break
+vb102d,3369,break
+vb103b,6910,fix
+vb103c,6910,fix
+vb103d,6910,fix
+vb104b,2713,build
+vb104c,2713,build
+vb104d,2713,build
+vb110b,40008,spend
+vb110c,40008,spend
+vb110d,40008,spend
+vb111b,4556,save
+vb111c,4556,save
+vb111d,4556,save
+vb112b,0,borrow
+vb112c,0,borrow
+vb112d,0,borrow
+vb113b,8012,rent
+vb113c,8012,rent
+vb113d,8012,rent
+vb114b,11251,order
+vb114c,11251,order
+vb114d,11251,order
+vb118b,6543,throw
+vb118c,6543,throw
+vb118d,6543,throw
+vb119b,7271,hold
+vb119c,7271,hold
+vb119d,7271,hold
+vb125b,8209,steal
+vb125c,8209,steal
+vb125d,8209,steal
+vb146b,15986,charge
+vb146c,15986,charge
+vb146d,15986,charge
+vb156b,39109,to keep
+vb156c,39109,to keep
+vb156d,39109,to keep
+vb157b,17044,get
+vb157c,17044,get
+vb157d,17044,get
+vb160b,21818,turn on
+vb160c,21818,turn on
+vb160d,21818,turn on
+vb161b,11739,turn off
+vb161c,11739,turn off
+vb161d,11739,turn off
+vb162b,7146,fill
+vb162c,7146,fill
+vb162d,7146,fill
+vb163b,4767,empty
+vb163c,4767,empty
+vb163d,4767,empty
+vb164b,5484,cut
+vb164c,5484,cut
+vb164d,5484,cut
+vb165b,6513,hit
+vb165c,6513,hit
+vb165d,6513,hit
+vb166b,4638,push
+vb166c,4638,push
+vb166d,4638,push
+vb167b,36601,pull
+vb167c,36601,pull
+vb167d,36601,pull

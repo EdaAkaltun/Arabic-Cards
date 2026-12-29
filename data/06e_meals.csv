@@ -1,0 +1,42 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+fd037,2,soup,شوربة,shurba,شوربة,shoorba,حساء,7asaa2,w,
+fd038,2,salad,سلطة,salata,سلطة,salata,سلطة,salata,w,
+fd039,2,sandwich,ساندوتش,sandawitsh,سندويشة,sandwiisha,شطيرة,shatiira,w,
+fd044,2,sweets / dessert,حلويات,7alawiyyaat,حلو,7ilu,حلويات,7alawiyyaat,w,
+fd045,2,cake,تورتة / كيكة,torta / keeka,كيك,keek,كعكة,ka3ka,w,
+fd046,2,chocolate,شوكولاتة,shukulaata,چاكليت,chaakleet,شوكولاتة,shuukuulaata,w,
+fd047,2,ice cream,آيس كريم,ays kriim,آيس كريم,ais kriim,مثلجات,muthallajaat,w,
+fd048,1,breakfast,فطار,fitaar,ريوق,riyuug,فطور,futuur,w,KW riyuug = breakfast
+fd049,1,lunch,غدا,ghada,غدا,ghada,غداء,ghadaa2,w,
+fd050,1,dinner,عشا,3asha,عشا,3asha,عشاء,3ashaa2,w,
+fd051,1,I'm hungry,أنا جعان,ana ga3aan,آنا يوعان,aana yuu3aan,أنا جائع,anaa jaa2i3,p,woman: EG ga3aana / KW yuu3aana
+fd053,1,I'm full,شبعت,shibi3t,شبعت,shiba3t,شبعت,shabi3tu,p,
+fd054,1,delicious,حلو,7ilw,لذيذ / زاكي,ladhiidh / zaaki,لذيذ,ladhiidh,w,KW zaaki = tasty
+fd055,1,it's really tasty!,طعمه حلو قوي!,ta3mu 7ilw awi!,وايد زاكي!,waayid zaaki!,لذيذ جدا!,ladhiidh jiddan!,p,
+fd056,2,spicy / hot,حراق,7arraa2,حار,7aar,حار,7aarr,w,
+fd057,2,sweet,مسكر,misakkar,حلو,7ilu,حلو,7ulw,w,
+fd058,2,salty,مالح,maali7,مالح,maali7,مالح,maali7,w,
+fd059,2,sour,حامض,7aamid,حامض,7aamid,حامض,7aamid,w,
+fd060,2,cold (drink / food),ساقع,saa2i3,بارد,baarid,بارد,baarid,w,EG saa2i3 for drinks
+fd061,2,hot (temperature),سخن,sukhn,حار,7aar,ساخن,saakhin,w,
+fd062,2,fresh,طازة,taaza,طازج,taazij,طازج,taazij,w,
+fd063,2,raw,ني,nayy,ني,nayy,نيء,nayy2,w,
+fd064,2,cooked,مطبوخ,matbuukh,مطبوخ,matbuukh,مطبوخ,matbuukh,w,
+fd065,2,fried,مقلي,ma2li,مقلي,magli,مقلي,maqlii,w,
+fd066,2,grilled,مشوي,mashwi,مشوي,mashwi,مشوي,mashwii,w,
+fd085,3,koshari (Egyptian dish),كشري,koshari,كشري,koshari,كشري,kushari,w,
+fd086,3,machboos (Kuwaiti rice dish),مكبوس,makbuus,مچبوس,machbuus,مكبوس,makbuus,w,
+fd087,3,molokhia,ملوخية,mulukhiyya,ملوخية,mulookhiyya,ملوخية,muluukhiyya,w,
+fd088,3,falafel,طعمية,ta3miyya,فلافل,falaafil,فلافل,falaafil,w,EG ta3miyya = falafel
+fd089,3,shawarma,شاورما,shawirma,شاورما,shaawirma,شاورما,shaawirmaa,w,
+fd090,2,snack,سناك,snaak,سناك,snaak,وجبة خفيفة,wajba khafiifa,w,
+fd091,2,meal,وجبة,wagba,وجبة,wajba,وجبة,wajba,w,
+fd092,2,I don't eat ...,أنا مبكلش ...,ana mabakulsh ...,آنا ما آكل ...,aana ma aakil ...,أنا لا آكل ...,anaa laa aakul ...,p,
+fd093,2,I'm vegetarian,أنا نباتي,ana nabaati,آنا نباتي,aana nabaati,أنا نباتي,anaa nabaatii,p,
+fd095,1,eat! (help yourself),كل!,kul!,كل!,kil!,كل!,kul!,w,hosts say this a lot
+fd096,2,enough thank you (refusing more),كفاية شكرا,kifaaya shukran,بس مشكور,bas mashkuur,يكفي شكرا,yakfii shukran,p,
+fd098,2,kitchen,مطبخ,matbakh,مطبخ,matbakh,مطبخ,matbakh,w,
+fd099,2,oven,فرن,furn,فرن,firin,فرن,furn,w,
+fd100,2,fridge,تلاجة,tallaaga,ثلاجة,thallaaja,ثلاجة,thallaaja,w,
+fd103,2,the food is ready,الأكل جاهز,il-akl gaahiz,الأكل جاهز,il-akil jaahiz,الطعام جاهز,at-ta3aam jaahiz,p,
+fd104,2,come and eat,تعالى كل,ta3aala kul,تعال كل,ta3aal kil,تعال وكل,ta3aal wa kul,p,

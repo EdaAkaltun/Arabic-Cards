@@ -1,0 +1,28 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+sc001,1,clothes,هدوم,huduum,هدوم / ملابس,hduum / malaabis,ملابس,malaabis,w,
+sc002,1,shirt,قميص,2amiis,قميص,gamiis,قميص,qamiis,w,
+sc003,1,T-shirt,تي شيرت,tii shirt,فانيلة,faniila,قميص قصير,qamiis qasiir,w,
+sc004,1,trousers,بنطلون,bantaloon,بنطرون,bantaroon,بنطال,bintaal,w,
+sc005,1,dress,فستان,fustaan,نفنوف,nafnuuf,فستان,fustaan,w,KW nafnuuf = dress
+sc006,1,shoes,جزمة,gazma,جوتي,juuti,حذاء,7idhaa2,w,KW juuti = shoes
+sc007,1,sandals / slippers,شبشب,shibshib,نعال,na3aal,نعال,ni3aal,w,
+sc008,2,socks,شراب,sharaab,دلاغات,dlaaghaat,جوارب,jawaarib,w,
+sc009,2,jacket / coat,جاكيت,jakitt,جاكيت,jaakeet,سترة,sutra,w,
+sc010,2,dishdasha (Gulf men's robe),جلابية,gallabiyya,دشداشة,dishdaasha,ثوب,thawb,w,EG gallabiyya = Egyptian robe
+sc011,2,abaya,عباية,3abaaya,عباة,3abaa,عباءة,3abaa2a,w,
+sc012,2,headscarf,طرحة,tar7a,شيلة,shaila,حجاب,7ijaab,w,
+sc013,2,Gulf men's headdress,شماغ / غترة,shmaagh / ghutra,غترة,ghitra,غترة,ghutra,w,
+sc014,2,hat / cap,طاقية / كاب,ta2iyya / kaab,كاب,kaab,قبعة,qubba3a,w,
+sc015,2,bag / handbag,شنطة,shanta,جنطة,janta,حقيبة,7aqiiba,w,
+sc016,2,wallet,محفظة,ma7faza,بوك,book,محفظة,mi7faza,w,KW book = wallet
+sc017,2,ring,خاتم,khaatim,خاتم / محبس,khaatim / mi7bas,خاتم,khaatam,w,
+sc018,2,gold,دهب,dahab,ذهب,dhahab,ذهب,dhahab,w,
+sc019,2,perfume,برفان / ريحة,barfaan / ree7a,عطر / دهن عود,3itir / dihin 3uud,عطر,3itr,w,KW dihin 3uud = oud oil
+sc043,2,wear it in good health (compliment),مبروك عليك,mabruuk 3aleek,تتهنى فيه,tit-hanna fiih,مبارك عليك,mubaarak 3alayk,p,said about new clothes
+sc044,2,it suits you,لايق عليك,laayi2 3aleek,لابق عليك,laabig 3alaik,يناسبك,yunaasibuk,p,
+sc045,2,fashion / style,موضة,mooda,موضة / ستايل,mooda / stail,موضة,muuda,w,
+sc046,2,cotton,قطن,2utn,قطن,gutun,قطن,qutn,w,
+sc047,3,leather,جلد,gild,جلد,jild,جلد,jild,w,
+sc048,3,jewellery,مجوهرات,mugawharaat,ذهب,dhahab,مجوهرات,mujawharaat,w,
+sc049,3,watch (wristwatch),ساعة إيد,saa3it iid,ساعة,saa3a,ساعة يد,saa3at yad,w,
+sc050,3,sunglasses,نضارة شمس,naddaarit shams,نظارة شمسية,nadhdhaara shamsiyya,نظارة شمسية,nazzaara shamsiyya,w,

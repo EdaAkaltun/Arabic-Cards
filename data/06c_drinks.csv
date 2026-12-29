@@ -1,0 +1,12 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+fd002,1,water,مية,mayya,ماي,maay,ماء,maa2,w,
+fd010,1,milk,لبن,laban,حليب,7aliib,حليب,7aliib,w,EG laban = milk / KW laban = buttermilk
+fd011,1,tea,شاي,shaay,چاي,chaay,شاي,shaay,w,KW ش→ch here
+fd012,1,coffee,قهوة,ahwa,قهوة,gahwa,قهوة,qahwa,w,KW gahwa often = Arabic coffee
+fd013,1,juice,عصير,3asiir,عصير,3asiir,عصير,3asiir,w,
+fd052,1,I'm thirsty,أنا عطشان,ana 3atshaan,آنا عطشان,aana 3atshaan,أنا عطشان,anaa 3atshaan,p,
+fd070,2,without sugar,من غير سكر,min gheer sukkar,بدون شكر,biduun shakar,بدون سكر,biduun sukkar,p,
+fd071,2,a little sugar,سكر خفيف,sukkar khafiif,شكر شوي,shakar shwayy,سكر قليل,sukkar qaliil,p,
+fd077,2,glass (for water),كوباية,kubbaaya,غلاص,ghlaas,كأس,ka2s,w,
+fd081,2,bottle,إزازة,izaaza,بطل,bootil,زجاجة,zujaaja,w,KW bootil from 'bottle'
+fd097,2,water bottle,إزازة مية,izaazit mayya,بطل ماي,bootil maay,زجاجة ماء,zujaajat maa2,p,

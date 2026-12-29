@@ -1,0 +1,145 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+vb017,2,I'll chat,هدردش,hadardish,بسولف,basoolif,سأدردش,sa-udardish,v,EG dardish - yidardish / KW soolaf - ysoolif · KW suwaalif = chats / stories
+vb017b,3,you'll chat (to a man),هتدردش,hatdardish,بتسولف,bitsoolif,ستدردش,sa-tudardish,v,
+vb017c,2,he chatted,دردش,dardish,سولف,soolaf,دردش,dardasha,v,
+vb017d,3,she chats,بتدردش,bitdardish,تسولف,tsoolif,تدردش,tudardish,v,
+vb018,1,I'll hear,هسمع,hasma3,بسمع,basma3,سأسمع,sa-asma3,v,EG simi3 - yisma3 / KW sima3 - yisma3
+vb018b,2,you'll hear (to a man),هتسمع,hatisma3,بتسمع,bitisma3,ستسمع,sa-tasma3,v,
+vb018c,1,he heard,سمع,simi3,سمع,sima3,سمع,sami3a,v,
+vb018d,2,she hears,بتسمع,bitisma3,تسمع,tisma3,تسمع,tasma3,v,
+vb019,1,I'll read,هقرا,ha2ra,بقرا,bagra,سأقرأ,sa-aqra2,v,EG 2ara - yi2ra / KW gara - yigra
+vb019b,2,you'll read (to a man),هتقرا,hati2ra,بتقرا,bitigra,ستقرأ,sa-taqra2,v,
+vb019c,1,he read,قرا,2ara,قرا,gara,قرأ,qara2a,v,
+vb019d,2,she reads,بتقرا,biti2ra,تقرا,tigra,تقرأ,taqra2,v,
+vb020,1,I'll write,هكتب,haktib,بكتب,baktib,سأكتب,sa-aktub,v,EG katab - yiktib / KW kitab - yiktib
+vb020b,2,you'll write (to a man),هتكتب,hatiktib,بتكتب,bitiktib,ستكتب,sa-taktub,v,
+vb020c,1,he wrote,كتب,katab,كتب,kitab,كتب,kataba,v,
+vb020d,2,she writes,بتكتب,bitiktib,تكتب,tiktib,تكتب,taktub,v,
+vb033,1,I'll study,هذاكر,hazaakir,بدرس,badris,سأدرس,sa-adrus,v,EG zaakir - yizaakir / KW diras - yidris
+vb033b,2,you'll study (to a man),هتذاكر,hatzaakir,بتدرس,bitidris,ستدرس,sa-tadrus,v,
+vb033c,1,he studied,ذاكر,zaakir,درس,diras,درس,darasa,v,
+vb033d,2,she studies,بتذاكر,bitzaakir,تدرس,tidris,تدرس,tadrus,v,
+vb034,1,I'll learn,هتعلم,hat3allim,بتعلم,bat3allam,سأتعلم,sa-ata3allam,v,EG it3allim - yit3allim / KW t3allam - yit3allam
+vb034b,2,you'll learn (to a man),هتتعلم,hatit3allim,بتتعلم,bitit3allam,ستتعلم,sa-tata3allam,v,
+vb034c,1,he learned,اتعلم,it3allim,تعلم,t3allam,تعلم,ta3allama,v,
+vb034d,2,she learns,بتتعلم,bitit3allim,تتعلم,tit3allam,تتعلم,tata3allam,v,
+vb035,2,I'll teach,هعلم,ha3allim,بعلم,ba3allim,سأعلم,sa-u3allim,v,EG 3allim - yi3allim / KW 3allam - y3allim
+vb035b,3,you'll teach (to a man),هتعلم,hat3allim,بتعلم,bit3allim,ستعلم,sa-tu3allim,v,
+vb035c,2,he taught,علم,3allim,علم,3allam,علم,3allama,v,
+vb035d,3,she teaches,بتعلم,bit3allim,تعلم,t3allim,تعلم,tu3allim,v,
+vb039,1,I'll think,هفكر,hafakkar,بفكر,bafakkir,سأفكر,sa-ufakkir,v,EG fakkar - yifakkar / KW fakkar - yfakkir
+vb039b,2,you'll think (to a man),هتفكر,hatfakkar,بتفكر,bitfakkir,ستفكر,sa-tufakkir,v,
+vb039c,1,he thought,فكر,fakkar,فكر,fakkar,فكر,fakkara,v,
+vb039d,2,she thinks,بتفكر,bitfakkar,تفكر,tfakkir,تفكر,tufakkir,v,
+vb040,1,I think so,أفتكر كده,aftikir kida,أعتقد جذي,a3tigid chidhi,أعتقد ذلك,a3taqidu dhaalik,v,
+vb040b,2,do you think so? (to a man),تفتكر؟,tiftikir?,تعتقد؟,ti3tigid?,هل تعتقد ذلك؟,hal ta3taqid dhaalik?,v,
+vb040c,1,he thought that ...,كان فاكر إن ...,kaan faakir inn ...,كان يعتقد إن ...,kaan yi3tigid inn ...,اعتقد أن ...,i3taqada anna ...,v,
+vb040d,2,she thinks that ...,بتفتكر إن ...,bitiftikir inn ...,تعتقد إن ...,ti3tigid inn ...,تعتقد أن ...,ta3taqid anna ...,v,
+vb041,1,I'll remember,هفتكر,haftikir,بتذكر,batdhakkar,سأتذكر,sa-atadhakkar,v,EG iftakar - yiftikir / KW tdhakkar - yitdhakkar
+vb041b,2,you'll remember (to a man),هتفتكر,hatiftikir,بتتذكر,bititdhakkar,ستتذكر,sa-tatadhakkar,v,
+vb041c,1,he remembered,افتكر,iftakar,تذكر,tdhakkar,تذكر,tadhakkara,v,
+vb041d,2,she remembers,بتفتكر,bitiftikir,تتذكر,titdhakkar,تتذكر,tatadhakkar,v,
+vb042,1,I'll forget,هنسى,hansa,بنسى,bansa,سأنسى,sa-ansaa,v,EG nisi - yinsa / KW nisa - yinsa
+vb042b,2,you'll forget (to a man),هتنسى,hatinsa,بتنسى,bitinsa,ستنسى,sa-tansaa,v,
+vb042c,1,he forgot,نسي,nisi,نسى,nisa,نسي,nasiya,v,
+vb042d,2,she forgets,بتنسى,bitinsa,تنسى,tinsa,تنسى,tansaa,v,
+vb052,1,I'll call,هتصل,hattisil,بتصل,battisil,سأتصل,sa-attasil,v,EG ittasal - yittisil / KW ittasal - yittisil
+vb052b,2,you'll call (to a man),هتتصل,hatittisil,بتتصل,bitittisil,ستتصل,sa-tattasil,v,
+vb052c,1,he called,اتصل,ittasal,اتصل,ittasal,اتصل,ittasala,v,
+vb052d,2,she calls,بتتصل,bitittisil,تتصل,tittisil,تتصل,tattasil,v,
+vb053,1,I'll ask,هسأل,has2al,بسأل,bas2al,سأسأل,sa-as2al,v,EG sa2al - yis2al / KW sa2al - yis2al
+vb053b,2,you'll ask (to a man),هتسأل,hatis2al,بتسأل,bitis2al,ستسأل,sa-tas2al,v,
+vb053c,1,he asked,سأل,sa2al,سأل,sa2al,سأل,sa2ala,v,
+vb053d,2,she asks,بتسأل,bitis2al,تسأل,tis2al,تسأل,tas2al,v,
+vb054,1,I'll answer,هرد,harudd,برد,barid,سأجيب,sa-ujiib,v,EG radd - yirudd / KW radd - yrid
+vb054b,2,you'll answer (to a man),هترد,hatrudd,بترد,bitrid,ستجيب,sa-tujiib,v,
+vb054c,1,he answered,رد,radd,رد,radd,أجاب,ajaaba,v,
+vb054d,2,she answers,بترد,bitrudd,ترد,trid,تجيب,tujiib,v,
+vb090,2,I'll believe,هصدق,hasadda2,بصدق,basaddig,سأصدق,sa-usaddiq,v,EG sadda2 - yisadda2 / KW saddag - ysaddig
+vb090b,3,you'll believe (to a man),هتصدق,hatsadda2,بتصدق,bitsaddig,ستصدق,sa-tusaddiq,v,
+vb090c,2,he believed,صدق,sadda2,صدق,saddag,صدق,saddaqa,v,
+vb090d,3,she believes,بتصدق,bitsadda2,تصدق,tsaddig,تصدق,tusaddiq,v,
+vb091,2,I'll agree,هوافق,hawaafi2,بوافق,bawaafig,سأوافق,sa-uwaafiq,v,EG waafi2 - yiwaafi2 / KW waafag - ywaafig
+vb091b,3,you'll agree (to a man),هتوافق,hatwaafi2,بتوافق,bitwaafig,ستوافق,sa-tuwaafiq,v,
+vb091c,2,he agreed,وافق,waafi2,وافق,waafag,وافق,waafaqa,v,
+vb091d,3,she agrees,بتوافق,bitwaafi2,توافق,twaafig,توافق,tuwaafiq,v,
+vb092,2,I'll refuse,هرفض,harfud,برفض,barfid,سأرفض,sa-arfud,v,EG rafad - yirfud / KW rifad - yirfid
+vb092b,3,you'll refuse (to a man),هترفض,hatirfud,بترفض,bitirfid,سترفض,sa-tarfud,v,
+vb092c,2,he refused,رفض,rafad,رفض,rifad,رفض,rafada,v,
+vb092d,3,she refuses,بترفض,bitirfud,ترفض,tirfid,ترفض,tarfud,v,
+vb093,2,I'll allow (it),هسمح,hasma7,بسمح,basma7,سأسمح,sa-asma7,v,EG sama7 - yisma7 / KW sima7 - yisma7
+vb093b,3,you'll allow (it) (to a man),هتسمح,hatisma7,بتسمح,bitisma7,ستسمح,sa-tasma7,v,
+vb093c,2,he allowed (it),سمح,sama7,سمح,sima7,سمح,sama7a,v,
+vb093d,3,she allows (it),بتسمح,bitisma7,تسمح,tisma7,تسمح,tasma7,v,
+vb094,2,I'll prefer,هفضل,hafaddal,بفضل,bafaddil,سأفضل,sa-ufaddil,v,EG faddal - yifaddal / KW faddal - yfaddil
+vb094b,3,you'll prefer (to a man),هتفضل,hatfaddal,بتفضل,bitfaddil,ستفضل,sa-tufaddil,v,
+vb094c,2,he preferred,فضل,faddal,فضل,faddal,فضل,faddala,v,
+vb094d,3,she prefers,بتفضل,bitfaddal,تفضل,tfaddil,تفضل,tufaddil,v,
+vb095,2,I'll choose,هختار,hakhtaar,بختار,bakhtaar,سأختار,sa-akhtaar,v,EG ikhtaar - yikhtaar / KW ikhtaar - yikhtaar
+vb095b,3,you'll choose (to a man),هتختار,hatikhtaar,بتختار,bitikhtaar,ستختار,sa-takhtaar,v,
+vb095c,2,he chose,اختار,ikhtaar,اختار,ikhtaar,اختار,ikhtaara,v,
+vb095d,3,she chooses,بتختار,bitikhtaar,تختار,tikhtaar,تختار,takhtaar,v,
+vb096,2,I'll decide,هقرر,ha2arrar,بقرر,bagarrir,سأقرر,sa-uqarrir,v,EG 2arrar - yi2arrar / KW garrar - ygarrir
+vb096b,3,you'll decide (to a man),هتقرر,hat2arrar,بتقرر,bitgarrir,ستقرر,sa-tuqarrir,v,
+vb096c,2,he decided,قرر,2arrar,قرر,garrar,قرر,qarrara,v,
+vb096d,3,she decides,بتقرر,bit2arrar,تقرر,tgarrir,تقرر,tuqarrir,v,
+vb101,3,I'll dream,هحلم,ha7lam,بحلم,ba7lam,سأحلم,sa-a7lum,v,EG 7ilim - yi7lam / KW 7ilam - yi7lam
+vb101b,3,you'll dream (to a man),هتحلم,hati7lam,بتحلم,biti7lam,ستحلم,sa-ta7lum,v,
+vb101c,3,he dreamed,حلم,7ilim,حلم,7ilam,حلم,7alama,v,
+vb101d,3,she dreams,بتحلم,biti7lam,تحلم,ti7lam,تحلم,ta7lum,v,
+vb105,2,I'll show,هوري,hawarri,بوري,bawarri,سأري,sa-urii,v,EG warra - yiwarri / KW warra - ywarri
+vb105b,3,you'll show (to a man),هتوري,hatwarri,بتوري,bitwarri,ستري,sa-turii,v,
+vb105c,2,he showed,ورى,warra,ورى,warra,أرى,araa,v,
+vb105d,3,she shows,بتوري,bitwarri,توري,twarri,تري,turii,v,
+vb106,2,I'll explain,هشرح,hashra7,بشرح,bashra7,سأشرح,sa-ashra7,v,EG shara7 - yishra7 / KW shira7 - yishra7
+vb106b,3,you'll explain (to a man),هتشرح,hatishra7,بتشرح,bitishra7,ستشرح,sa-tashra7,v,
+vb106c,2,he explained,شرح,shara7,شرح,shira7,شرح,shara7a,v,
+vb106d,3,she explains,بتشرح,bitishra7,تشرح,tishra7,تشرح,tashra7,v,
+vb107,2,I'll repeat,هكرر,hakarrar,بعيد,ba3iid,سأكرر,sa-ukarrir,v,EG karrar - yikarrar / KW 3aad - y3iid
+vb107b,3,you'll repeat (to a man),هتكرر,hatkarrar,بتعيد,bit3iid,ستكرر,sa-tukarrir,v,
+vb107c,2,he repeated,كرر,karrar,عاد,3aad,كرر,karrara,v,
+vb107d,3,she repeats,بتكرر,bitkarrar,تعيد,t3iid,تكرر,tukarrir,v,
+vb108,3,I'll translate,هترجم,hatargim,بترجم,batarjim,سأترجم,sa-utarjim,v,EG targim - yitargim / KW tarjam - ytarjim
+vb108b,3,you'll translate (to a man),هتترجم,hattargim,بتترجم,bittarjim,ستترجم,sa-tutarjim,v,
+vb108c,3,he translated,ترجم,targim,ترجم,tarjam,ترجم,tarjama,v,
+vb108d,3,she translates,بتترجم,bittargim,تترجم,ttarjim,تترجم,tutarjim,v,
+vb109,3,I'll count,هعد,ha3idd,بعد,ba3idd,سأعد,sa-a3udd,v,EG 3add - yi3idd / KW 3add - y3idd
+vb109b,3,you'll count (to a man),هتعد,hat3idd,بتعد,bit3idd,ستعد,sa-ta3udd,v,
+vb109c,3,he counted,عد,3add,عد,3add,عد,3adda,v,
+vb109d,3,she counts,بتعد,bit3idd,تعد,t3idd,تعد,ta3udd,v,
+vb124,3,I'll lie,هكدب,hakdib,بچذب,bachdhib,سأكذب,sa-akdhib,v,EG kidib - yikdib / KW chidhab - yichdhib · KW ك→ch
+vb124b,3,you'll lie (to a man),هتكدب,hatikdib,بتچذب,bitichdhib,ستكذب,sa-takdhib,v,
+vb124c,3,he lied,كدب,kidib,چذب,chidhab,كذب,kadhaba,v,
+vb124d,3,she lies,بتكدب,bitikdib,تچذب,tichdhib,تكذب,takdhib,v,
+vb141,3,I'll promise,هوعد,haw3id,بوعد,boo3id,سأعد,sa-a3id,v,EG wa3ad - yiw3id / KW wi3ad - yoo3id
+vb141b,3,you'll promise (to a man),هتوعد,hatiw3id,بتوعد,bitoo3id,ستعد,sa-ta3id,v,
+vb141c,3,he promised,وعد,wa3ad,وعد,wi3ad,وعد,wa3ada,v,
+vb141d,3,she promises,بتوعد,bitiw3id,توعد,too3id,تعد,ta3id,v,
+vb142,3,I'll apologize,هعتذر,ha3tizir,بعتذر,ba3tidhir,سأعتذر,sa-a3tadhir,v,EG i3tazar - yi3tizir / KW i3tidhar - yi3tidhir
+vb142b,3,you'll apologize (to a man),هتعتذر,hati3tizir,بتعتذر,biti3tidhir,ستعتذر,sa-ta3tadhir,v,
+vb142c,3,he apologized,اعتذر,i3tazar,اعتذر,i3tidhar,اعتذر,i3tadhara,v,
+vb142d,3,she apologizes,بتعتذر,biti3tizir,تعتذر,ti3tidhir,تعتذر,ta3tadhir,v,
+vb143,3,I'll thank,هشكر,hashkur,بشكر,bashkir,سأشكر,sa-ashkur,v,EG shakar - yushkur / KW shikar - yishkir
+vb143b,3,you'll thank (to a man),هتشكر,hatushkur,بتشكر,bitishkir,ستشكر,sa-tashkur,v,
+vb143c,3,he thanked,شكر,shakar,شكر,shikar,شكر,shakara,v,
+vb143d,3,she thanks,بتشكر,bitushkur,تشكر,tishkir,تشكر,tashkur,v,
+vb145,3,I'll check,هشيك,hashayyik,بشيك,bashayyik,سأتحقق,sa-ata7aqqaq,v,EG shayyik - yishayyik / KW shayyak - yshayyik
+vb145b,3,you'll check (to a man),هتشيك,hatshayyik,بتشيك,bitshayyik,ستتحقق,sa-tata7aqqaq,v,
+vb145c,3,he checked,شيك,shayyik,شيك,shayyak,تحقق,ta7aqqaqa,v,
+vb145d,3,she checks,بتشيك,bitshayyik,تشيك,tshayyik,تتحقق,tata7aqqaq,v,
+vb149,2,I'll get to know,هتعرف,hat3arraf,بتعرف,bat3arraf,سأتعرف,sa-ata3arraf,v,EG it3arraf 3ala - yit3arraf / KW t3arraf 3ala - yit3arraf
+vb149b,3,you'll get to know (to a man),هتتعرف,hatit3arraf,بتتعرف,bitit3arraf,ستتعرف,sa-tata3arraf,v,
+vb149c,2,he got to know,اتعرف على,it3arraf 3ala,تعرف على,t3arraf 3ala,تعرف على,ta3arrafa,v,
+vb149d,3,she gets to know,بتتعرف,bitit3arraf,تتعرف,tit3arraf,تتعرف,tata3arraf,v,
+vb150,2,I'll hope,هتمنى,hatmanna,بتمنى,batmanna,سأتمنى,sa-atamannaa,v,EG itmanna - yitmanna / KW tmanna - yitmanna
+vb150b,3,you'll hope (to a man),هتتمنى,hatitmanna,بتتمنى,bititmanna,ستتمنى,sa-tatamannaa,v,
+vb150c,2,he hoped,اتمنى,itmanna,تمنى,tmanna,تمنى,tamannaa,v,
+vb150d,3,she hopes,بتتمنى,bititmanna,تتمنى,titmanna,تتمنى,tatamannaa,v,
+vb168,2,I know how to drive,بعرف أسوق,ba3raf asuu2,أعرف أسوق,a3rif asuug,أعرف كيف أقود,a3rif kayfa aquud,v,EG ba3raf asuu2 = I know how to drive
+vb168b,3,do you know how to swim? (to a man),بتعرف تعوم؟,bti3raf ti3uum?,تعرف تسبح؟,ti3rif tisba7?,هل تعرف كيف تسبح؟,hal ta3rif kayfa tasba7?,v,
+vb168c,2,he knew how to fix it,كان بيعرف يصلحها,kaan biyi3raf yisalla7ha,كان يعرف يصلحها,kaan yi3rif ysalli7ha,كان يعرف كيف يصلحها,kaana ya3rif kayfa yusli7uhaa,v,
+vb168d,3,she knows how to cook,بتعرف تطبخ,bti3raf tutbukh,تعرف تطبخ,ti3rif titbakh,تعرف كيف تطبخ,ta3rif kayfa tatbukh,v,
+vb169,2,I don't mind,معنديش مانع,ma3andiish maani3,ما عندي مانع,ma 3indi maani3,لا مانع لدي,laa maani3a ladayy,v,
+vb169b,3,do you mind? (to a man),عندك مانع؟,3andak maani3?,عندك مانع؟,3indak maani3?,هل لديك مانع؟,hal ladayka maani3?,v,
+vb169c,2,he didn't mind,ماكانش عنده مانع,makansh 3andu maani3,ما كان عنده مانع,ma kaan 3inda maani3,لم يمانع,lam yumaani3,v,
+vb169d,3,it bothers her,بيضايقها,biydaay2ha,يضايقها,ydaayigha,يزعجها,yuz3ijuhaa,v,

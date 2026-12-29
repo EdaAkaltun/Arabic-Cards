@@ -1,0 +1,50 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+qc016,1,and,و,w,و,w,و,wa,w,
+qc017,1,or,أو / ولا,aw / walla,أو / ولا,aw / walla,أو,aw,w,walla in questions: tea walla coffee?
+qc018,1,but,بس / لكن,bass / laakin,بس / لكن,bas / laakin,لكن,laakin,w,
+qc019,1,because,عشان / علشان,3ashaan / 3alashaan,لأن,li2an,لأن,li2anna,w,
+qc020,1,so / then,يبقى / فـ,yib2a / fa,عيل / يعني,3ayal / ya3ni,إذن,idhan,w,
+qc021,1,if,لو,law,لو / إذا,law / idha,إذا / لو,idhaa / law,w,
+qc022,1,also / too,كمان,kamaan,بعد,ba3ad,أيضا,aydan,w,KW ba3ad = also (and 'after')
+qc023,1,only / just / enough,بس,bass,بس,bas,فقط,faqat,w,
+qc044,1,like / similar to,زي,zayy,مثل,mithil,مثل,mithl,w,
+qc045,1,very,قوي,2awi,وايد,waayid,جدا,jiddan,w,EG word comes after adjective
+qc046,1,a lot / many,كتير,kitiir,وايد,waayid,كثير,kathiir,w,
+qc047,1,a little,شوية,shwayya,شوي,shwayy,قليلا,qaliilan,w,
+qc048,1,more,أكتر,aktar,أكثر,akthar,أكثر,akthar,w,
+qc049,1,less,أقل,a2all,أقل,agall,أقل,aqall,w,
+qc050,1,all / every,كل,kull,كل,kil,كل,kull,w,
+qc051,1,something,حاجة,7aaga,شي,shay,شيء,shay2,w,
+qc052,1,nothing,ولا حاجة,wala 7aaga,ولا شي,wala shay,لا شيء,laa shay2,w,
+qc053,1,everything,كل حاجة,kull 7aaga,كل شي,kil shay,كل شيء,kullu shay2,w,
+qc054,1,somewhere / anywhere,أي حتة,ayy 7itta,أي مكان,ay makaan,أي مكان,ayyu makaan,p,
+qc055,1,always,دايما,dayman,دايما,daayman,دائما,daa2iman,w,
+qc056,1,never,أبدا,abadan,أبد,abad,أبدا,abadan,w,
+qc057,1,sometimes,أحيانا,a7yaanan,أحيانا,a7yaanan,أحيانا,a7yaanan,w,
+qc058,1,usually,عادة,3aadatan,عادة,3aadatan,عادة,3aadatan,w,
+qc059,1,still / not yet,لسه,lissa,للحين / بعد,lil7ain / ba3ad,ما زال / ليس بعد,maa zaal / laysa ba3d,w,
+qc060,1,already,خلاص,khalaas,خلاص,khalaas,قد / بالفعل,qad / bil-fi3l,w,
+qc061,1,maybe,يمكن,yimkin,يمكن,yimkin,ربما,rubbamaa,w,
+qc062,1,of course,طبعا,tab3an,أكيد / طبعا,akiid / tab3an,طبعا,tab3an,w,
+qc063,1,sure / definitely,أكيد,akiid,أكيد,akiid,بالتأكيد,bit-ta2kiid,w,
+qc064,1,really? / seriously?,بجد؟,bigad?,صج؟,sij?,حقا؟,7aqqan?,w,KW sij = really (from sidq)
+qc065,1,it's true / right,صح,sa7,صح,sa7,صحيح,sa7ii7,w,
+qc066,1,wrong / mistake,غلط,ghalat,غلط,ghalat,خطأ,khata2,w,
+qc067,1,I mean / like (filler),يعني,ya3ni,يعني,ya3ni,أعني,a3nii,w,most used filler word
+qc068,1,so / well (starting a sentence),طب,tab,زين,zain,حسنا,7asanan,w,
+qc069,1,anyway,على العموم,3ala il3umuum,المهم,ilmuhimm,على أي حال,3alaa ayyi 7aal,p,
+qc070,1,the important thing is,المهم,ilmuhimm,المهم,ilmuhimm,المهم,al-muhimm,w,
+qc071,2,for example,مثلا,masalan,مثلا,mathalan,مثلا,mathalan,w,
+qc072,2,especially,خصوصا,khusuusan,خصوصا,khusuusan,خصوصا,khusuusan,w,
+qc073,2,instead of,بدل,badal,بدال,bdaal,بدلا من,badalan min,w,
+qc074,2,except,إلا,illa,إلا,illa,إلا,illaa,w,
+qc075,2,until,لحد / لغاية,li7add / lighaayit,لين / إلى,lain / ila,حتى,7attaa,w,KW lain = until
+qc076,2,while / when (as),لما,lamma,يوم / لما,yom / lamma,عندما,3indamaa,w,KW yom also = when
+qc077,2,since,من ساعة ما,min saa3it ma,من يوم,min yom,منذ,mundhu,w,
+qc078,2,even,حتى,7atta,حتى,7atta,حتى,7attaa,w,
+qc079,2,although,مع إن,ma3a inn,مع إن,ma3a inn,مع أن,ma3a anna,w,
+qc080,2,that (I said that...),إن,inn,إن,inn,أن,anna,w,
+qc085,1,like this / so,كده,kida,جذي,chidhi,هكذا,haakadhaa,w,KW ك→ch
+qc086,1,not (with adjectives / nouns),مش,mish,مو,mu,ليس,laysa,w,EG mish kwayyis / KW mu zain
+qc087,1,whatever / anything (you like),أي حاجة,ayy 7aaga,أي شي,ay shay,أي شيء,ayyu shay2,p,
+qc088,2,according to,حسب,7asab,حسب,7asab,حسب,7asaba,w,

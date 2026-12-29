@@ -1,0 +1,14 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+hd035,2,towel,فوطة,foota,خاولي,khaawli,منشفة,minshafa,w,KW khaawli = towel
+hd036,2,soap,صابون,sabuun,صابون,saabuun,صابون,saabuun,w,
+hd037,2,shampoo,شامبو,shambu,شامبو,shaambo,شامبو,shaambuu,w,
+hd038,2,toothbrush,فرشة سنان,fursht sinaan,فرشة أسنان,firshat asnaan,فرشاة أسنان,furshaat asnaan,w,
+hd039,2,trash / garbage,زبالة,zibaala,زبالة,zibaala,قمامة,qumaama,w,
+hd040,2,trash can,صفيحة زبالة,safii7it zibaala,سطل زبالة,satil zibaala,سلة المهملات,sallat al-muhmalaat,w,
+hd071,2,clean,نضيف,nidiif,نظيف,nadhiif,نظيف,naziif,w,
+hd072,2,dirty,وسخ,wisikh,وصخ,wasikh,متسخ,muttasikh,w,
+hd073,2,messy,مكركب,mkarkib,مخربط,mkharbat,فوضوي,fawdawii,w,
+hd074,2,cleaning the house,تنضيف البيت,tandiif ilbeet,تنظيف البيت,tandhiif ilbait,تنظيف البيت,tanziif al-bayt,p,
+hd075,2,laundry,غسيل,ghasiil,غسيل,ghasiil,غسيل,ghasiil,w,
+hd076,2,shower (noun),دش,dushsh,شاور,shaawar,دش,dushsh,w,
+hd077,2,housemaid / helper,شغالة,shaghghaala,خدامة,khaddaama,عاملة منزلية,3aamila manziliyya,w,

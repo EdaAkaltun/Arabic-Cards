@@ -1,0 +1,63 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+gr001,1,hello (peace be upon you),السلام عليكم,issalaamu 3aleekum,السلام عليكم,issalaam 3alaikum,السلام عليكم,as-salaamu 3alaykum,p,
+gr002,1,reply to salaam,وعليكم السلام,we 3aleekum issalaam,وعليكم السلام,w 3alaikum issalaam,وعليكم السلام,wa 3alaykumu s-salaam,p,
+gr003,1,hi,أهلا,ahlan,هلا,hala,أهلا,ahlan,w,
+gr004,1,welcome,أهلا وسهلا,ahlan wa sahlan,هلا والله,hala wallah,أهلا وسهلا,ahlan wa sahlan,p,KW hala wallah = warm hello
+gr005,1,good morning,صباح الخير,sabaa7 ilkheer,صباح الخير,sabaa7 ilkhair,صباح الخير,sabaa7u l-khayr,p,
+gr006,1,reply to good morning,صباح النور,sabaa7 innuur,صباح النور,sabaa7 innuur,صباح النور,sabaa7u n-nuur,p,
+gr007,1,good evening,مسا الخير,masa ilkheer,مسا الخير,masa ilkhair,مساء الخير,masaa2u l-khayr,p,
+gr008,1,reply to good evening,مسا النور,masa innuur,مسا النور,masa innuur,مساء النور,masaa2u n-nuur,p,
+gr009,1,how are you? (to a man),إزيك؟,izzayyak?,شلونك؟,shlonak?,كيف حالك؟,kayfa 7aaluk?,p,
+gr010,1,how are you? (to a woman),إزيك؟,izzayyik?,شلونچ؟,shlonich?,كيف حالكِ؟,kayfa 7aaluki?,p,
+gr011,1,I'm fine,كويس,kwayyis,زين,zain,بخير,bikhayr,w,EG woman: kwayyisa / KW woman: zaina
+gr012,1,praise God (I'm well),الحمد لله,il7amdu lillaah,الحمد لله,il7amdillah,الحمد لله,al-7amdu lillaah,p,
+gr013,1,what's new? / how's it going?,عامل إيه؟,3aamil eeh?,شخبارك؟,shakhbaarak?,ما أخبارك؟,maa akhbaaruk?,p,EG to a woman: 3aamla eeh?
+gr014,1,thank you,شكرا,shukran,مشكور,mashkuur,شكرا,shukran,w,KW also says shukran
+gr015,1,thank you very much,متشكر قوي,mutashakkir awi,مشكور وايد,mashkuur waayid,شكرا جزيلا,shukran jaziilan,p,
+gr016,1,you're welcome,العفو,il3afw,العفو,il3afu,عفوا,3afwan,w,
+gr017,1,please (to a man),لو سمحت,law sama7t,لو سمحت,law sama7t,من فضلك,min fadlik,p,EG to a woman: law sama7ti
+gr018,1,yes,أيوه,aywa,إي,ee,نعم,na3am,w,KW also: na3am / aywa
+gr019,1,no,لأ,la2,لا,la,لا,laa,w,
+gr020,1,okay,ماشي,maashi,زين,zain,حسنا,7asanan,w,KW also: tamaam / ok
+gr021,1,sorry,آسف,aasif,آسف,aasif,آسف,aasif,w,woman: aasfa
+gr022,1,never mind / it's okay,معلش,ma3lesh,معليش,ma3laish,لا بأس,laa ba2s,w,
+gr023,1,no problem,مفيش مشكلة,mafiish mushkila,ما في مشكلة,ma fii mushkila,لا مشكلة,laa mushkila,p,
+gr024,1,goodbye,مع السلامة,ma3a ssalaama,مع السلامة,ma3a issalaama,مع السلامة,ma3a s-salaama,p,
+gr025,1,reply to goodbye (God keep you safe),الله يسلمك,allaah yisallimak,الله يسلمك,allah ysallmak,الله يسلمك,allaahu yusallimuk,p,
+gr026,1,see you later,أشوفك بعدين,ashuufak ba3deen,أشوفك بعدين,ashuufak ba3dain,أراك لاحقا,araaka laa7iqan,p,
+gr027,1,good night,تصبح على خير,tisba7 3ala kheer,تصبح على خير,tisba7 3ala khair,تصبح على خير,tusbi7u 3alaa khayr,p,
+gr028,2,reply to good night,وانت من أهله,we inta min ahlu,وانت من أهله,w inta min ahla,وأنت من أهله,wa anta min ahlih,p,
+gr029,1,what's your name? (to a man),اسمك إيه؟,ismak eeh?,شسمك؟,shismak?,ما اسمك؟,ma smuk?,p,
+gr030,1,my name is ...,اسمي ...,ismi ...,اسمي ...,ismi ...,اسمي ...,ismii ...,p,
+gr031,1,nice to meet you,تشرفنا,itsharrafna,تشرفنا,itsharrafna,تشرفت بمعرفتك,tasharraftu bima3rifatik,p,
+gr032,1,where are you from?,انت منين؟,inta mineen?,انت من وين؟,inta min wain?,من أين أنت؟,min ayna anta?,p,
+gr033,1,I'm from ...,أنا من ...,ana min ...,آنا من ...,aana min ...,أنا من ...,anaa min ...,p,
+gr034,1,God willing,إن شاء الله,in shaa2 allaah,إن شاء الله,inshallah,إن شاء الله,in shaa2a llaah,p,
+gr035,1,God has willed it (praise / against envy),ما شاء الله,ma shaa2 allaah,ما شاء الله,mashallah,ما شاء الله,maa shaa2a llaah,p,
+gr036,1,congratulations,مبروك,mabruuk,مبروك,mabruuk,مبارك,mubaarak,w,
+gr037,1,reply to congratulations,الله يبارك فيك,allaah yibaarik fiik,الله يبارك فيك,allah ybaarik fiik,بارك الله فيك,baaraka llaahu fiik,p,
+gr038,2,get well soon,سلامتك,salamtak,سلامتك,salaamtak,سلامتك,salaamatuk,w,
+gr039,2,happy holiday / Eid,كل سنة وانت طيب,kull sana w inta tayyib,عساكم من عواده,3asaakum min 3uwwaada,عيد مبارك,3iid mubaarak,p,
+gr040,1,reply to welcome (welcome to you),أهلا بيك,ahlan biik,هلا فيك,hala fiik,أهلا بك,ahlan bik,p,
+gr041,1,come in / here you go / please go ahead,اتفضل,itfaddal,تفضل,tfaddal,تفضل,tafaddal,w,woman: itfaddali / tfaddali
+gr042,2,God give you strength (thanks for your work),الله يديك الصحة,allaah yiddiik issi77a,الله يعطيك العافية,allah y3atiik il3aafya,يعطيك العافية,yu3tiika l-3aafiya,p,
+gr043,2,reply: and to you,الله يعافيك,allaah yi3aafiik,الله يعافيك,allah y3aafiik,الله يعافيك,allaahu yu3aafiik,p,
+gr044,1,how's the family?,إزاي العيلة؟,izzaay il3eela?,شلون الأهل؟,shlon il2ahal?,كيف حال العائلة؟,kayfa 7aalu l-3aa2ila?,p,
+gr045,1,they're all fine,كلهم كويسين,kulluhum kwayyisiin,كلهم زينين,kilhum zainiin,كلهم بخير,kulluhum bikhayr,p,
+gr046,1,I missed you,وحشتني,wa7ashtini,اشتقت لك,ishtagt lak,اشتقت إليك,ishtaqtu ilayk,p,
+gr047,1,it's been a long time!,من زمان!,min zamaan!,من زمان!,min zamaan!,منذ زمن طويل,mundhu zamanin tawiil,p,
+gr048,2,enjoy your meal,بالهنا والشفا,bil-hana wish-shifa,بالعافية,bil3aafya,بالهناء والشفاء,bil-hanaa2i wash-shifaa2,p,
+gr049,2,may God have mercy on him (condolence),الله يرحمه,allaah yir7amu,الله يرحمه,allah yir7ama,رحمه الله,ra7imahu llaah,p,
+gr050,2,thank God for your safety (after travel / illness),حمد الله على السلامة,7amdilla 3ala ssalaama,الحمد لله على السلامة,il7amdillah 3ala issalaama,الحمد لله على السلامة,al-7amdu lillaahi 3alaa s-salaama,p,
+gr051,2,may God reward you,جزاك الله خير,gazaak allaah kheer,جزاك الله خير,jazaak allah khair,جزاك الله خيرا,jazaaka llaahu khayran,p,
+gr052,1,good luck,بالتوفيق,bittawfii2,بالتوفيق,bittawfiij,بالتوفيق,bit-tawfiiq,w,KW ق often g or j in this word
+gr053,1,have a good day,يومك سعيد,yoomak sa3iid,يومك سعيد,yomak sa3iid,يوما سعيدا,yawman sa3iidan,p,
+gr054,2,happy birthday,عيد ميلاد سعيد,3iid milaad sa3iid,عيد ميلاد سعيد,3iid milaad sa3iid,عيد ميلاد سعيد,3iidu miilaadin sa3iid,p,
+gr055,1,welcome back / you've brought light,نورت,nawwart,نورت,nawwart,أنرت المكان,anarta l-makaan,p,said to a guest
+gr056,1,reply to nawwart (it's lit by you),ده نورك,da nuurak,النور نورك,innuur nuurak,النور نورك,an-nuuru nuuruk,p,
+gr057,2,excuse me (passing by),عن إذنك,3an iznak,عن إذنك,3an idhnak,عن إذنك,3an idhnik,p,
+gr058,2,take care of yourself,خلي بالك من نفسك,khalli baalak min nafsak,دير بالك على نفسك,diir baalak 3ala nafsak,اعتن بنفسك,i3tani binafsik,p,
+gr059,2,give my regards to ...,سلملي على ...,sallimli 3ala ...,سلم لي على ...,sallim li 3ala ...,بلغ سلامي إلى ...,balligh salaamii ilaa ...,p,
+gr060,1,with pleasure,بكل سرور,bikull suruur,من عيوني,min 3yuuni,بكل سرور,bikulli suruur,p,KW lit. from my eyes
+gr061,2,may your hands be blessed (thanks for cooking),تسلم إيدك,tislam iidak,تسلم إيدك,tislam iidak,سلمت يداك,salimat yadaak,p,
+gr062,2,reply to tislam iidak,وإيدك,w iidak,الله يسلمك,allah ysallmak,وسلمك,wa sallamak,p,

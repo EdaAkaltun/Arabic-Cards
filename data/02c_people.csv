@@ -1,0 +1,31 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+pf020,1,man,راجل,raagil,ريال,rayyaal,رجل,rajul,w,
+pf021,1,woman,ست,sitt,حرمة,7urma,امرأة,imra2a,w,
+pf022,1,people,ناس,naas,ناس,naas,ناس,naas,w,
+pf023,1,friend (male),صاحب,saa7ib,ربيع,rabii3,صديق,sadiiq,w,KW also: sadiij
+pf024,1,friend (female),صاحبة,sa7ba,ربيعة,rabii3a,صديقة,sadiiqa,w,
+pf025,1,friends,أصحاب,as7aab,ربع,rab3,أصدقاء,asdiqaa2,w,KW rab3 = my group of friends
+pf038,2,neighbor,جار,gaar,يار,yaar,جار,jaar,w,
+pf039,2,guest,ضيف,deef,ضيف,daif,ضيف,dayf,w,
+pf041,2,teenager / young man,شاب,shabb,شاب,shaab,شاب,shaab,w,
+pf042,2,old man,راجل عجوز,raagil 3aguuz,شيبة,shaiba,رجل عجوز,rajul 3ajuuz,w,KW shaiba = old person (respectful)
+pf043,2,old woman,ست كبيرة,sitt kbiira,عيوز,3ayuuz,امرأة عجوز,imra2a 3ajuuz,w,
+pf048,1,my dear / darling (to a man),حبيبي,7abiibi,حبيبي,7abiibi,حبيبي,7abiibii,w,used warmly with family and friends
+pf049,1,my dear (to a woman),حبيبتي,7abibti,حبيبتي,7abiibti,حبيبتي,7abiibatii,w,
+pf050,2,sweetheart (lit. my soul),يا روحي,ya ruu7i,يا روحي,ya ruu7i,يا روحي,yaa ruu7ii,p,
+pf051,1,mister / sir,أستاذ,ustaaz,أستاذ,ustaadh,سيد,sayyid,w,
+pf052,1,madam,مدام / حضرتك,madaam / 7adritik,أختي,ukhti,سيدة,sayyida,w,KW lit. my sister - polite to a woman
+pf067,2,the boss / manager,المدير,ilmudiir,المدير,ilmudiir,المدير,al-mudiir,w,
+pf068,2,colleague,زميل,zimiil,زميل,zimiil,زميل,zamiil,w,
+pf069,2,Egyptian,مصري,masri,مصري,masri,مصري,misrii,w,
+pf070,2,Kuwaiti,كويتي,kuweeti,كويتي,kuwaiti,كويتي,kuwaytii,w,
+pf071,2,Arab,عربي,3arabi,عربي,3arabi,عربي,3arabii,w,
+pf072,2,foreigner,أجنبي / خواجة,agnabi / khawaaga,أجنبي,ajnabi,أجنبي,ajnabii,w,EG khawaaga = Westerner (casual)
+pf073,2,doctor,دكتور,duktoor,دكتور,diktoor,طبيب,tabiib,w,
+pf074,2,teacher,مدرس,mudarris,مدرس / أبلة,mudarris / abla,معلم,mu3allim,w,KW abla = female teacher
+pf075,2,driver,سواق,sawwaa2,دريول,dreewil,سائق,saa2iq,w,KW dreewil from 'driver'
+pf076,2,engineer,مهندس,muhandis,مهندس,muhandis,مهندس,muhandis,w,
+pf077,2,student,طالب,taalib,طالب,taalib,طالب,taalib,w,
+pf078,2,policeman,عسكري / ظابط,3askari / zaabit,شرطي,shurti,شرطي,shurtii,w,
+pf079,2,young people / guys,شباب,shabaab,شباب,shabaab,شباب,shabaab,w,also used to address a group: ya shabaab
+pf080,1,guys / folks (calling a group),يا جماعة,ya gamaa3a,يا جماعة,ya jamaa3a,يا جماعة,yaa jamaa3a,p,

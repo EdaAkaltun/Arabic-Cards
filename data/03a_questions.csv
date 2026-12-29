@@ -1,0 +1,20 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+qc001,1,what?,إيه؟,eeh?,شنو؟,shinu?,ماذا؟,maadhaa?,w,KW also: sh- prefix (shismak?)
+qc002,1,who?,مين؟,miin?,منو؟,minu?,من؟,man?,w,
+qc003,1,where?,فين؟,feen?,وين؟,wain?,أين؟,ayna?,w,
+qc004,1,when?,إمتى؟,imta?,متى؟,mita?,متى؟,mataa?,w,
+qc005,1,why?,ليه؟,leeh?,ليش؟,laish?,لماذا؟,limaadhaa?,w,
+qc006,1,how?,إزاي؟,izzaay?,شلون؟,shlon?,كيف؟,kayfa?,w,
+qc007,1,how much? (price),بكام؟,bikaam?,بكم؟,bkam?,بكم؟,bikam?,w,
+qc008,1,how many?,كام؟,kaam?,كم؟,cham?,كم؟,kam?,w,KW ك→ch here
+qc009,1,which?,أنهي؟,anhi?,أي؟ / ياتو؟,ay? / yaatu?,أي؟,ayy?,w,
+qc010,1,from where?,منين؟,mineen?,من وين؟,min wain?,من أين؟,min ayna?,w,
+qc011,1,to where?,على فين؟,3ala feen?,على وين؟,3ala wain?,إلى أين؟,ilaa ayna?,w,
+qc012,1,what's this?,إيه ده؟,eeh da?,شنو هذا؟,shinu haadha?,ما هذا؟,maa haadhaa?,p,
+qc013,1,what's wrong? / what happened?,في إيه؟ / حصل إيه؟,fi eeh? / 7asal eeh?,شصاير؟,shsaayir?,ماذا حدث؟,maadhaa 7adath?,p,
+qc014,1,is there ...? / there is,في,fii,في,fii,يوجد,yuujad,w,
+qc015,1,there isn't,مفيش,mafiish,ما في,ma fii,لا يوجد,laa yuujad,w,
+qc081,2,whose?,بتاع مين؟,bitaa3 miin?,مال منو؟,maal minu?,لمن؟,liman?,p,
+qc082,2,how long? (time),قد إيه؟,2add eeh?,كم صار لك؟,cham saar lak?,كم من الوقت؟,kam mina l-waqt?,p,KW lit. how long has it been for you
+qc083,2,what time?,الساعة كام؟,issaa3a kaam?,الساعة كم؟,issaa3a cham?,كم الساعة؟,kam as-saa3a?,p,
+qc084,1,isn't it? / right?,مش كده؟,mish kida?,مو جذي؟,mu chidhi?,أليس كذلك؟,alaysa kadhaalik?,p,

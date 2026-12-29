@@ -1,0 +1,25 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+ex012,1,I don't know,مش عارف,mish 3aarif,ما أدري,ma adri,لا أعرف,laa a3rif,p,woman EG: mish 3arfa
+ex013,1,I know,عارف,3aarif,أدري / أعرف,adri / a3rif,أعرف,a3rif,p,
+ex014,1,I don't want,مش عايز,mish 3aayiz,ما أبي,ma abi,لا أريد,laa uriid,p,
+ex015,1,I want,عايز,3aayiz,أبي,abi,أريد,uriid,p,
+ex016,1,I can't,مش قادر / مقدرش,mish 2aadir / ma2darsh,ما أقدر,ma agdar,لا أستطيع,laa astatii3,p,
+ex017,1,I can,أقدر,a2dar,أقدر,agdar,أستطيع,astatii3,p,
+ex018,1,I have / I've got,عندي,3andi,عندي,3indi,لدي,ladayya,p,
+ex019,1,I don't have,معنديش,ma3andiish,ما عندي,ma 3indi,ليس لدي,laysa ladayya,p,
+ex020,1,I like it,عاجبني,3aagibni,عاجبني,3aajibni,يعجبني,yu3jibunii,p,
+ex021,1,I don't like it,مش عاجبني,mish 3aagibni,مو عاجبني,mu 3aajibni,لا يعجبني,laa yu3jibunii,p,
+ex022,1,it doesn't matter,مش مهم,mish muhimm,مو مهم,mu muhimm,لا يهم,laa yuhimm,p,
+ex023,1,what's wrong with you?,مالك؟,maalak?,شفيك؟,shfiik?,ما بك؟,maa bik?,p,KW to a woman: shfiich?
+ex024,1,nothing / I'm okay,مفيش حاجة,mafiish 7aaga,ما فيني شي,ma fiini shay,لا شيء,laa shay2,p,
+ex025,1,what do you want?,عايز إيه؟,3aayiz eeh?,شتبي؟,shitbi?,ماذا تريد؟,maadhaa turiid?,p,
+ex026,1,what are you doing?,بتعمل إيه؟,bit3mil eeh?,شقاعد تسوي؟,shgaa3id tsawwi?,ماذا تفعل؟,maadhaa taf3al?,p,KW gaa3id = currently (-ing)
+ex027,1,what did you say?,قلت إيه؟,2ult eeh?,شقلت؟,shgilt?,ماذا قلت؟,maadhaa qulta?,p,
+ex028,1,where are you?,انت فين؟,inta feen?,وينك؟,wainak?,أين أنت؟,ayna anta?,p,
+ex029,1,who is it?,مين؟,miin?,منو؟,minu?,من؟,man?,p,
+ex077,1,I forgot,نسيت,nisiit,نسيت,nisait,نسيت,nasiitu,p,
+ex078,1,I remember,فاكر,faakir,متذكر,mitdhakkir,أتذكر,atadhakkar,p,
+ex079,1,me too,وأنا كمان,w ana kamaan,وآنا بعد,w aana ba3ad,وأنا أيضا,wa anaa aydan,p,
+ex080,1,me neither,ولا أنا,wala ana,ولا آنا,wala aana,ولا أنا,wa laa anaa,p,
+ex089,2,no thanks,لأ شكرا,la2 shukran,لا مشكور,la mashkuur,لا شكرا,laa shukran,p,
+ex090,2,yes please,أيوه لو سمحت,aywa law sama7t,إي لو سمحت,ee law sama7t,نعم من فضلك,na3am min fadlik,p,

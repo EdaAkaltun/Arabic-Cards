@@ -1,0 +1,23 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+pf001,1,I,أنا,ana,آنا,aana,أنا,anaa,w,
+pf002,1,you (man),انت,inta,انت,inta,أنت,anta,w,
+pf003,1,you (woman),انتي,inti,انتي,inti,أنتِ,anti,w,
+pf004,1,he,هو,huwwa,هو,huwa,هو,huwa,w,
+pf005,1,she,هي,hiyya,هي,hiya,هي,hiya,w,
+pf006,1,we,احنا,i7na,احنا,i7na,نحن,na7nu,w,
+pf007,1,you (plural),انتوا,intu,انتوا,intu,أنتم,antum,w,
+pf008,1,they,هما,humma,هم,hum,هم,hum,w,
+pf053,1,polite 'you' (to a man),حضرتك,7adritak,انت,inta,حضرتك,7adratuk,w,EG respectful form
+pf054,1,someone,حد,7add,أحد,a7ad,أحد,a7ad,w,
+pf055,1,no one,محدش,ma7addish,محد,ma7ad,لا أحد,laa a7ad,w,
+pf056,1,everyone,كل الناس,kull innaas,كل الناس,kil innaas,الجميع,al-jamii3,p,
+pf057,1,myself,نفسي,nafsi,نفسي,nafsi,نفسي,nafsii,w,
+pf058,1,together,مع بعض,ma3a ba3d,ويا بعض,wiyya ba3ad,معا,ma3an,w,
+pf059,1,with me,معايا,ma3aaya,وياي,wiyyaay,معي,ma3ii,w,KW wiyya = with
+pf060,1,with you,معاك,ma3aak,وياك,wiyyaak,معك,ma3ak,w,
+pf061,1,mine (my thing),بتاعي,bitaa3i,مالي,maali,لي,lii,w,EG bitaa3 / KW maal = of
+pf062,1,yours,بتاعك,bitaa3ak,مالك,maalak,لك,lak,w,
+pf063,1,this (masc.),ده,da,هذا,haadha,هذا,haadhaa,w,
+pf064,1,this (fem.),دي,di,هذي,haadhi,هذه,haadhihi,w,
+pf065,1,these,دول,dool,هذيل,haadhool,هؤلاء,haa2ulaa2,w,
+pf066,1,that (masc.),ده / داك,da / daak,ذاك,dhaak,ذلك,dhaalika,w,

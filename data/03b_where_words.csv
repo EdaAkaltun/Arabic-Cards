@@ -1,0 +1,21 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+qc024,1,with,مع,ma3a,ويا / مع,wiyya / ma3a,مع,ma3a,w,
+qc025,1,without,من غير,min gheer,بدون,biduun,بدون,biduun,w,
+qc026,1,in / at,في,fi,في / بـ,fi / b,في,fii,w,
+qc027,1,on,على,3ala,على,3ala,على,3alaa,w,
+qc028,1,to,لـ / لحد,li / li7add,لـ / إلى,l / ila,إلى,ilaa,w,
+qc029,1,from,من,min,من,min,من,min,w,
+qc030,1,for,عشان / لـ,3ashaan / li,حق / عشان,7agg / 3ashaan,لـ / من أجل,li / min ajl,w,KW 7agg = for/belonging to
+qc031,1,about,عن,3an,عن,3an,عن,3an,w,
+qc032,1,before,قبل,2abl,قبل,gabil,قبل,qabla,w,
+qc033,1,after,بعد,ba3d,بعد,ba3ad,بعد,ba3da,w,
+qc034,1,between,بين,been,بين,bain,بين,bayna,w,
+qc035,1,under,تحت,ta7t,تحت,ta7at,تحت,ta7ta,w,
+qc036,1,above / up,فوق,foo2,فوق,foog,فوق,fawqa,w,
+qc037,1,inside,جوه,guwwa,داخل,daakhil,داخل,daakhil,w,
+qc038,1,outside,برا,barra,برا,barra,خارج,khaarij,w,
+qc039,1,in front of,قدام,2uddaam,قدام,giddaam,أمام,amaama,w,
+qc040,1,behind,ورا,wara,ورا,wara,خلف,khalfa,w,
+qc041,1,next to,جنب,ganb,يم,yamm,بجانب,bijaanib,w,KW yamm = next to
+qc042,1,here,هنا,hina,هني,hni,هنا,hunaa,w,
+qc043,1,there,هناك,hinaak,هناك,hnaak,هناك,hunaaka,w,

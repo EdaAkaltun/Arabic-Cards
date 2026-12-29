@@ -1,0 +1,20 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+nw020,2,tree,شجرة,sagara,شجرة,shayara,شجرة,shajara,w,KW ج→y
+nw021,2,flower,وردة,warda,وردة,warda,وردة / زهرة,warda / zahra,w,
+nw022,2,plant,زرعة,zar3a,زرع,zari3,نبات,nabaat,w,
+nw023,2,sand,رملة,ramla,رمل,ramil,رمل,raml,w,
+nw024,2,river,نهر,nahr,نهر,nahar,نهر,nahr,w,
+nw025,2,the Nile,النيل,inniil,النيل,inniil,النيل,an-niil,w,
+nw026,2,the Gulf,الخليج,ilkhaliig,الخليج,ilkhaliij,الخليج,al-khaliij,w,
+nw027,2,mountain,جبل,gabal,جبل,jibal,جبل,jabal,w,
+nw028,2,island,جزيرة,gaziira,جزيرة,jaziira,جزيرة,jaziira,w,
+nw029,2,animal,حيوان,7ayawaan,حيوان,7aiwaan,حيوان,7ayawaan,w,
+nw030,2,cat,قطة,2utta,قطوة,gattwa,قطة,qitta,w,
+nw031,2,dog,كلب,kalb,چلب,chalb,كلب,kalb,w,KW ك→ch
+nw032,2,bird,عصفورة / طير,3asfuura / teer,طير,tair,طائر,taa2ir,w,
+nw033,2,horse,حصان,7usaan,حصان / خيل,7isaan / khail,حصان,7isaan,w,
+nw034,2,camel,جمل,gamal,بعير / يمل,ba3iir / yamal,جمل,jamal,w,
+nw035,3,cow,بقرة,ba2ara,بقرة,bagara,بقرة,baqara,w,
+nw036,3,sheep,خروف,kharuuf,طلي / خروف,tili / kharuuf,خروف,kharuuf,w,KW tili = lamb
+nw037,3,fish (animal),سمكة,samaka,سمچة,simcha,سمكة,samaka,w,
+nw055,2,nature,طبيعة,tabii3a,طبيعة,tabii3a,طبيعة,tabii3a,w,

@@ -1,0 +1,129 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+vb029,1,I'll buy,هشتري,hashtiri,بشتري,bashtiri,سأشتري,sa-ashtarii,v,EG ishtara - yishtiri / KW shara - yishtiri
+vb029b,2,you'll buy (to a man),هتشتري,hatishtiri,بتشتري,bitishtiri,ستشتري,sa-tashtarii,v,
+vb029c,1,he bought,اشترى,ishtara,شرى,shara,اشترى,ishtaraa,v,
+vb029d,2,she buys,بتشتري,bitishtiri,تشتري,tishtiri,تشتري,tashtarii,v,
+vb030,1,I'll sell,هبيع,habii3,ببيع,babii3,سأبيع,sa-abii3,v,EG baa3 - yibii3 / KW baa3 - ybii3
+vb030b,2,you'll sell (to a man),هتبيع,hatbii3,بتبيع,bitbii3,ستبيع,sa-tabii3,v,
+vb030c,1,he sold,باع,baa3,باع,baa3,باع,baa3a,v,
+vb030d,2,she sells,بتبيع,bitbii3,تبيع,tbii3,تبيع,tabii3,v,
+vb031,1,I'll pay,هدفع,hadfa3,بدفع,badfa3,سأدفع,sa-adfa3,v,EG dafa3 - yidfa3 / KW difa3 - yidfa3
+vb031b,2,you'll pay (to a man),هتدفع,hatidfa3,بتدفع,bitidfa3,ستدفع,sa-tadfa3,v,
+vb031c,1,he paid,دفع,dafa3,دفع,difa3,دفع,dafa3a,v,
+vb031d,2,she pays,بتدفع,bitidfa3,تدفع,tidfa3,تدفع,tadfa3,v,
+vb032,1,I'll work,هشتغل,hashtaghal,بشتغل,bashtaghil,سأعمل,sa-a3mal,v,EG ishtaghal - yishtaghal / KW ishtaghal - yishtaghil
+vb032b,2,you'll work (to a man),هتشتغل,hatishtaghal,بتشتغل,bitishtaghil,ستعمل,sa-ta3mal,v,
+vb032c,1,he worked,اشتغل,ishtaghal,اشتغل,ishtaghal,عمل,3amila,v,
+vb032d,2,she works,بتشتغل,bitishtaghal,تشتغل,tishtaghil,تعمل,ta3mal,v,
+vb048,2,I'll lose (something),هضيع,hadayya3,بضيع,badayyi3,سأضيع,sa-udii3,v,EG dayya3 - yidayya3 / KW dayya3 - ydayyi3
+vb048b,3,you'll lose (something) (to a man),هتضيع,hatdayya3,بتضيع,bitdayyi3,ستضيع,sa-tudii3,v,
+vb048c,2,he lost (something),ضيع,dayya3,ضيع,dayya3,أضاع,adaa3a,v,
+vb048d,3,she loses things,بتضيع,bitdayya3,تضيع,tdayyi3,تضيع,tudii3,v,
+vb049,1,I'll put (it),هحط,ha7utt,بحط,ba7utt,سأضع,sa-ada3,v,EG 7att - yi7utt / KW 7att - y7utt
+vb049b,2,you'll put (it) (to a man),هتحط,hat7utt,بتحط,bit7utt,ستضع,sa-tada3,v,
+vb049c,1,he put (it),حط,7att,حط,7att,وضع,wada3a,v,
+vb049d,2,she puts (it),بتحط,bit7utt,تحط,t7utt,تضع,tada3,v,
+vb050,1,I'll bring,هجيب,hagiib,بييب,bayiib,سأحضر,sa-u7dir,v,EG gaab - yigiib / KW yaab - yiyiib
+vb050b,2,you'll bring (to a man),هتجيب,hatgiib,بتييب,bityiib,ستحضر,sa-tu7dir,v,
+vb050c,1,he brought,جاب,gaab,ياب,yaab,أحضر,a7dara,v,
+vb050d,2,she brings,بتجيب,bitgiib,تييب,tiyiib,تحضر,tu7dir,v,
+vb051,2,I'll send,هبعت,hab3at,بطرش,batarrish,سأرسل,sa-ursil,v,EG ba3at - yib3at / KW tarrash - ytarrish
+vb051b,3,you'll send (to a man),هتبعت,hatib3at,بتطرش,bittarrish,سترسل,sa-tursil,v,
+vb051c,2,he sent,بعت,ba3at,طرش,tarrash,أرسل,arsala,v,
+vb051d,3,she sends,بتبعت,bitib3at,تطرش,ttarrish,ترسل,tursil,v,
+vb076,2,I'll change,هغير,haghayyar,بغير,baghayyir,سأغير,sa-ughayyir,v,EG ghayyar - yighayyar / KW ghayyar - yghayyir
+vb076b,3,you'll change (to a man),هتغير,hatghayyar,بتغير,bitghayyir,ستغير,sa-tughayyir,v,
+vb076c,2,he changed,غير,ghayyar,غير,ghayyar,غير,ghayyara,v,
+vb076d,3,she changes,بتغير,bitghayyar,تغير,tghayyir,تغير,tughayyir,v,
+vb077,2,I'll carry,هشيل,hashiil,بشيل,bashiil,سأحمل,sa-a7mil,v,EG shaal - yishiil / KW shaal - yshiil
+vb077b,3,you'll carry (to a man),هتشيل,hatshiil,بتشيل,bitshiil,ستحمل,sa-ta7mil,v,
+vb077c,2,he carried,شال,shaal,شال,shaal,حمل,7amala,v,
+vb077d,3,she carries,بتشيل,bitshiil,تشيل,tshiil,تحمل,ta7mil,v,
+vb102,2,I'll break,هكسر,haksar,بكسر,baksir,سأكسر,sa-aksir,v,EG kasar - yiksar / KW kisar - yiksir
+vb102b,3,you'll break (to a man),هتكسر,hatiksar,بتكسر,bitiksir,ستكسر,sa-taksir,v,
+vb102c,2,he broke,كسر,kasar,كسر,kisar,كسر,kasara,v,
+vb102d,3,she breaks,بتكسر,bitiksar,تكسر,tiksir,تكسر,taksir,v,
+vb103,2,I'll fix,هصلح,hasalla7,بصلح,basalli7,سأصلح,sa-usli7,v,EG salla7 - yisalla7 / KW salla7 - ysalli7
+vb103b,3,you'll fix (to a man),هتصلح,hatsalla7,بتصلح,bitsalli7,ستصلح,sa-tusli7,v,
+vb103c,2,he fixed,صلح,salla7,صلح,salla7,أصلح,asla7a,v,
+vb103d,3,she fixes,بتصلح,bitsalla7,تصلح,tsalli7,تصلح,tusli7,v,
+vb104,3,I'll build,هبني,habni,ببني,babni,سأبني,sa-abnii,v,EG bana - yibni / KW bina - yibni
+vb104b,3,you'll build (to a man),هتبني,hatibni,بتبني,bitibni,ستبني,sa-tabnii,v,
+vb104c,3,he built,بنى,bana,بنى,bina,بنى,banaa,v,
+vb104d,3,she builds,بتبني,bitibni,تبني,tibni,تبني,tabnii,v,
+vb110,2,I'll spend,هصرف,hasraf,بصرف,basrif,سأنفق,sa-unfiq,v,EG saraf - yisraf / KW siraf - yisrif
+vb110b,3,you'll spend (to a man),هتصرف,hatisraf,بتصرف,bitisrif,ستنفق,sa-tunfiq,v,
+vb110c,2,he spent,صرف,saraf,صرف,siraf,أنفق,anfaqa,v,
+vb110d,3,she spends,بتصرف,bitisraf,تصرف,tisrif,تنفق,tunfiq,v,
+vb111,3,I'll save money,هحوش,ha7awwish,بوفر,bawaffir,سأدخر,sa-addakhir,v,EG 7awwish - yi7awwish / KW waffar - ywaffir
+vb111b,3,you'll save money (to a man),هتحوش,hat7awwish,بتوفر,bitwaffir,ستدخر,sa-taddakhir,v,
+vb111c,3,he saved money,حوش,7awwish,وفر,waffar,ادخر,iddakhara,v,
+vb111d,3,she saves money,بتحوش,bit7awwish,توفر,twaffir,تدخر,taddakhir,v,
+vb112,3,I'll borrow,هستلف,hastilif,بتسلف,batsallaf,سأقترض,sa-aqtarid,v,EG istilif - yistilif / KW tsallaf - yitsallaf
+vb112b,3,you'll borrow (to a man),هتستلف,hatistilif,بتتسلف,bititsallaf,ستقترض,sa-taqtarid,v,
+vb112c,3,he borrowed,استلف,istilif,تسلف,tsallaf,اقترض,iqtarada,v,
+vb112d,3,she borrows,بتستلف,bitistilif,تتسلف,titsallaf,تقترض,taqtarid,v,
+vb113,3,I'll rent,هأجر,ha2aggar,بستأجر,basta2jir,سأستأجر,sa-asta2jir,v,EG aggar - yi2aggar / KW ista2jar - yista2jir
+vb113b,3,you'll rent (to a man),هتأجر,hat2aggar,بتستأجر,bitista2jir,ستستأجر,sa-tasta2jir,v,
+vb113c,3,he rented,أجر,aggar,استأجر,ista2jar,استأجر,ista2jara,v,
+vb113d,3,she rents,بتأجر,bit2aggar,تستأجر,tista2jir,تستأجر,tasta2jir,v,
+vb114,1,I'll order,هطلب,hatlub,بطلب,batlib,سأطلب,sa-atlub,v,EG talab - yutlub / KW tilab - yitlib
+vb114b,2,you'll order (to a man),هتطلب,hatutlub,بتطلب,bititlib,ستطلب,sa-tatlub,v,
+vb114c,1,he ordered,طلب,talab,طلب,tilab,طلب,talaba,v,
+vb114d,2,she orders,بتطلب,bitutlub,تطلب,titlib,تطلب,tatlub,v,
+vb118,3,I'll throw,هرمي,harmi,برمي,barmi,سأرمي,sa-armii,v,EG rama - yirmi / KW rima - yirmi
+vb118b,3,you'll throw (to a man),هترمي,hatirmi,بترمي,bitirmi,سترمي,sa-tarmii,v,
+vb118c,3,he threw,رمى,rama,رمى,rima,رمى,ramaa,v,
+vb118d,3,she throws,بترمي,bitirmi,ترمي,tirmi,ترمي,tarmii,v,
+vb119,2,I'll hold,همسك,hamsik,بمسك,bamsik,سأمسك,sa-umsik,v,EG misik - yimsik / KW misak - yimsik
+vb119b,3,you'll hold (to a man),هتمسك,hatimsik,بتمسك,bitimsik,ستمسك,sa-tumsik,v,
+vb119c,2,he held,مسك,misik,مسك,misak,أمسك,amsaka,v,
+vb119d,3,she holds,بتمسك,bitimsik,تمسك,timsik,تمسك,tumsik,v,
+vb125,3,I'll steal,هسرق,hasra2,ببوق,babuug,سأسرق,sa-asriq,v,EG sara2 - yisra2 / KW baag - ybuug
+vb125b,3,you'll steal (to a man),هتسرق,hatisra2,بتبوق,bitbuug,ستسرق,sa-tasriq,v,
+vb125c,3,he stole,سرق,sara2,باق,baag,سرق,saraqa,v,
+vb125d,3,she steals,بتسرق,bitisra2,تبوق,tbuug,تسرق,tasriq,v,
+vb146,2,I'll charge (the phone),هشحن,hash7an,بشحن,bash7an,سأشحن,sa-ash7an,v,EG shi7in - yish7an / KW shi7an - yish7an
+vb146b,3,you'll charge (the phone) (to a man),هتشحن,hatish7an,بتشحن,bitish7an,ستشحن,sa-tash7an,v,
+vb146c,2,he charged (the phone),شحن,shi7in,شحن,shi7an,شحن,sha7ana,v,
+vb146d,3,she charges (the phone),بتشحن,bitish7an,تشحن,tish7an,تشحن,tash7an,v,
+vb156,2,I'll keep it,هخليه عندي,hakhalliih 3andi,بخليه عندي,bakhallii 3indi,سأحتفظ به,sa-a7tafiz bihi,v,
+vb156b,3,keep it (to a man),خليه عندك,khalliih 3andak,خله عندك,khalla 3indak,احتفظ به,i7tafiz bihi,v,
+vb156c,2,he kept it,خلاه عنده,khallaah 3andu,خلاه عنده,khallaa 3inda,احتفظ به,i7tafaza bihi,v,
+vb156d,3,she keeps it,بتخليه عندها,bitkhalliih 3andaha,تخليه عندها,tkhallii 3indaha,تحتفظ به,ta7tafiz bihi,v,
+vb157,2,I'll receive,هستلم,hastilim,بستلم,bastilim,سأستلم,sa-astalim,v,EG istalam - yistilim / KW istilam - yistilim
+vb157b,3,you'll receive (to a man),هتستلم,hatistilim,بتستلم,bitistilim,ستستلم,sa-tastalim,v,
+vb157c,2,he received,استلم,istalam,استلم,istilam,استلم,istalama,v,
+vb157d,3,she receives,بتستلم,bitistilim,تستلم,tistilim,تستلم,tastalim,v,
+vb160,2,I'll turn on,هشغل,hashaghghal,بشغل,bashaghghil,سأشغل,sa-ushaghghil,v,EG shaghghal - yishaghghal / KW shaghghal - yshaghghil
+vb160b,3,you'll turn on (to a man),هتشغل,hatshaghghal,بتشغل,bitshaghghil,ستشغل,sa-tushaghghil,v,
+vb160c,2,he turned on,شغل,shaghghal,شغل,shaghghal,شغل,shaghghala,v,
+vb160d,3,she turns on,بتشغل,bitshaghghal,تشغل,tshaghghil,تشغل,tushaghghil,v,
+vb161,2,I'll turn off,هطفي,hatfi,بطفي,batfi,سأطفئ,sa-utfi2,v,EG tafa - yitfi / KW tifa - yitfi
+vb161b,3,you'll turn off (to a man),هتطفي,hatitfi,بتطفي,bititfi,ستطفئ,sa-tutfi2,v,
+vb161c,2,he turned off,طفى,tafa,طفى,tifa,أطفأ,atfa2a,v,
+vb161d,3,she turns off,بتطفي,bititfi,تطفي,titfi,تطفئ,tutfi2,v,
+vb162,3,I'll fill,هملا,hamla,بعبي,ba3abbi,سأملأ,sa-amla2,v,EG mala - yimla / KW 3abba - y3abbi
+vb162b,3,you'll fill (to a man),هتملا,hatimla,بتعبي,bit3abbi,ستملأ,sa-tamla2,v,
+vb162c,3,he filled,ملا,mala,عبى,3abba,ملأ,mala2a,v,
+vb162d,3,she fills,بتملا,bitimla,تعبي,t3abbi,تملأ,tamla2,v,
+vb163,3,I'll pour,هصب,hasubb,بصب,basubb,سأصب,sa-asubb,v,EG sabb - yisubb / KW sabb - ysubb
+vb163b,3,you'll pour (to a man),هتصب,hatsubb,بتصب,bitsubb,ستصب,sa-tasubb,v,
+vb163c,3,he poured,صب,sabb,صب,sabb,صب,sabba,v,
+vb163d,3,she pours,بتصب,bitsubb,تصب,tsubb,تصب,tasubb,v,
+vb164,2,I'll cut,هقطع,ha2atta3,بقص,bagiss,سأقطع,sa-aqta3,v,EG 2atta3 - yi2atta3 / KW gass - ygiss
+vb164b,3,you'll cut (to a man),هتقطع,hat2atta3,بتقص,bitgiss,ستقطع,sa-taqta3,v,
+vb164c,2,he cut,قطع,2atta3,قص,gass,قطع,qata3a,v,
+vb164d,3,she cuts,بتقطع,bit2atta3,تقص,tgiss,تقطع,taqta3,v,
+vb165,3,I'll hit,هضرب,hadrab,بضرب,badrib,سأضرب,sa-adrib,v,EG darab - yidrab / KW dirab - yidrib
+vb165b,3,you'll hit (to a man),هتضرب,hatidrab,بتضرب,bitidrib,ستضرب,sa-tadrib,v,
+vb165c,3,he hit,ضرب,darab,ضرب,dirab,ضرب,daraba,v,
+vb165d,3,she hits,بتضرب,bitidrab,تضرب,tidrib,تضرب,tadrib,v,
+vb166,3,I'll push,هزق,hazu22,بدز,badizz,سأدفع,sa-adfa3,v,EG za22 - yizu22 / KW dazz - ydizz
+vb166b,3,you'll push (to a man),هتزق,hatzu22,بتدز,bitdizz,ستدفع,sa-tadfa3,v,
+vb166c,3,he pushed,زق,za22,دز,dazz,دفع,dafa3a,v,
+vb166d,3,she pushes,بتزق,bitzu22,تدز,tdizz,تدفع,tadfa3,v,
+vb167,3,I'll pull,هشد,hashidd,بييرّ,bayirr,سأسحب,sa-as7ab,v,EG shadd - yishidd / KW yarr - yiyirr · KW ج→y (jarr)
+vb167b,3,you'll pull (to a man),هتشد,hatshidd,بتييرّ,bityirr,ستسحب,sa-tas7ab,v,
+vb167c,3,he pulled,شد,shadd,يرّ,yarr,سحب,sa7aba,v,
+vb167d,3,she pulls,بتشد,bitshidd,تييرّ,tiyirr,تسحب,tas7ab,v,

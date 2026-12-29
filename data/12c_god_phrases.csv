@@ -1,0 +1,20 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+ex032,1,I swear (by God),والله,wallaahi,والله,wallah,والله,wallaahi,w,used constantly for emphasis
+ex033,1,by God? (really?),والله؟,wallaahi?,والله؟,wallah?,والله؟,wallaahi?,w,
+ex034,1,oh my God,يا نهار أبيض!,ya nahaar abyad!,يا الله!,ya allah!,يا إلهي!,yaa ilaahii!,p,EG lit. oh white day
+ex035,1,thank God,الحمد لله,il7amdu lillaah,الحمد لله,il7amdillah,الحمد لله,al-7amdu lillaah,p,
+ex036,1,God willing (hopefully),إن شاء الله,in shaa2 allaah,إن شاء الله,inshallah,إن شاء الله,in shaa2a llaah,p,
+ex037,1,hopefully,يا رب,ya rabb,عسى,3asa,عسى,3asaa,w,KW 3asa = hopefully / may
+ex038,1,God help us,ربنا يستر,rabbina yustur,الله يستر,allah yistir,الله يستر,allaahu yastur,p,
+ex039,1,God forbid,لا قدر الله,la 2addar allaah,لا سمح الله,la sima7 allah,لا سمح الله,laa sama7a llaah,p,
+ex040,1,may God keep you (thanks),ربنا يخليك,rabbina yikhalliik,الله يخليك,allah ykhalliik,الله يحفظك,allaahu ya7fazuk,p,
+ex041,1,may God give you long life (thanks),تعيش,ti3iish,الله يطول عمرك,allah ytawwil 3umrak,أطال الله عمرك,ataala llaahu 3umrak,p,
+ex055,1,congratulations!,مبروك!,mabruuk!,مبروك!,mabruuk!,مبارك!,mubaarak!,w,
+ex098,2,God bless you (sneeze),يرحمكم الله,yar7amukum allaah,يرحمك الله,yir7amak allah,يرحمك الله,yar7amuka llaah,p,
+ex099,2,bless (to avoid evil eye),اسم الله,ismallaah,اسم الله عليك,ismallah 3alaik,بسم الله عليك,bismi llaahi 3alayk,p,
+ex100,2,in God's name (before starting),بسم الله,bismillaah,بسم الله,bismillah,بسم الله,bismi llaah,p,
+ex101,2,may it be easy (good luck with task),ربنا يسهل,rabbina yisahhil,الله يسهل,allah ysahhil,الله يسهل,allaahu yusahhil,p,also: polite no to a beggar or seller
+ex102,2,peace be upon him (after Prophet),صلى الله عليه وسلم,salla llaahu 3aleehi wa sallam,صلى الله عليه وسلم,salla llah 3alaih w sallam,صلى الله عليه وسلم,sallaa llaahu 3alayhi wa sallam,p,
+ex103,2,you're welcome anytime,تحت أمرك,ta7t amrak,حاضرين,7aadhriin,في الخدمة,fi l-khidma,p,
+ex121,2,cheers / to your health,في صحتك,fi sa77itak,بالعافية,bil3aafya,في صحتك,fii si77atik,p,
+ex122,2,happy for you,مبسوط عشانك,mabsuut 3ashaanak,فرحان لك,fur7aan lak,سعيد من أجلك,sa3iid min ajlik,p,

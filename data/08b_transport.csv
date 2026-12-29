@@ -1,0 +1,15 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+pt033,1,bus,أتوبيس,utubiis,باص,baas,حافلة,7aafila,w,
+pt034,1,taxi,تاكسي,taksi,تكسي,taksi,سيارة أجرة,sayyaarat ujra,w,
+pt035,2,metro,مترو,metro,مترو,metro,مترو,mitruu,w,
+pt036,2,plane,طيارة,tayyaara,طيارة,tayyaara,طائرة,taa2ira,w,
+pt037,2,train,قطر,2atr,قطار,gitaar,قطار,qitaar,w,
+pt040,2,traffic,زحمة,za7ma,زحمة,za7ma,ازدحام,izdi7aam,w,
+pt041,2,traffic light,إشارة,ishaara,إشارة,ishaara,إشارة المرور,ishaarat al-muruur,w,
+pt042,2,parking,ركنة / باركينج,rakna / parking,باركن / مواقف,baarkin / mawaagif,موقف سيارات,mawqif sayyaaraat,w,
+pt077,2,in the car,في العربية,fil-3arabiyya,بالسيارة,bis-sayyaara,في السيارة,fi s-sayyaara,p,
+pt078,2,on foot,ماشي / على رجلي,maashi / 3ala rigli,مشي,mashi,مشيا,mashyan,p,
+pt079,2,driver's license,رخصة,rukhsa,ليسن,laisin,رخصة قيادة,rukhsat qiyaada,w,KW laisin from 'license'
+pt080,2,seatbelt,حزام,7izaam,حزام,7izaam,حزام الأمان,7izaam al-amaan,w,
+pt081,3,accident,حادثة,7adsa,حادث / صدام,7aadith / sidaam,حادث,7aadith,w,
+pt082,3,flat tyre,عجلة نايمة,3agala naayma,بنچر,banchar,إطار مثقوب,itaar mathquub,p,KW banchar from 'puncture'

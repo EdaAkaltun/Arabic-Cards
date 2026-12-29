@@ -1,0 +1,25 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+hd055,1,I'm going home,أنا مروح,ana mirawwa7,آنا رايح البيت,aana raaye7 ilbait,أنا ذاهب إلى البيت,anaa dhaahib ilaa l-bayt,p,
+hd056,1,I'm at home,أنا في البيت,ana fil-beet,آنا بالبيت,aana bil-bait,أنا في البيت,anaa fi l-bayt,p,
+hd057,1,I woke up late,صحيت متأخر,si7iit mit2akhkhar,گعدت متأخر,ga3adt mit2akhkhir,استيقظت متأخرا,istayqaztu muta2akhkhiran,p,
+hd058,1,I'm going to sleep,أنا هنام,ana hanaam,آنا بنام,aana banaam,سأنام,sa-anaam,p,EG ha- / KW b- = future
+hd059,1,I'm tired,أنا تعبان,ana ta3baan,آنا تعبان,aana ta3baan,أنا متعب,anaa mut3ab,p,
+hd060,1,I'm busy,أنا مشغول,ana mashghuul,آنا مشغول,aana mashghuul,أنا مشغول,anaa mashghuul,p,
+hd061,1,I'm free (not busy),أنا فاضي,ana faadi,آنا فاضي,aana faadi,أنا متفرغ,anaa mutafarrigh,p,
+hd062,1,I'm on my way,أنا في الطريق,ana fit-tarii2,آنا بالطريق,aana bit-tariij,أنا في الطريق,anaa fi t-tariiq,p,
+hd063,1,I'm coming,أنا جاي,ana gaay,آنا ياي,aana yaay,أنا قادم,anaa qaadim,p,woman: EG gaaya / KW yaaya
+hd064,1,I'm here,أنا هنا,ana hina,آنا هني,aana hni,أنا هنا,anaa hunaa,p,
+hd065,1,wait a minute,استنى دقيقة,istanna di2ii2a,لحظة / دقيقة,la7dha / dagiiga,انتظر دقيقة,intazir daqiiqa,p,
+hd066,2,where's the bathroom?,فين الحمام؟,feen il7ammaam?,وين الحمام؟,wain il7ammaam?,أين الحمام؟,ayna l-7ammaam?,p,
+hd067,2,turn on the light,ولع النور,walla3 innuur,شغل الليت,shaghghil illait,أشعل الضوء,ash3il ad-daw2,p,
+hd068,2,turn off the AC,اطفي التكييف,itfi ittakyiif,سكر المكيف,sakkir ilmkayyif,أطفئ المكيف,atfi2 al-mukayyif,p,
+hd069,2,open the door,افتح الباب,ifta7 ilbaab,افتح الباب,ifta7 ilbaab,افتح الباب,ifta7 al-baab,p,
+hd070,2,close the door,اقفل الباب,i2fil ilbaab,سكر الباب,sakkir ilbaab,أغلق الباب,aghliq al-baab,p,
+hd083,2,daily routine,روتين يومي,rutiin yoomi,روتين يومي,rutiin yomi,روتين يومي,ruutiin yawmii,p,
+hd084,2,I brush my teeth,بغسل سناني,baghsil sinaani,أفرش أسناني,afrish asnaani,أنظف أسناني,unazzifu asnaanii,p,
+hd085,2,I take a shower,باخد دش,baakhud dushsh,أتسبح,atsabba7,أستحم,asta7imm,p,
+hd086,2,I get dressed,بلبس,balbis,ألبس,albis,ألبس ملابسي,albasu malaabisii,p,EG b- = present habit
+hd087,2,I have breakfast,بفطر,bafattar,أتريق,atrayyag,أتناول الفطور,atanaawalu l-futuur,p,
+hd088,2,I go to work,بروح الشغل,baruu7 ishshughl,أروح الدوام,aruu7 iddawaam,أذهب إلى العمل,adh-habu ilaa l-3amal,p,KW dawaam = work shift
+hd089,2,I come back home,برجع البيت,barga3 ilbeet,أرجع البيت,aryi3 ilbait,أعود إلى البيت,a3uudu ilaa l-bayt,p,
+hd090,2,I watch TV,بتفرج على التلفزيون,batfarrag 3at-tilivizyoon,أشوف تلفزيون,ashuuf talfizyoon,أشاهد التلفاز,ushaahidu t-tilfaaz,p,

@@ -1,0 +1,29 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+pf009,1,family,عيلة,3eela,أهل,ahal,عائلة,3aa2ila,w,KW also 3aayla
+pf010,1,father,أب / بابا,abb / baaba,أبو / يبا,abu / yuba,أب,ab,w,KW addressing your dad: yuba
+pf011,1,mother,أم / ماما,umm / maama,أم / يمه,umm / yumma,أم,umm,w,KW addressing your mom: yumma
+pf012,1,brother,أخ,akh,أخو,akhu,أخ,akh,w,my brother: EG akhuuya / KW akhuuy
+pf013,1,sister,أخت,ukht,أخت,ukht,أخت,ukht,w,my sister: EG ukhti / KW ukhti
+pf014,1,son,ابن,ibn,ولد,walad,ابن,ibn,w,
+pf015,1,daughter,بنت,bint,بنت,bint,ابنة,ibna,w,
+pf016,1,children / kids,عيال / أطفال,3iyaal / atfaal,يهال,yihhaal,أطفال,atfaal,w,KW yihhaal = kids
+pf017,1,child,طفل,tifl,ياهل,yaahil,طفل,tifl,w,
+pf018,1,boy,ولد,walad,ولد,walad,ولد,walad,w,
+pf019,1,girl,بنت,bint,بنية,bnayya,بنت,bint,w,
+pf026,1,husband,جوز,goz,ريل,rayyil,زوج,zawj,w,
+pf027,1,wife,مراة,miraat,زوجة / مرة,zooja / mara,زوجة,zawja,w,EG my wife: miraati
+pf028,1,grandfather,جد / جدو,gidd / giddo,يد / يدو,yadd / yaddo,جد,jadd,w,KW ج→y
+pf029,1,grandmother,جدة / تيتة,gidda / teeta,يدة,yadda,جدة,jadda,w,
+pf030,2,uncle (father's brother),عم,3amm,عم,3amm,عم,3amm,w,
+pf031,2,aunt (father's sister),عمة,3amma,عمة,3amma,عمة,3amma,w,
+pf032,2,uncle (mother's brother),خال,khaal,خال,khaal,خال,khaal,w,
+pf033,2,aunt (mother's sister),خالة,khaala,خالة,khaala,خالة,khaala,w,
+pf034,2,cousin (son of paternal uncle),ابن عم,ibn 3amm,ولد عم,walad 3amm,ابن عم,ibnu 3amm,w,
+pf035,2,cousin (daughter of maternal aunt),بنت خالة,bint khaala,بنت خالة,bint khaala,ابنة خالة,ibnatu khaala,w,
+pf036,2,grandson,حفيد,7afiid,حفيد,7afiid,حفيد,7afiid,w,
+pf037,2,relatives,قرايب,arayib,قرايب,garaayib,أقارب,aqaarib,w,
+pf040,1,baby,بيبي / عيل,beebi / 3ayyil,ياهل صغير,yaahil sghayyir,رضيع,radii3,w,
+pf044,2,bride,عروسة,3aruusa,عروس,3aruus,عروس,3aruus,w,
+pf045,2,groom,عريس,3ariis,معرس,m3arris,عريس,3ariis,w,
+pf046,2,mother-in-law,حماة,7amaa,عمتي / حماة,3ammati / 7amaa,حماة,7amaat,w,
+pf047,2,father-in-law,حما,7ama,عمي,3ammi,حمو,7amuu,w,

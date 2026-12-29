@@ -1,0 +1,18 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+fd067,1,the bill / check please,الحساب لو سمحت,il7isaab law sama7t,الحساب لو سمحت,il7isaab law sama7t,الحساب من فضلك,al-7isaab min fadlik,p,
+fd068,1,I'd like ...,عايز ...,3aayiz ...,أبي ...,abi ...,أريد ...,uriid ...,p,EG woman: 3ayza
+fd069,1,one more please,واحد كمان لو سمحت,waa7id kamaan law sama7t,واحد بعد لو سمحت,waa7id ba3ad law sama7t,واحد آخر من فضلك,waa7id aakhar min fadlik,p,
+fd072,2,restaurant,مطعم,mat3am,مطعم,mat3am,مطعم,mat3am,w,
+fd073,2,café,كافيه / قهوة,kafee / ahwa,كوفي / مقهى,kofi / magha,مقهى,maqhaa,w,EG ahwa = traditional café
+fd074,2,menu,المنيو,ilmenyu,المنيو,ilmenyu,قائمة الطعام,qaa2imat at-ta3aam,w,
+fd075,2,plate,طبق,taba2,صحن,sa7an,طبق / صحن,tabaq / sa7n,w,
+fd076,2,cup,كوباية,kubbaaya,كوب / بيالة,koob / byaala,كوب,kuub,w,KW byaala = tea glass
+fd078,2,spoon,معلقة,ma3la2a,خاشوگة,khaashuuga,ملعقة,mil3aqa,w,KW khaashuuga = spoon
+fd079,2,fork,شوكة,shooka,شوكة,shooka,شوكة,shawka,w,
+fd080,2,knife,سكينة,sikkiina,سچين,sichchiin,سكين,sikkiin,w,KW ك→ch
+fd082,2,napkin / tissue,منديل,mandiil,كلينكس,kliinex,منديل,mindiil,w,
+fd083,2,takeaway,تيك أواي,teek away,سفري,safari,طلب خارجي,talab khaarijii,w,KW safari = to go
+fd084,2,delivery,دليفري,diliivari,توصيل,tawsiil,توصيل,tawsiil,w,
+fd094,2,more (please give more),زود,zawwid,زيد,ziid,أكثر,akthar,w,
+fd101,3,grocery shop,بقالة,ba22aala,بقالة,bagaala,بقالة,biqaala,w,
+fd102,3,bakery,فرن / مخبز,furn / makhbaz,مخبز,makhbaz,مخبز,makhbaz,w,

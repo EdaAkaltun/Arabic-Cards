@@ -1,0 +1,19 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+ws002,1,money,فلوس,filuus,فلوس / بيزات,filuus / beezaat,مال / نقود,maal / nuquud,w,KW beezaat = money (colloquial)
+ws003,1,salary,مرتب,murattab,معاش / راتب,ma3aash / raatib,راتب,raatib,w,KW ma3aash = salary (EG = pension!)
+ws004,1,pound (Egyptian),جنيه,gineeh,جنيه,jinaih,جنيه,junayh,w,
+ws005,1,dinar (Kuwaiti),دينار,dinaar,دينار,diinaar,دينار,diinaar,w,
+ws006,2,fils (1/1000 dinar),فلس,fils,فلس,fils,فلس,fils,w,
+ws007,1,price,سعر / تمن,si3r / taman,سعر / قيمة,si3ir / giima,سعر / ثمن,si3r / thaman,w,
+ws008,1,how much is this?,ده بكام؟,da bikaam?,هذا بكم؟,haadha bkam?,بكم هذا؟,bikam haadhaa?,p,
+ws009,1,cash,كاش,kaash,كاش,kaash,نقدا,naqdan,w,
+ws010,1,card (bank card),كارت / فيزا,kart / viza,كارت / كي نت,kart / kei net,بطاقة,bitaaqa,w,KW K-Net = local debit card
+ws011,2,change (coins back),الباقي / فكة,ilbaa2i / fakka,الباقي / خردة,ilbaagi / khurda,الباقي,al-baaqii,w,
+ws012,2,discount,خصم / تخفيض,khasm / takhfiid,خصم,khasim,خصم,khasm,w,
+ws013,2,receipt,فاتورة / إيصال,fatuura / iisaal,فاتورة / رسيت,faatuura / risiit,إيصال,iisaal,w,
+ws014,2,account,حساب,7isaab,حساب,7saab,حساب,7isaab,w,
+ws015,2,transfer (money),تحويل,ta7wiil,تحويل,ta7wiil,تحويل,ta7wiil,w,
+ws016,2,debt,دين,deen,دين / سلف,dain / salaf,دين,dayn,w,
+ws071,2,shopping,تسوق,tasawwu2,تسوق,tasawwug,تسوق,tasawwuq,w,
+ws073,3,taxes,ضرايب,daraayib,ضرايب,dharaayib,ضرائب,daraa2ib,w,
+ws074,3,business,بيزنس / تجارة,biznis / tigaara,تجارة,tijaara,أعمال / تجارة,a3maal / tijaara,w,

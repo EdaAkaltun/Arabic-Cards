@@ -1,0 +1,90 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+bh046,1,how do you feel?,حاسس بإيه؟,7aasis bi-eeh?,شلونك الحين؟,shlonak il7ain?,كيف تشعر؟,kayfa tash3ur?,p,
+bh047,1,I'm happy,أنا مبسوط,ana mabsuut,آنا مستانس,aana mistaanis,أنا سعيد,anaa sa3iid,p,woman: EG mabsuuta / KW mistaansa
+bh048,1,I'm sad,أنا زعلان,ana za3laan,آنا زعلان,aana za3laan,أنا حزين,anaa 7aziin,p,
+bh049,1,I'm bored,أنا زهقان,ana zah2aan,آنا طفشان,aana tafshaan,أنا ضجر,anaa dajir,p,
+bh050,1,I'm angry,أنا متعصب,ana mit3assab,آنا معصب,aana m3assib,أنا غاضب,anaa ghaadib,p,
+bh051,1,I'm worried,أنا قلقان,ana 2al2aan,آنا قلقان,aana galgaan,أنا قلق,anaa qaliq,p,
+bh052,1,I'm scared,أنا خايف,ana khaayif,آنا خايف,aana khaayif,أنا خائف,anaa khaa2if,p,
+bh053,1,I'm stressed,أنا متوتر,ana mitwattar,آنا متوتر,aana mitwattir,أنا متوتر,anaa mutawattir,p,
+bh054,1,I'm excited,أنا متحمس,ana mit7ammis,آنا متحمس,aana mit7ammis,أنا متحمس,anaa muta7ammis,p,
+bh055,2,I'm embarrassed,أنا مكسوف,ana maksuuf,آنا مستحي,aana mista7i,أنا محرج,anaa mu7raj,p,
+bh056,2,I'm relaxed,أنا مرتاح,ana mirtaa7,آنا مرتاح,aana mirtaa7,أنا مرتاح,anaa murtaa7,p,
+bh057,2,I'm in love,أنا بحب,ana ba7ibb,آنا أحب,aana a7ibb,أنا واقع في الحب,anaa waaqi3 fi l-7ubb,p,
+bh058,1,I love you,بحبك,ba7ibbak,أحبك,a7ibbak,أحبك,u7ibbuk,p,to a woman: EG ba7ibbik / KW a7ibbich
+bh059,1,I miss you,وحشتني,wa7ashtini,اشتقت لك,ishtagt lak,اشتقت إليك,ishtaqtu ilayk,p,
+bh060,2,I'm proud of you,أنا فخور بيك,ana fakhuur biik,آنا فخور فيك,aana fakhuur fiik,أنا فخور بك,anaa fakhuur bik,p,
+bh061,2,don't worry,متقلقش,mati2la2sh,لا تشيل هم,la tshiil hamm,لا تقلق,laa taqlaq,p,
+bh062,2,calm down,اهدى,ihda,روق,rawwig,اهدأ,ihda2,p,KW rawwig = chill
+bh063,2,take it easy,براحة,biraa7a,على هونك,3ala hoonak,على مهلك,3alaa mahlik,p,
+bh064,2,cheer up,فك كده,fukk kida,وسع صدرك,wassi3 sadrak,ابتهج,ibtahij,p,
+bh065,2,life,حياة / دنيا,7ayaah / dunya,حياة / دنيا,7ayaat / dinya,حياة,7ayaat,w,
+bh066,2,love (noun),حب,7ubb,حب,7ubb,حب,7ubb,w,
+bh067,2,feeling,إحساس / شعور,i7saas / shu3uur,إحساس,i7saas,شعور,shu3uur,w,
+bh068,2,problem,مشكلة,mushkila,مشكلة,mushkila,مشكلة,mushkila,w,
+bh069,2,mood,مزاج,mazaag,مزاج / خاطر,mazaaj / khaatir,مزاج,mizaaj,w,
+bh070,2,I'm not in the mood,مليش مزاج,maliish mazaag,ما لي خلق,ma li khulg,ليس لدي مزاج,laysa ladayya mizaaj,p,KW khulg = mood
+bh081,2,laugh / laughing,ضحك,di7k,ضحك,dhi7ich,ضحك,da7ik,w,
+bh082,2,smile,ابتسامة,ibtisaama,ابتسامة,ibtisaama,ابتسامة,ibtisaama,w,
+bh083,2,tears,دموع,dumuu3,دموع,dmuu3,دموع,dumuu3,w,
+bh084,2,I'm fine don't worry about me,أنا كويس متقلقش عليا,ana kwayyis mati2la2sh 3alayya,آنا زين لا تشيل همي,aana zain la tshiil hammi,أنا بخير لا تقلق علي,anaa bikhayr laa taqlaq 3alayy,p,
+vb037,2,I'll like it,هيعجبني,hayi3gibni,بيعجبني,biy3ijbni,سيعجبني,sa-yu3jibunii,v,EG 3agab - yi3gib / KW 3ijab - yi3jib · EG 3agabni = I liked it
+vb037b,3,you'll like it (to a man),هيعجبك,hayi3gibak,بيعجبك,biy3ijbak,سيعجبك,sa-yu3jibuk,v,
+vb037c,2,he liked it,عجبه,3agabu,عجبه,3ijaba,أعجبه,a3jabahu,v,
+vb037d,3,she likes it,بيعجبها,biyi3gibha,يعجبها,yi3jibha,يعجبها,yu3jibuhaa,v,
+vb038,2,I'll hate,هكره,hakrah,بكره,bakrah,سأكره,sa-akrah,v,EG kirih - yikrah / KW kirah - yikrah
+vb038b,3,you'll hate (to a man),هتكره,hatikrah,بتكره,bitikrah,ستكره,sa-takrah,v,
+vb038c,2,he hated,كره,kirih,كره,kirah,كره,kariha,v,
+vb038d,3,she hates,بتكره,bitikrah,تكره,tikrah,تكره,takrah,v,
+vb080,2,I'll laugh,هضحك,had7ak,بضحك,bad7ak,سأضحك,sa-ad7ak,v,EG di7ik - yid7ak / KW di7ak - yid7ak
+vb080b,3,you'll laugh (to a man),هتضحك,hatid7ak,بتضحك,bitid7ak,ستضحك,sa-tad7ak,v,
+vb080c,2,he laughed,ضحك,di7ik,ضحك,di7ak,ضحك,da7ika,v,
+vb080d,3,she laughs,بتضحك,bitid7ak,تضحك,tid7ak,تضحك,tad7ak,v,
+vb081,2,I'll cry,هعيط,ha3ayyat,ببچي,babchi,سأبكي,sa-abkii,v,EG 3ayyat - yi3ayyat / KW bicha - yibchi · KW ك→ch
+vb081b,3,you'll cry (to a man),هتعيط,hat3ayyat,بتبچي,bitibchi,ستبكي,sa-tabkii,v,
+vb081c,2,he cried,عيط,3ayyat,بچى,bicha,بكى,bakaa,v,
+vb081d,3,she cries,بتعيط,bit3ayyat,تبچي,tibchi,تبكي,tabkii,v,
+vb082,2,I'll feel,هحس,ha7iss,بحس,ba7iss,سأشعر,sa-ash3ur,v,EG 7ass - yi7iss / KW 7ass - y7iss
+vb082b,3,you'll feel (to a man),هتحس,hat7iss,بتحس,bit7iss,ستشعر,sa-tash3ur,v,
+vb082c,2,he felt,حس,7ass,حس,7ass,شعر,sha3ara,v,
+vb082d,3,she feels,بتحس,bit7iss,تحس,t7iss,تشعر,tash3ur,v,
+vb083,2,it'll hurt (me),هيوجعني,hayiwga3ni,بيعورني,biy3awwirni,سيؤلمني,sa-yu2limunii,v,EG wiga3 - yiwga3 / KW 3awwar - y3awwir · KW y3awwirni = it hurts me
+vb083b,3,it'll hurt you (to a man),هيوجعك,hayiwga3ak,بيعورك,biy3awwrak,سيؤلمك,sa-yu2limuk,v,
+vb083c,2,it hurt him,وجعه,wiga3u,عوره,3awwara,آلمه,aalamahu,v,
+vb083d,3,it hurts her,بيوجعها,biyiwga3ha,يعورها,y3awwirha,يؤلمها,yu2limuhaa,v,
+vb120,3,I'll kiss,هبوس,habuus,ببوس,babuus,سأقبل,sa-uqabbil,v,EG baas - yibuus / KW baas - ybuus
+vb120b,3,you'll kiss (to a man),هتبوس,hatbuus,بتبوس,bitbuus,ستقبل,sa-tuqabbil,v,
+vb120c,3,he kissed,باس,baas,باس,baas,قبل,qabbala,v,
+vb120d,3,she kisses,بتبوس,bitbuus,تبوس,tbuus,تقبل,tuqabbil,v,
+vb121,3,I'll hug,هحضن,ha7dun,بضم,badimm,سأعانق,sa-u3aaniq,v,EG 7adan - yi7dun / KW damm - ydimm
+vb121b,3,you'll hug (to a man),هتحضن,hati7dun,بتضم,bitdimm,ستعانق,sa-tu3aaniq,v,
+vb121c,3,he hugged,حضن,7adan,ضم,damm,عانق,3aanaqa,v,
+vb121d,3,she hugs,بتحضن,biti7dun,تضم,tdimm,تعانق,tu3aaniq,v,
+vb123,3,I'll joke,ههزر,hahazzar,بمزح,bamza7,سأمزح,sa-amza7,v,EG hazzar - yihazzar / KW miza7 - yimza7
+vb123b,3,you'll joke (to a man),هتهزر,hathazzar,بتمزح,bitimza7,ستمزح,sa-tamza7,v,
+vb123c,3,he joked,هزر,hazzar,مزح,miza7,مزح,maza7a,v,
+vb123d,3,she jokes,بتهزر,bithazzar,تمزح,timza7,تمزح,tamza7,v,
+vb126,2,I'll get upset,هزعل,haz3al,بزعل,baz3al,سأغضب,sa-aghdab,v,EG zi3il - yiz3al / KW zi3al - yiz3al
+vb126b,3,you'll get upset (to a man),هتزعل,hatiz3al,بتزعل,bitiz3al,ستغضب,sa-taghdab,v,
+vb126c,2,he got upset,زعل,zi3il,زعل,zi3al,غضب,ghadiba,v,
+vb126d,3,she gets upset,بتزعل,bitiz3al,تزعل,tiz3al,تغضب,taghdab,v,
+vb127,2,I'll be afraid,هخاف,hakhaaf,بخاف,bakhaaf,سأخاف,sa-akhaaf,v,EG khaaf - yikhaaf / KW khaaf - ykhaaf
+vb127b,3,you'll be afraid (to a man),هتخاف,hatkhaaf,بتخاف,bitkhaaf,ستخاف,sa-takhaaf,v,
+vb127c,2,he was afraid,خاف,khaaf,خاف,khaaf,خاف,khaafa,v,
+vb127d,3,she gets scared,بتخاف,bitkhaaf,تخاف,tkhaaf,تخاف,takhaaf,v,
+vb128,2,I'll get tired,هتعب,hat3ab,بتعب,bat3ab,سأتعب,sa-at3ab,v,EG ti3ib - yit3ab / KW ti3ab - yit3ab
+vb128b,3,you'll get tired (to a man),هتتعب,hatit3ab,بتتعب,bitit3ab,ستتعب,sa-tat3ab,v,
+vb128c,2,he got tired,تعب,ti3ib,تعب,ti3ab,تعب,ta3iba,v,
+vb128d,3,she gets tired,بتتعب,bitit3ab,تتعب,tit3ab,تتعب,tat3ab,v,
+vb129,2,I'll get sick,هعيا,ha3ya,بمرض,bamrad,سأمرض,sa-amrad,v,EG 3iyi - yi3ya / KW mirad - yimrad
+vb129b,3,you'll get sick (to a man),هتعيا,hati3ya,بتمرض,bitimrad,ستمرض,sa-tamrad,v,
+vb129c,2,he got sick,عيي,3iyi,مرض,mirad,مرض,marida,v,
+vb129d,3,she gets sick,بتعيا,biti3ya,تمرض,timrad,تمرض,tamrad,v,
+vb130,3,I'll get bored,هزهق,haz-ha2,بمل,bamill,سأمل,sa-amall,v,EG zihi2 - yiz-ha2 / KW mall - ymill
+vb130b,3,you'll get bored (to a man),هتزهق,hatiz-ha2,بتمل,bitmill,ستمل,sa-tamall,v,
+vb130c,3,he got bored,زهق,zihi2,مل,mall,مل,malla,v,
+vb130d,3,she gets bored,بتزهق,bitiz-ha2,تمل,tmill,تمل,tamall,v,
+vb170,2,I'll calm down,ههدى,hahda,بهدى,bahda,سأهدأ,sa-ahda2,v,EG hidi - yihda / KW hida - yihda
+vb170b,3,you'll calm down (to a man),هتهدى,hatihda,بتهدى,bitihda,ستهدأ,sa-tahda2,v,
+vb170c,2,he calmed down,هدي,hidi,هدى,hida,هدأ,hada2a,v,
+vb170d,3,she calms down,بتهدى,bitihda,تهدى,tihda,تهدأ,tahda2,v,

@@ -1,0 +1,12 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+hd041,2,bag,شنطة,shanta,جنطة / شنطة,janta / shanta,حقيبة,7aqiiba,w,
+hd042,2,box,علبة / كرتونة,3ilba / kartoona,كرتون,kartoon,صندوق,sunduuq,w,
+hd043,2,thing / stuff,حاجة / حاجات,7aaga / 7aagaat,غرض / أغراض,gharad / aghraad,شيء / أشياء,shay2 / ashyaa2,w,
+hd044,2,picture / photo,صورة,suura,صورة,suura,صورة,suura,w,
+hd045,2,book,كتاب,kitaab,كتاب,kitaab,كتاب,kitaab,w,
+hd046,2,pen,قلم,2alam,قلم,galam,قلم,qalam,w,
+hd047,2,paper,ورقة,wara2a,ورقة,waraga,ورقة,waraqa,w,
+hd048,2,clock / watch,ساعة,saa3a,ساعة,saa3a,ساعة,saa3a,w,
+hd049,2,glasses,نضارة,naddaara,نظارة,nadhdhaara,نظارة,nazzaara,w,
+hd050,2,umbrella,شمسية,shamsiyya,شمسية,shamsiyya,مظلة,mizalla,w,
+hd051,1,car,عربية,3arabiyya,سيارة,sayyaara,سيارة,sayyaara,w,EG 3arabiyya = car

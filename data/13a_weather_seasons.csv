@@ -1,0 +1,21 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+nw001,1,weather,الجو,iggaw,الجو,iljaw,الطقس,at-taqs,w,
+nw002,1,the weather is hot,الجو حر,iggaw 7arr,الجو حر,iljaw 7arr,الطقس حار,at-taqsu 7aarr,p,
+nw003,1,the weather is nice,الجو حلو,iggaw 7ilw,الجو حلو,iljaw 7ilu,الطقس جميل,at-taqsu jamiil,p,
+nw004,1,the weather is cold,الجو برد,iggaw bard,الجو بارد,iljaw baarid,الطقس بارد,at-taqsu baarid,p,
+nw005,1,sun,شمس,shams,شمس,shamis,شمس,shams,w,
+nw006,1,moon,قمر,2amar,قمر,gumar,قمر,qamar,w,
+nw007,2,star,نجمة,nigma,نجمة,nijma,نجمة,najma,w,
+nw008,1,sky,سما,sama,سما,sama,سماء,samaa2,w,
+nw009,1,rain,مطر,matar,مطر,mutar,مطر,matar,w,
+nw010,2,it's raining,بتمطر,bitmattar,قاعد يمطر,gaa3id yumtur,إنها تمطر,innahaa tumtir,p,
+nw011,2,wind,هوا / ريح,hawa / rii7,هوا,hawa,ريح,rii7,w,
+nw012,2,dust storm,خماسين,khamasiin,طوز / غبار,tooz / ghbaar,عاصفة ترابية,3aasifa turaabiyya,w,KW tooz = dust storm
+nw013,2,humidity,رطوبة,rutuuba,رطوبة,rutuuba,رطوبة,rutuuba,w,
+nw014,2,cloud,سحابة,sa7aaba,غيمة,ghaima,سحابة,sa7aaba,w,
+nw015,2,summer,صيف,seef,صيف / قيظ,saif / gaidh,صيف,sayf,w,KW gaidh = peak summer heat
+nw016,2,winter,شتا,shita,شتا,shita,شتاء,shitaa2,w,
+nw017,2,spring,ربيع,rabii3,ربيع,rabii3,ربيع,rabii3,w,
+nw018,2,autumn,خريف,khariif,خريف,khariif,خريف,khariif,w,
+nw019,2,temperature,درجة الحرارة,daragit il7araara,درجة الحرارة,darajat il7araara,درجة الحرارة,darajat al-7araara,p,
+nw054,2,it's very hot today,الجو حر قوي النهارده,iggaw 7arr awi innahaarda,اليوم وايد حر,ilyom waayid 7arr,الطقس حار جدا اليوم,at-taqsu 7aarrun jiddan al-yawm,p,

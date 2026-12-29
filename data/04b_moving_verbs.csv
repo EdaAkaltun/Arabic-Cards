@@ -1,0 +1,145 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+vb021,1,I'll sleep,هنام,hanaam,بنام,banaam,سأنام,sa-anaam,v,EG naam - yinaam / KW naam - ynaam
+vb021b,2,you'll sleep (to a man),هتنام,hatnaam,بتنام,bitnaam,ستنام,sa-tanaam,v,
+vb021c,1,he slept,نام,naam,نام,naam,نام,naama,v,
+vb021d,2,she sleeps,بتنام,bitnaam,تنام,tnaam,تنام,tanaam,v,
+vb022,1,I'll wake up,هصحى,has7a,بقعد,bag3ad,سأستيقظ,sa-astayqiz,v,EG si7i - yis7a / KW ga3ad - yig3ad · KW ga3ad = woke up (EG 2a3ad = sat!)
+vb022b,2,you'll wake up (to a man),هتصحى,hatis7a,بتقعد,bitig3ad,ستستيقظ,sa-tastayqiz,v,
+vb022c,1,he woke up,صحي,si7i,قعد,ga3ad,استيقظ,istayqaza,v,
+vb022d,2,she wakes up,بتصحى,bitis7a,تقعد,tig3ad,تستيقظ,tastayqiz,v,
+vb023,1,I'll sit,هقعد,ha23ud,بييلس,baylis,سأجلس,sa-ajlis,v,EG 2a3ad - yu23ud / KW yalas - yiylis · KW ج→y
+vb023b,2,you'll sit (to a man),هتقعد,hatu23ud,بتييلس,bitiylis,ستجلس,sa-tajlis,v,
+vb023c,1,he sat,قعد,2a3ad,يلس,yalas,جلس,jalasa,v,
+vb023d,2,she sits,بتقعد,bitu23ud,تييلس,tiylis,تجلس,tajlis,v,
+vb024,1,I'll stand,هقف,ha2af,بوقف,boogaf,سأقف,sa-aqif,v,EG wi2if - yu2af / KW wigaf - yoogaf
+vb024b,2,you'll stand (to a man),هتقف,hat2af,بتوقف,bitoogaf,ستقف,sa-taqif,v,
+vb024c,1,he stood,وقف,wi2if,وقف,wigaf,وقف,waqafa,v,
+vb024d,2,she stands,بتقف,bit2af,توقف,toogaf,تقف,taqif,v,
+vb025,1,I'll walk,همشي,hamshi,بمشي,bamshi,سأمشي,sa-amshii,v,EG mishi - yimshi / KW misha - yimshi
+vb025b,2,you'll walk (to a man),هتمشي,hatimshi,بتمشي,bitimshi,ستمشي,sa-tamshii,v,
+vb025c,1,he walked,مشي,mishi,مشى,misha,مشى,mashaa,v,
+vb025d,2,she walks,بتمشي,bitimshi,تمشي,timshi,تمشي,tamshii,v,
+vb026,2,I'll run,هجري,hagri,بركض,barkid,سأركض,sa-arkud,v,EG giri - yigri / KW rikad - yirkid
+vb026b,3,you'll run (to a man),هتجري,hatigri,بتركض,bitirkid,ستركض,sa-tarkud,v,
+vb026c,2,he ran,جري,giri,ركض,rikad,ركض,rakada,v,
+vb026d,3,she runs,بتجري,bitigri,تركض,tirkid,تركض,tarkud,v,
+vb027,1,I'll open,هفتح,hafta7,بفتح,bafta7,سأفتح,sa-afta7,v,EG fata7 - yifta7 / KW fita7 - yifta7
+vb027b,2,you'll open (to a man),هتفتح,hatifta7,بتفتح,bitifta7,ستفتح,sa-tafta7,v,
+vb027c,1,he opened,فتح,fata7,فتح,fita7,فتح,fata7a,v,
+vb027d,2,she opens,بتفتح,bitifta7,تفتح,tifta7,تفتح,tafta7,v,
+vb028,1,I'll close,هقفل,ha2fil,بسكر,basakkir,سأغلق,sa-ughliq,v,EG 2afal - yi2fil / KW sakkar - ysakkir
+vb028b,2,you'll close (to a man),هتقفل,hati2fil,بتسكر,bitsakkir,ستغلق,sa-tughliq,v,
+vb028c,1,he closed,قفل,2afal,سكر,sakkar,أغلق,aghlaqa,v,
+vb028d,2,she closes,بتقفل,biti2fil,تسكر,tsakkir,تغلق,tughliq,v,
+vb057,2,I'll cook,هطبخ,hatbukh,بطبخ,batbakh,سأطبخ,sa-atbukh,v,EG tabakh - yutbukh / KW tibakh - yitbakh
+vb057b,3,you'll cook (to a man),هتطبخ,hatutbukh,بتطبخ,bititbakh,ستطبخ,sa-tatbukh,v,
+vb057c,2,he cooked,طبخ,tabakh,طبخ,tibakh,طبخ,tabakha,v,
+vb057d,3,she cooks,بتطبخ,bitutbukh,تطبخ,titbakh,تطبخ,tatbukh,v,
+vb058,2,I'll wash,هغسل,haghsil,بغسل,baghsil,سأغسل,sa-aghsil,v,EG ghasal - yighsil / KW ghisal - yighsil
+vb058b,3,you'll wash (to a man),هتغسل,hatighsil,بتغسل,bitighsil,ستغسل,sa-taghsil,v,
+vb058c,2,he washed,غسل,ghasal,غسل,ghisal,غسل,ghasala,v,
+vb058d,3,she washes,بتغسل,bitighsil,تغسل,tighsil,تغسل,taghsil,v,
+vb059,2,I'll clean,هنضف,hanaddaf,بنظف,banaddif,سأنظف,sa-unazzif,v,EG naddaf - yinaddaf / KW naddaf - ynaddif
+vb059b,3,you'll clean (to a man),هتنضف,hatnaddaf,بتنظف,bitnaddif,ستنظف,sa-tunazzif,v,
+vb059c,2,he cleaned,نضف,naddaf,نظف,naddaf,نظف,nazzafa,v,
+vb059d,3,she cleans,بتنضف,bitnaddaf,تنظف,tnaddif,تنظف,tunazzif,v,
+vb060,1,I'll wear,هلبس,halbis,بلبس,balbis,سألبس,sa-albas,v,EG libis - yilbis / KW libas - yilbis
+vb060b,2,you'll wear (to a man),هتلبس,hatilbis,بتلبس,bitilbis,ستلبس,sa-talbas,v,
+vb060c,1,he wore,لبس,libis,لبس,libas,لبس,labisa,v,
+vb060d,2,she wears,بتلبس,bitilbis,تلبس,tilbis,تلبس,talbas,v,
+vb061,2,I'll drive,هسوق,hasuu2,بسوق,basuug,سأقود,sa-aquud,v,EG saa2 - yisuu2 / KW saag - ysuug
+vb061b,3,you'll drive (to a man),هتسوق,hatsuu2,بتسوق,bitsuug,ستقود,sa-taquud,v,
+vb061c,2,he drove,ساق,saa2,ساق,saag,قاد,qaada,v,
+vb061d,3,she drives,بتسوق,bitsuu2,تسوق,tsuug,تقود,taquud,v,
+vb062,1,I'll travel,هسافر,hasaafir,بسافر,basaafir,سأسافر,sa-usaafir,v,EG saafir - yisaafir / KW saafar - ysaafir
+vb062b,2,you'll travel (to a man),هتسافر,hatsaafir,بتسافر,bitsaafir,ستسافر,sa-tusaafir,v,
+vb062c,1,he travelled,سافر,saafir,سافر,saafar,سافر,saafara,v,
+vb062d,2,she travels,بتسافر,bitsaafir,تسافر,tsaafir,تسافر,tusaafir,v,
+vb063,1,I'll arrive,هوصل,hawsal,بوصل,boosal,سأصل,sa-asil,v,EG wisil - yiwsal / KW wisal - yoosal
+vb063b,2,you'll arrive (to a man),هتوصل,hatiwsal,بتوصل,bitoosal,ستصل,sa-tasil,v,
+vb063c,1,he arrived,وصل,wisil,وصل,wisal,وصل,wasala,v,
+vb063d,2,she arrives,بتوصل,bitiwsal,توصل,toosal,تصل,tasil,v,
+vb064,1,I'll go out,هخرج,hakhrug,بطلع,batla3,سأخرج,sa-akhruj,v,EG kharag - yukhrug / KW tila3 - yitla3 · EG also: tili3 / KW tila3 also = go up
+vb064b,2,you'll go out (to a man),هتخرج,hatukhrug,بتطلع,bititla3,ستخرج,sa-takhruj,v,
+vb064c,1,he went out,خرج,kharag,طلع,tila3,خرج,kharaja,v,
+vb064d,2,she goes out,بتخرج,bitukhrug,تطلع,titla3,تخرج,takhruj,v,
+vb065,1,I'll go in,هدخل,hadkhul,بدخل,badkhil,سأدخل,sa-adkhul,v,EG dakhal - yudkhul / KW dakhal - yidkhil
+vb065b,2,you'll go in (to a man),هتدخل,hatudkhul,بتدخل,bitidkhil,ستدخل,sa-tadkhul,v,
+vb065c,1,he went in,دخل,dakhal,دخل,dakhal,دخل,dakhala,v,
+vb065d,2,she goes in,بتدخل,bitudkhul,تدخل,tidkhil,تدخل,tadkhul,v,
+vb066,1,I'll go up,هطلع,hatla3,بطلع,batla3,سأصعد,sa-as3ad,v,EG tili3 - yitla3 / KW tila3 - yitla3
+vb066b,2,you'll go up (to a man),هتطلع,hatitla3,بتطلع,bititla3,ستصعد,sa-tas3ad,v,
+vb066c,1,he went up,طلع,tili3,طلع,tila3,صعد,sa3ida,v,
+vb066d,2,she goes up,بتطلع,bititla3,تطلع,titla3,تصعد,tas3ad,v,
+vb067,1,I'll go down,هنزل,hanzil,بنزل,banzil,سأنزل,sa-anzil,v,EG nizil - yinzil / KW nizal - yinzil
+vb067b,2,you'll go down (to a man),هتنزل,hatinzil,بتنزل,bitinzil,ستنزل,sa-tanzil,v,
+vb067c,1,he went down,نزل,nizil,نزل,nizal,نزل,nazala,v,
+vb067d,2,she goes down,بتنزل,bitinzil,تنزل,tinzil,تنزل,tanzil,v,
+vb068,1,I'll come back,هرجع,harga3,برجع,barya3,سأرجع,sa-arji3,v,EG rigi3 - yirga3 / KW riya3 - yirya3 · KW ج→y
+vb068b,2,you'll come back (to a man),هترجع,hatirga3,بترجع,bitirya3,سترجع,sa-tarji3,v,
+vb068c,1,he came back,رجع,rigi3,رجع,riya3,رجع,raja3a,v,
+vb068d,2,she comes back,بترجع,bitirga3,ترجع,tirya3,ترجع,tarji3,v,
+vb069,1,I'll live (somewhere),هسكن,haskun,بسكن,baskin,سأسكن,sa-askun,v,EG sakan - yuskun / KW sikan - yiskin · I live in: EG ana saakin fi / KW aana saakin fi
+vb069b,2,you'll live (somewhere) (to a man),هتسكن,hatuskun,بتسكن,bitiskin,ستسكن,sa-taskun,v,
+vb069c,1,he lived (somewhere),سكن,sakan,سكن,sikan,سكن,sakana,v,
+vb069d,2,she lives (somewhere),بتسكن,bituskun,تسكن,tiskin,تسكن,taskun,v,
+vb084,2,I'll rest,هرتاح,hartaa7,برتاح,bartaa7,سأستريح,sa-astarii7,v,EG irtaa7 - yirtaa7 / KW irtaa7 - yirtaa7
+vb084b,3,you'll rest (to a man),هترتاح,hatirtaa7,بترتاح,bitirtaa7,ستستريح,sa-tastarii7,v,
+vb084c,2,he rested,ارتاح,irtaa7,ارتاح,irtaa7,استراح,istaraa7a,v,
+vb084d,3,she rests,بترتاح,bitirtaa7,ترتاح,tirtaa7,تستريح,tastarii7,v,
+vb085,2,I'll stay up late,هسهر,has-har,بسهر,bas-har,سأسهر,sa-as-har,v,EG sihir - yis-har / KW sihar - yis-har
+vb085b,3,you'll stay up late (to a man),هتسهر,hatis-har,بتسهر,bitis-har,ستسهر,sa-tas-har,v,
+vb085c,2,he stayed up late,سهر,sihir,سهر,sihar,سهر,sahira,v,
+vb085d,3,she stays up late,بتسهر,bitis-har,تسهر,tis-har,تسهر,tas-har,v,
+vb086,1,I'll get up,هقوم,ha2uum,بقوم,baguum,سأقوم,sa-aquum,v,EG 2aam - yi2uum / KW gaam - yguum
+vb086b,2,you'll get up (to a man),هتقوم,hat2uum,بتقوم,bitguum,ستقوم,sa-taquum,v,
+vb086c,1,he got up,قام,2aam,قام,gaam,قام,qaama,v,
+vb086d,2,she gets up,بتقوم,bit2uum,تقوم,tguum,تقوم,taquum,v,
+vb087,2,I'll take a shower,هستحمى,hasti7amma,بتسبح,batsabba7,سأستحم,sa-asta7imm,v,EG isti7amma - yisti7amma / KW tsabba7 - yitsabba7
+vb087b,3,you'll take a shower (to a man),هتستحمى,hatisti7amma,بتتسبح,bititsabba7,ستستحم,sa-tasta7imm,v,
+vb087c,2,he took a shower,استحمى,isti7amma,تسبح,tsabba7,استحم,isti7amma,v,
+vb087d,3,she takes a shower,بتستحمى,bitisti7amma,تتسبح,titsabba7,تستحم,tasta7imm,v,
+vb115,3,I'll swim,هعوم,ha3uum,بسبح,basba7,سأسبح,sa-asba7,v,EG 3aam - yi3uum / KW siba7 - yisba7
+vb115b,3,you'll swim (to a man),هتعوم,hat3uum,بتسبح,bitisba7,ستسبح,sa-tasba7,v,
+vb115c,3,he swam,عام,3aam,سبح,siba7,سبح,saba7a,v,
+vb115d,3,she swims,بتعوم,bit3uum,تسبح,tisba7,تسبح,tasba7,v,
+vb116,3,I'll fly,هطير,hatiir,بطير,batiir,سأطير,sa-atiir,v,EG taar - yitiir / KW taar - ytiir
+vb116b,3,you'll fly (to a man),هتطير,hattiir,بتطير,bittiir,ستطير,sa-tatiir,v,
+vb116c,3,he flew,طار,taar,طار,taar,طار,taara,v,
+vb116d,3,she flies,بتطير,bittiir,تطير,ttiir,تطير,tatiir,v,
+vb117,2,I'll fall,هقع,ha2a3,بطيح,batii7,سأسقط,sa-asqut,v,EG wi2i3 - yu2a3 / KW taa7 - ytii7
+vb117b,3,you'll fall (to a man),هتقع,hat2a3,بتطيح,bittii7,ستسقط,sa-tasqut,v,
+vb117c,2,he fell,وقع,wi2i3,طاح,taa7,سقط,saqata,v,
+vb117d,3,she falls,بتقع,bit2a3,تطيح,ttii7,تسقط,tasqut,v,
+vb131,2,I'll hurry,هستعجل,hasta3gil,بستعجل,basta3jil,سأستعجل,sa-asta3jil,v,EG ista3gil - yista3gil / KW ista3jal - yista3jil
+vb131b,3,you'll hurry (to a man),هتستعجل,hatista3gil,بتستعجل,bitista3jil,ستستعجل,sa-tasta3jil,v,
+vb131c,2,he hurried,استعجل,ista3gil,استعجل,ista3jal,استعجل,ista3jala,v,
+vb131d,3,she hurries,بتستعجل,bitista3gil,تستعجل,tista3jil,تستعجل,tasta3jil,v,
+vb132,2,I'll be late,هتأخر,hat2akhkhar,بتأخر,bat2akhkhar,سأتأخر,sa-ata2akhkhar,v,EG it2akhkhar - yit2akhkhar / KW t2akhkhar - yit2akhkhar
+vb132b,3,you'll be late (to a man),هتتأخر,hatit2akhkhar,بتتأخر,bitit2akhkhar,ستتأخر,sa-tata2akhkhar,v,
+vb132c,2,he was late,اتأخر,it2akhkhar,تأخر,t2akhkhar,تأخر,ta2akhkhara,v,
+vb132d,3,she is late,بتتأخر,bitit2akhkhar,تتأخر,tit2akhkhar,تتأخر,tata2akhkhar,v,
+vb133,2,I'll pass by,هعدي,ha3addi,بمر,bamurr,سأمر,sa-amurr,v,EG 3adda - yi3addi / KW marr - ymurr
+vb133b,3,you'll pass by (to a man),هتعدي,hat3addi,بتمر,bitmurr,ستمر,sa-tamurr,v,
+vb133c,2,he passed by,عدى,3adda,مر,marr,مر,marra,v,
+vb133d,3,she passes by,بتعدي,bit3addi,تمر,tmurr,تمر,tamurr,v,
+vb134,2,I'll turn,هلف,haliff,بلف,baliff,سأنعطف,sa-an3atif,v,EG laff - yiliff / KW laff - yliff
+vb134b,3,you'll turn (to a man),هتلف,hatliff,بتلف,bitliff,ستنعطف,sa-tan3atif,v,
+vb134c,2,he turned,لف,laff,لف,laff,انعطف,in3atafa,v,
+vb134d,3,she turns,بتلف,bitliff,تلف,tliff,تنعطف,tan3atif,v,
+vb152,3,I'll move house,هنقل,han2il,بنتقل,bantigil,سأنتقل,sa-antaqil,v,EG ni2il - yin2il / KW intigal - yintigil
+vb152b,3,you'll move house (to a man),هتنقل,hatin2il,بتنتقل,bitintigil,ستنتقل,sa-tantaqil,v,
+vb152c,3,he moved house,نقل,ni2il,انتقل,intigal,انتقل,intaqala,v,
+vb152d,3,she moves house,بتنقل,bitin2il,تنتقل,tintigil,تنتقل,tantaqil,v,
+vb155,2,I'll stay,هفضل,hafdal,بقعد,bag3ad,سأبقى,sa-abqaa,v,EG fidil - yifdal / KW ga3ad - yig3ad · EG fidil = stayed (not faddal = prefer)
+vb155b,3,you'll stay (to a man),هتفضل,hatifdal,بتقعد,bitig3ad,ستبقى,sa-tabqaa,v,
+vb155c,2,he stayed,فضل,fidil,قعد,ga3ad,بقي,baqiya,v,
+vb155d,3,she stays,بتفضل,bitifdal,تقعد,tig3ad,تبقى,tabqaa,v,
+vb158,2,I'll sleep over,هبات,habaat,ببات,babaat,سأبيت,sa-abiit,v,EG baat - yibaat / KW baat - ybaat
+vb158b,3,you'll sleep over (to a man),هتبات,hatbaat,بتبات,bitbaat,ستبيت,sa-tabiit,v,
+vb158c,2,he slept over,بات,baat,بات,baat,بات,baata,v,
+vb158d,3,she sleeps over,بتبات,bitbaat,تبات,tbaat,تبيت,tabiit,v,
+vb159,2,I'll tidy up,هرتب,harattib,برتب,barattib,سأرتب,sa-urattib,v,EG rattib - yirattib / KW rattab - yrattib
+vb159b,3,you'll tidy up (to a man),هترتب,hatrattib,بترتب,bitrattib,سترتب,sa-turattib,v,
+vb159c,2,he tidied up,رتب,rattib,رتب,rattab,رتب,rattaba,v,
+vb159d,3,she tidies up,بترتب,bitrattib,ترتب,trattib,ترتب,turattib,v,

@@ -1,0 +1,25 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+ku001,1,kitchen,مطبخ,matbakh,مطبخ,matbakh,مطبخ,matbakh,w,
+ku002,1,plate,طبق,taba2,صحن,sa7an,صحن,sa7n,w,
+ku003,1,cup / glass,كوباية,kubbaaya,قلاص,glaas,كوب,kuub,w,KW glaas from 'glass'
+ku004,1,spoon,معلقة,ma3la2a,خاشوقة,khaashuuga,ملعقة,mil3aqa,w,
+ku005,1,fork,شوكة,shooka,شوكة,shooka,شوكة,shawka,w,
+ku006,1,knife,سكينة,sikkiina,سچين,sichchiin,سكين,sikkiin,w,KW k becomes ch
+ku007,2,cutlery,معالق وشوك,ma3aali2 we shuwak,خواشيق وشوك,khawaashiig w shuwak,أدوات المائدة,adawaat al-maa2ida,p,
+ku008,2,the dishes,المواعين,ilmawaa3iin,المواعين,ilmawaa3iin,الأطباق,al-atbaaq,w,Both dialects say mawaa3iin
+ku009,2,wash the dishes,اغسل المواعين,ighsil ilmawaa3iin,اغسل المواعين,ighsil ilmawaa3iin,اغسل الأطباق,ighsil al-atbaaq,p,
+ku010,2,pot (for cooking),حلة,7alla,جدر,jidir,قدر,qidr,w,
+ku011,2,frying pan,طاسة,taasa,طاوة,taawa,مقلاة,miqlaa,w,
+ku012,2,bowl,سلطانية,sultaniyya,طاسة,taasa,وعاء,wi3aa2,w,Careful: EG taasa is a frying pan
+ku013,2,tray,صينية,siniyya,صينية,siiniyya,صينية,siiniyya,w,
+ku014,2,teapot,براد شاي,barraad shaay,قوري,guuri,إبريق شاي,ibriiq shaay,w,
+ku015,2,coffee pot,كنكة,kanaka,دلة,dalla,دلة,dalla,w,EG kanaka for Turkish coffee; KW dalla for Arabic coffee
+ku016,2,lid,غطا,ghata,غطا,ghata,غطاء,ghitaa2,w,
+ku017,2,ladle,مغرفة,maghrafa,مغرفة,mighrafa,مغرفة,mighrafa,w,
+ku018,2,cutting board,لوح تقطيع,loo7 ta2tii3,لوح تقطيع,loo7 tagtii3,لوح تقطيع,law7 taqtii3,w,
+ku019,3,strainer,مصفاية,misfaaya,مصفاة,misfaa,مصفاة,misfaah,w,
+ku020,3,bottle opener,فتاحة,fattaa7a,فتاحة,fattaa7a,فتاحة,fattaa7a,w,
+ku021,2,bottle,إزازة,izaaza,بطل,butil,زجاجة,zujaaja,w,
+ku022,2,tissue / napkin,منديل,mandiil,كلينكس,kliinex,منديل,mindiil,w,KW kleenex = tissue
+ku023,3,sponge (for dishes),سفنجة,safinga,ليفة,liifa,إسفنجة,isfanja,w,
+ku024,3,thermos flask,ترمس,termos,فلاسك,flaask,ترمس,tirmus,w,

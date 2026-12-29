@@ -1,0 +1,81 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+vb055,2,I'll play,هلعب,hal3ab,بلعب,bal3ab,سألعب,sa-al3ab,v,EG li3ib - yil3ab / KW li3ab - yil3ab
+vb055b,3,you'll play (to a man),هتلعب,hatil3ab,بتلعب,bitil3ab,ستلعب,sa-tal3ab,v,
+vb055c,2,he played,لعب,li3ib,لعب,li3ab,لعب,la3iba,v,
+vb055d,3,she plays,بتلعب,bitil3ab,تلعب,til3ab,تلعب,tal3ab,v,
+vb056,2,I'll watch,هتفرج,hatfarrag,بشوف,bashuuf,سأشاهد,sa-ushaahid,v,EG itfarrag - yitfarrag / KW shaaf - yshuuf · KW usually just 'see'
+vb056b,3,you'll watch (to a man),هتتفرج,hatitfarrag,بتشوف,bitshuuf,ستشاهد,sa-tushaahid,v,
+vb056c,2,he watched,اتفرج,itfarrag,شاف,shaaf,شاهد,shaahada,v,
+vb056d,3,she watches,بتتفرج,bititfarrag,تشوف,tshuuf,تشاهد,tushaahid,v,
+vb070,2,I'll live (life),هعيش,ha3iish,بعيش,ba3iish,سأعيش,sa-a3iish,v,EG 3aash - yi3iish / KW 3aash - y3iish
+vb070b,3,you'll live (life) (to a man),هتعيش,hat3iish,بتعيش,bit3iish,ستعيش,sa-ta3iish,v,
+vb070c,2,he lived (life),عاش,3aash,عاش,3aash,عاش,3aasha,v,
+vb070d,3,she lives (life),بتعيش,bit3iish,تعيش,t3iish,تعيش,ta3iish,v,
+vb071,2,I'll die,هموت,hamuut,بموت,bamuut,سأموت,sa-amuut,v,EG maat - yimuut / KW maat - ymuut
+vb071b,3,you'll die (to a man),هتموت,hatmuut,بتموت,bitmuut,ستموت,sa-tamuut,v,
+vb071c,2,he died,مات,maat,مات,maat,مات,maata,v,
+vb071d,3,she dies,بتموت,bitmuut,تموت,tmuut,تموت,tamuut,v,
+vb078,2,I'll meet,هقابل,ha2aabil,بقابل,bagaabil,سأقابل,sa-uqaabil,v,EG 2aabil - yi2aabil / KW gaabal - ygaabil
+vb078b,3,you'll meet (to a man),هتقابل,hat2aabil,بتقابل,bitgaabil,ستقابل,sa-tuqaabil,v,
+vb078c,2,he met,قابل,2aabil,قابل,gaabal,قابل,qaabala,v,
+vb078d,3,she meets,بتقابل,bit2aabil,تقابل,tgaabil,تقابل,tuqaabil,v,
+vb079,2,I'll visit,هزور,hazuur,بزور,bazuur,سأزور,sa-azuur,v,EG zaar - yizuur / KW zaar - yzuur
+vb079b,3,you'll visit (to a man),هتزور,hatzuur,بتزور,bitzuur,ستزور,sa-tazuur,v,
+vb079c,2,he visited,زار,zaar,زار,zaar,زار,zaara,v,
+vb079d,3,she visits,بتزور,bitzuur,تزور,tzuur,تزور,tazuur,v,
+vb088,2,I'll pray,هصلي,hasalli,بصلي,basalli,سأصلي,sa-usallii,v,EG salla - yisalli / KW salla - ysalli
+vb088b,3,you'll pray (to a man),هتصلي,hatsalli,بتصلي,bitsalli,ستصلي,sa-tusallii,v,
+vb088c,2,he prayed,صلى,salla,صلى,salla,صلى,sallaa,v,
+vb088d,3,she prays,بتصلي,bitsalli,تصلي,tsalli,تصلي,tusallii,v,
+vb089,2,I'll fast,هصوم,hasuum,بصوم,basuum,سأصوم,sa-asuum,v,EG saam - yisuum / KW saam - ysuum
+vb089b,3,you'll fast (to a man),هتصوم,hatsuum,بتصوم,bitsuum,ستصوم,sa-tasuum,v,
+vb089c,2,he fasted,صام,saam,صام,saam,صام,saama,v,
+vb089d,3,she fasts,بتصوم,bitsuum,تصوم,tsuum,تصوم,tasuum,v,
+vb122,2,I'll get married,هتجوز,hatgawwiz,بتزوج,batzawwaj,سأتزوج,sa-atazawwaj,v,EG itgawwiz - yitgawwiz / KW tzawwaj - yitzawwaj
+vb122b,3,you'll get married (to a man),هتتجوز,hatitgawwiz,بتتزوج,bititzawwaj,ستتزوج,sa-tatazawwaj,v,
+vb122c,2,he got married,اتجوز,itgawwiz,تزوج,tzawwaj,تزوج,tazawwaja,v,
+vb122d,3,she gets married,بتتجوز,bititgawwiz,تتزوج,titzawwaj,تتزوج,tatazawwaj,v,
+vb135,2,I'll take a photo,هصور,hasawwar,بصور,basawwir,سأصور,sa-usawwir,v,EG sawwar - yisawwar / KW sawwar - ysawwir
+vb135b,3,you'll take a photo (to a man),هتصور,hatsawwar,بتصور,bitsawwir,ستصور,sa-tusawwir,v,
+vb135c,2,he took a photo,صور,sawwar,صور,sawwar,صور,sawwara,v,
+vb135d,3,she takes photos,بتصور,bitsawwar,تصور,tsawwir,تصور,tusawwir,v,
+vb136,3,I'll dance,هرقص,har2us,برقص,bargis,سأرقص,sa-arqus,v,EG ri2is - yur2us / KW rigas - yirgis
+vb136b,3,you'll dance (to a man),هترقص,hatur2us,بترقص,bitirgis,سترقص,sa-tarqus,v,
+vb136c,3,he danced,رقص,ri2is,رقص,rigas,رقص,raqasa,v,
+vb136d,3,she dances,بترقص,bitur2us,ترقص,tirgis,ترقص,tarqus,v,
+vb137,3,I'll sing,هغني,haghanni,بغني,baghanni,سأغني,sa-ughannii,v,EG ghanna - yighanni / KW ghanna - yghanni
+vb137b,3,you'll sing (to a man),هتغني,hatghanni,بتغني,bitghanni,ستغني,sa-tughannii,v,
+vb137c,3,he sang,غنى,ghanna,غنى,ghanna,غنى,ghannaa,v,
+vb137d,3,she sings,بتغني,bitghanni,تغني,tghanni,تغني,tughannii,v,
+vb138,3,I'll draw,هرسم,harsim,برسم,barsim,سأرسم,sa-arsum,v,EG rasam - yirsim / KW risam - yirsim
+vb138b,3,you'll draw (to a man),هترسم,hatirsim,بترسم,bitirsim,سترسم,sa-tarsum,v,
+vb138c,3,he drew,رسم,rasam,رسم,risam,رسم,rasama,v,
+vb138d,3,she draws,بترسم,bitirsim,ترسم,tirsim,ترسم,tarsum,v,
+vb139,2,I'll invite (someone),هعزم,ha3zim,بعزم,ba3zim,سأدعو,sa-ad3uu,v,EG 3azam - yi3zim / KW 3izam - yi3zim
+vb139b,3,you'll invite (someone) (to a man),هتعزم,hati3zim,بتعزم,biti3zim,ستدعو,sa-tad3uu,v,
+vb139c,2,he invited (someone),عزم,3azam,عزم,3izam,دعا,da3aa,v,
+vb139d,3,she invites (someone),بتعزم,biti3zim,تعزم,ti3zim,تدعو,tad3uu,v,
+vb140,3,I'll celebrate,هحتفل,ha7tifil,بحتفل,ba7tifil,سأحتفل,sa-a7tafil,v,EG i7tafal - yi7tifil / KW i7tafal - yi7tifil
+vb140b,3,you'll celebrate (to a man),هتحتفل,hati7tifil,بتحتفل,biti7tifil,ستحتفل,sa-ta7tafil,v,
+vb140c,3,he celebrated,احتفل,i7tafal,احتفل,i7tafal,احتفل,i7tafala,v,
+vb140d,3,she celebrates,بتحتفل,biti7tifil,تحتفل,ti7tifil,تحتفل,ta7tafil,v,
+vb147,3,I'll smell (it),هشم,hashimm,بشم,bashimm,سأشم,sa-ashumm,v,EG shamm - yishimm / KW shamm - yshimm
+vb147b,3,you'll smell (it) (to a man),هتشم,hatshimm,بتشم,bitshimm,ستشم,sa-tashumm,v,
+vb147c,3,he smelled (it),شم,shamm,شم,shamm,شم,shamma,v,
+vb147d,3,she smells (it),بتشم,bitshimm,تشم,tshimm,تشم,tashumm,v,
+vb148,3,I'll taste (it),هدوق,haduu2,بذوق,badhuug,سأذوق,sa-adhuuq,v,EG daa2 - yiduu2 / KW dhaag - ydhuug
+vb148b,3,you'll taste (it) (to a man),هتدوق,hatduu2,بتذوق,bitdhuug,ستذوق,sa-tadhuuq,v,
+vb148c,3,he tasted (it),داق,daa2,ذاق,dhaag,ذاق,dhaaqa,v,
+vb148d,3,she tastes (it),بتدوق,bitduu2,تذوق,tdhuug,تذوق,tadhuuq,v,
+vb151,3,I'll grow up,هكبر,hakbar,بچبر,bachbar,سأكبر,sa-akbar,v,EG kibir - yikbar / KW chibar - yichbar · KW ك→ch
+vb151b,3,you'll grow up (to a man),هتكبر,hatikbar,بتچبر,bitichbar,ستكبر,sa-takbar,v,
+vb151c,3,he grew up,كبر,kibir,چبر,chibar,كبر,kabira,v,
+vb151d,3,she grows up,بتكبر,bitikbar,تچبر,tichbar,تكبر,takbar,v,
+vb153,3,I'll win,هكسب,haksab,بفوز,bafuuz,سأفوز,sa-afuuz,v,EG kisib - yiksab / KW faaz - yfuuz
+vb153b,3,you'll win (to a man),هتكسب,hatiksab,بتفوز,bitfuuz,ستفوز,sa-tafuuz,v,
+vb153c,3,he won,كسب,kisib,فاز,faaz,فاز,faaza,v,
+vb153d,3,she wins,بتكسب,bitiksab,تفوز,tfuuz,تفوز,tafuuz,v,
+vb154,3,I'll lose (the game),هخسر,hakhsar,بخسر,bakhsar,سأخسر,sa-akhsar,v,EG khisir - yikhsar / KW khisar - yikhsar
+vb154b,3,you'll lose (the game) (to a man),هتخسر,hatikhsar,بتخسر,bitikhsar,ستخسر,sa-takhsar,v,
+vb154c,3,he lost (the game),خسر,khisir,خسر,khisar,خسر,khasira,v,
+vb154d,3,she loses (the game),بتخسر,bitikhsar,تخسر,tikhsar,تخسر,takhsar,v,

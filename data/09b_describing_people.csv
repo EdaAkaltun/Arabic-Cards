@@ -1,0 +1,44 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+ad021,1,happy,مبسوط,mabsuut,مستانس,mistaanis,سعيد,sa3iid,w,KW mistaanis = happy / enjoying
+ad022,1,sad,زعلان,za3laan,زعلان,za3laan,حزين,7aziin,w,EG/KW also = upset
+ad023,1,tired,تعبان,ta3baan,تعبان,ta3baan,متعب,mut3ab,w,
+ad024,1,sick,عيان,3ayyaan,مريض,mariidh,مريض,mariid,w,
+ad025,1,hungry,جعان,ga3aan,يوعان,yuu3aan,جائع,jaa2i3,w,
+ad026,1,ready,جاهز,gaahiz,جاهز,jaahiz,جاهز,jaahiz,w,
+ad027,1,busy,مشغول,mashghuul,مشغول,mashghuul,مشغول,mashghuul,w,
+ad028,1,free (not busy),فاضي,faadi,فاضي,faadi,متفرغ,mutafarrigh,w,
+ad042,1,young,صغير,sughayyar,صغير,sghayyir,شاب / صغير,shaab / saghiir,w,
+ad043,1,old (people),كبير / عجوز,kibiir / 3aguuz,چبير / شايب,chibiir / shaayib,مسن / عجوز,musinn / 3ajuuz,w,
+ad044,1,rich,غني,ghani,غني,ghani,غني,ghanii,w,
+ad045,1,poor,فقير,fa2iir,فقير,fagiir,فقير,faqiir,w,
+ad051,2,kind / nice (person),طيب,tayyib,طيب / حبوب,tayyib / 7abbuub,طيب / لطيف,tayyib / latiif,w,KW 7abbuub = lovable
+ad052,2,funny,دمه خفيف,dammu khafiif,دمه خفيف,damma khafiif,مضحك,mud7ik,w,lit. his blood is light
+ad053,2,boring,ممل,mumill,ماصخ / ممل,maasikh / mumill,ممل,mumill,w,KW maasikh = bland / boring
+ad054,2,smart,ذكي / شاطر,zaki / shaatir,ذكي / فاهم,dhaki / faahim,ذكي,dhakii,w,EG shaatir = clever / good at
+ad055,2,stupid,غبي,ghabi,غبي / خبل,ghabi / khibil,غبي,ghabii,w,KW khibil = silly / crazy
+ad056,2,crazy,مجنون,magnuun,مينون,mayyuun,مجنون,majnuun,w,KW ج→y
+ad057,2,lazy,كسلان,kaslaan,چسلان,chaslaan,كسول,kasuul,w,
+ad058,2,hard-working,مجتهد,mugtahid,مجتهد,mujtahid,مجتهد,mujtahid,w,
+ad059,2,shy,مكسوف,maksuuf,يستحي,yisti7i,خجول,khajuul,w,KW yisti7i = he's shy
+ad060,2,brave,جدع / شجاع,gada3 / shugaa3,شجاع,shujaa3,شجاع,shujaa3,w,EG gada3 = good guy / brave
+ad061,2,generous,كريم,kariim,كريم,kariim,كريم,kariim,w,
+ad062,2,stingy,بخيل,bakhiil,بخيل,bakhiil,بخيل,bakhiil,w,
+ad063,2,polite,مؤدب,mu2addab,محترم,mu7taram,مهذب,muhadhdhab,w,
+ad064,2,rude,قليل الأدب,2aliil il-adab,ما عنده سنع,ma 3inda sana3,وقح,waqi7,w,KW sana3 = good manners
+ad065,2,famous,مشهور,mashhuur,مشهور,mashhuur,مشهور,mashhuur,w,
+ad074,2,fat (person),تخين,tikhiin,سمين,simiin,سمين,samiin,w,
+ad075,2,slim (person),رفيع,rufayya3,رشيق,rashiig,نحيف,na7iif,w,KW also dha3iif (lit. weak) for slim
+ad084,2,healthy,صحي,si77i,صحي,si77i,صحي,si77ii,w,
+ad095,2,alone,لوحدي,liwa7di,بروحي,birooHi,وحدي,wa7dii,w,KW b-ruu7i = by myself
+ad096,2,married,متجوز,mitgawwiz,متزوج,mitzawwij,متزوج,mutazawwij,w,
+ad097,2,single,مش متجوز,mish mitgawwiz,مو متزوج,mu mitzawwij,أعزب,a3zab,w,
+ad098,2,pregnant,حامل,7aamil,حامل,7aamil,حامل,7aamil,w,
+ad099,2,angry,متعصب,mit3assab,معصب,m3assib,غاضب,ghaadib,w,
+ad100,2,worried,قلقان,2al2aan,قلقان,galgaan,قلق,qaliq,w,
+ad101,2,scared,خايف,khaayif,خايف,khaayif,خائف,khaa2if,w,
+ad102,2,surprised,متفاجئ,mitfaagi2,متفاجئ,mitfaaji,متفاجئ,mutafaaji2,w,
+ad103,2,bored,زهقان,zah2aan,طفشان,tafshaan,ضجر,dajir,w,KW tafshaan = bored (very common)
+ad104,2,excited,متحمس,mit7ammis,متحمس,mit7ammis,متحمس,muta7ammis,w,
+ad105,2,proud,فخور,fakhuur,فخور,fakhuur,فخور,fakhuur,w,
+ad106,2,jealous,غيران,ghayraan,غيران,ghairaan,غيور,ghayuur,w,
+ad107,3,sure / certain,متأكد,mit2akkid,متأكد,mit2akkid,متأكد,muta2akkid,w,

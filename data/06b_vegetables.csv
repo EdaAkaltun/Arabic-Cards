@@ -1,0 +1,11 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+fd018,1,vegetables,خضار,khudaar,خضرة,khadra,خضروات,khadrawaat,w,
+fd028,1,tomato,طماطم,tamaatim,طماط,tamaat,طماطم,tamaatim,w,
+fd029,2,potato,بطاطس,bataatis,بطاط,bataat,بطاطس,bataatis,w,
+fd030,2,onion,بصل,basal,بصل,basal,بصل,basal,w,
+fd031,2,garlic,توم,toom,ثوم,thoom,ثوم,thuum,w,
+fd032,2,cucumber,خيار,khiyaar,خيار,khiyaar,خيار,khiyaar,w,
+fd033,2,lettuce,خس,khass,خس,khass,خس,khass,w,
+fd034,2,carrot,جزر,gazar,جزر,jizar,جزر,jazar,w,
+fd035,2,beans (fava),فول,fuul,باجلا,baajilla,فول,fuul,w,EG fuul = classic breakfast
+fd036,2,lentils,عدس,3ads,عدس,3adas,عدس,3adas,w,

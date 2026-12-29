@@ -1,0 +1,24 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+hd016,1,bed,سرير,siriir,سرير,sariir,سرير,sariir,w,
+hd017,1,chair,كرسي,kursi,كرسي,kirsi,كرسي,kursii,w,
+hd018,1,table,ترابيزة,tarabeeza,طاولة / ميز,taawla / meez,طاولة,taawila,w,
+hd019,2,sofa,كنبة,kanaba,كنبة,kanaba,أريكة,ariika,w,
+hd020,2,cupboard / wardrobe,دولاب,duulaab,كبت,kabat,خزانة,khizaana,w,KW kabat from 'cupboard'
+hd021,2,carpet,سجادة,siggaada,زولية,zooliyya,سجادة,sajjaada,w,KW zooliyya = rug
+hd022,2,pillow,مخدة,makhadda,مخدة,mkhadda,وسادة,wisaada,w,
+hd023,2,blanket,بطانية,battaniyya,بطانية / لحاف,battaaniyya / l7aaf,بطانية,battaaniyya,w,
+hd024,1,light / lamp,نور / لمبة,nuur / lamba,ليت,lait,ضوء / مصباح,daw2 / misbaa7,w,KW lait from 'light'
+hd034,2,mirror,مراية,miraaya,مراية,mraaya,مرآة,mir2aa,w,
+fu001,2,furniture,عفش,3afsh,أثاث,athaath,أثاث,athaath,w,
+fu002,2,desk,مكتب,maktab,مكتب,maktab,مكتب,maktab,w,
+fu003,2,shelf,رف,raff,رف,raff,رف,raff,w,
+fu004,2,bookcase,مكتبة,maktaba,مكتبة,maktaba,مكتبة,maktaba,w,Also means library
+fu005,2,curtain,ستارة,sitaara,ستارة / بردة,sitaara / parda,ستارة,sitaara,w,
+fu006,2,mattress,مرتبة,martaba,دوشك,doshag,مرتبة,martaba,w,KW doshag is also a floor mattress
+fu007,2,dining table,سفرة,sufra,طاولة الأكل,taawlat il2akil,طاولة الطعام,taawilat at-ta3aam,w,
+fu008,3,chandelier,نجفة,nagafa,ثريا,thurayya,ثريا,thurayyaa,w,
+fu009,3,vase,فازة,faaza,مزهرية,mazhariyya,مزهرية,mazhariyya,w,
+fu010,3,painting (on the wall),لوحة / تابلوه,loo7a / tablooh,لوحة,loo7a,لوحة,law7a,w,
+fu011,3,prayer mat,سجادة صلاة,siggaadit salaa,سجادة صلاة,sajjaadat salaa,سجادة صلاة,sajjaadat salaah,w,
+fu012,3,shoe rack,جزامة,gazzaama,رف جواتي,raff jawaati,رف الأحذية,raff al-a7dhiya,w,
+fu013,2,the sofa is comfortable,الكنبة مريحة,ilkanaba murii7a,الكنبة مريحة,ilkanaba murii7a,الأريكة مريحة,al-ariika murii7a,p,

@@ -1,0 +1,12 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+nt001,1,zero,صفر,sifr,صفر,sifir,صفر,sifr,w,
+nt002,1,one,واحد,waa7id,واحد,waa7id,واحد,waa7id,w,
+nt003,1,two,اتنين,itneen,ثنين,thnain,اثنان,ithnaan,w,
+nt004,1,three,تلاتة,talaata,ثلاثة,thalaatha,ثلاثة,thalaatha,w,EG th→t
+nt005,1,four,أربعة,arba3a,أربعة,arba3a,أربعة,arba3a,w,
+nt006,1,five,خمسة,khamsa,خمسة,khamsa,خمسة,khamsa,w,
+nt007,1,six,ستة,sitta,ستة,sitta,ستة,sitta,w,
+nt008,1,seven,سبعة,sab3a,سبعة,sab3a,سبعة,sab3a,w,
+nt009,1,eight,تمانية,tamanya,ثمانية,thamaanya,ثمانية,thamaaniya,w,
+nt010,1,nine,تسعة,tis3a,تسعة,tis3a,تسعة,tis3a,w,
+nt011,1,ten,عشرة,3ashara,عشرة,3ashara,عشرة,3ashara,w,

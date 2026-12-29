@@ -1,0 +1,11 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+fd017,1,fruit,فاكهة,fakha,فواكه,fawaakih,فاكهة,faakiha,w,
+fd019,1,apple,تفاح,tuffaa7,تفاح,tiffaa7,تفاح,tuffaa7,w,
+fd020,1,banana,موز,mooz,موز,mooz,موز,mawz,w,
+fd021,1,orange,برتقان,burtu2aan,برتقال,birtagaal,برتقال,burtuqaal,w,
+fd022,2,dates,بلح / تمر,bala7 / tamr,تمر,tamir,تمر,tamr,w,
+fd023,2,grapes,عنب,3inab,عنب,3inab,عنب,3inab,w,
+fd024,2,watermelon,بطيخ,battiikh,رقي,raggi,بطيخ,battiikh,w,KW raggi = watermelon
+fd025,2,lemon,لمون,lamuun,لومي,luumi,ليمون,laymuun,w,KW luumi also = dried lime
+fd026,2,mango,مانجة,manga,منگا,manga,مانجو,maanjuu,w,
+fd027,2,strawberry,فراولة,farawla,فراولة,faraawla,فراولة,faraawla,w,

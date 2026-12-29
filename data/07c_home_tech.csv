@@ -1,0 +1,10 @@
+id,priority,en,eg_ar,eg_tr,kw_ar,kw_tr,msa_ar,msa_tr,type,notes
+hd025,1,air conditioner,تكييف,takyiif,مكيف,mkayyif,مكيف,mukayyif,w,
+hd026,2,fan,مروحة,marwa7a,بنكة,panka,مروحة,mirwa7a,w,
+hd027,1,TV,تلفزيون,tilivizyoon,تلفزيون,talfizyoon,تلفاز,tilfaaz,w,
+hd028,1,phone,موبايل / تليفون,mubaayil / tilifoon,تلفون,tilifoon,هاتف,haatif,w,
+hd029,2,computer / laptop,كمبيوتر / لابتوب,kombyuutar / labtob,كمبيوتر / لابتوب,kombyuutar / labtob,حاسوب,7aasuub,w,
+hd030,2,charger,شاحن,shaa7in,شاحن,shaa7in,شاحن,shaa7in,w,
+hd031,2,internet / wifi,النت / الواي فاي,innet / ilwaay faay,النت / الواي فاي,innet / ilwaay faay,الإنترنت,al-internet,w,
+hd032,2,electricity,كهربا,kahraba,كهربا,kahraba,كهرباء,kahrabaa2,w,
+hd033,2,washing machine,غسالة,ghassaala,غسالة,ghassaala,غسالة,ghassaala,w,
